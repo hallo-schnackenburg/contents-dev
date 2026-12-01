@@ -1,9 +1,12 @@
 id: 01m8rsevadkfxxhp0x56qcya8g
 type: object
 kind: image
-title: "958e0db1d25a1af5812318cc239d93b6d7718221"
-alt: "Begrüßungstor zum Sängerfest in Schnackenburg 1950 (Quelle: Wendland-Archiv)"
-caption: "Begrüßungstor zum Sängerfest in Schnackenburg 1950 (Quelle: Wendland-Archiv)"
+title: Begrüßungstor mit Banner "Sänger, wir reichen Euch die Hand"
+alt: Eine Dorfstraße mit Pflasterung, überspannt von einem laubgeschmückten
+  Torbogen. Das weiße Banner trägt die Schrift "Sänger, wir reichen Euch die
+  Hand und grüßen Euch am Elbestrand!". Links stehen Backsteinhäuser, im
+  Hintergrund ist ein Kirchturm zu sehen.
+caption: Mit Laub geschmücktes Begrüßungstor mit Banner zum Sängerfest in Schnackenburg.
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -13,6 +16,12 @@ files:
     sha256: 106a74a4ef46b9fbcfc6588e484331e4d812abe02742d0b1b5e9b312c76a3602
     mime: image/jpeg
     bytes: 466597
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/958e0db1d25a1af5812318cc239d93b6d7718221.jpeg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/958e0db1d25a1af5812318cc239d93b6d7718221.jpeg
 tags:
   - _import
+  - Veranstaltungen
+  - Chor
+  - Schnackenburg
+  - Geschichte
+  - Kultur und Veranstaltungen
