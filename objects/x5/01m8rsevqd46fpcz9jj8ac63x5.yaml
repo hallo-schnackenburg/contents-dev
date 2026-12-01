@@ -1,7 +1,7 @@
 id: 01m8rsevqd46fpcz9jj8ac63x5
 type: object
 kind: image
-title: "2"
+title: Lied an Schnackenburg (gedrucktes Liedblatt)
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -14,3 +14,15 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/2.jpg
 tags:
   - _import
+  - Schnackenburg
+  - Kultur und Veranstaltungen
+  - Chor
+  - Kirche
+  - Historie
+  - _korrigiert
+subtype: print
+caption: Gedrucktes Lied an Schnackenburg mit Text von Martin Heuke und Musik
+  von Ewald Köhn, neben Kirchturm und Fahnenmast gezeichnet.
+alt: Gezeichnete Ansicht mit Kirche und Fahnenmast, darüber die Überschrift
+  "Lied an Schnackenburg" und vier Strophen in zwei Spalten. Unten links stehen
+  die Namen Martin Heuke (Text) und Ewald Köhn (Musik).

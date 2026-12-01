@@ -1,9 +1,13 @@
 id: 01m8rsdpsf10rvycscz2afy43k
 type: object
 kind: image
-title: "2fe562f4d80f3904b43bead64d2aec3273394091"
-alt: "Historische Postkarte (Quelle: Wendland-Archiv)"
-caption: "Historische Postkarte (Quelle: Wendland-Archiv)"
+title: "Gruß aus Capern: Dorfstraße, Schulhaus, Kirche und Gastwirtschaft Göde"
+alt: "Historische Ansichtskarte in Schwarzweiß mit vier Fotos, umrahmt von
+  Blumenzeichnungen: eine Dorfstraße mit Bäumen, ein reetgedecktes Schulhaus mit
+  Zaun, eine Backsteinkirche mit Turm und Mauer sowie ein langgestrecktes
+  Gebäude der Gastwirtschaft. Die Beschriftung lautet „Gruss aus Capern“."
+caption: "Historische Ansichtskarte mit vier Ansichten des Dorfes Capern:
+  Dorfstraße, Schulhaus, Kirche und die Gastwirtschaft von August Göde."
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -13,6 +17,19 @@ files:
     sha256: e294fc0c581adc6c647034417928deea60bfb1cbd025a2fc0842f542a867bf5c
     mime: image/jpeg
     bytes: 545514
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2fe562f4d80f3904b43bead64d2aec3273394091.jpeg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/2fe562f4d80f3904b43bead64d2aec3273394091.jpeg
 tags:
   - _import
+  - Kapern
+  - Kirche
+  - Ortsteile
+  - Historie
+  - Geschichte
+  - _korrigiert
+description: "Die Postkarte zeigt vier Ansichten des Dorfes Capern: die
+  Dorfstraße, das Schulhaus, die Kirche und die Gastwirtschaft von Aug. Göde.
+  Der Gruß „Gruss aus Capern“ steht unten auf der Karte. Laut dem Ortsbeitrag
+  über Kapern entstand das Dorf vermutlich um 1150 und wird 1356 erstmals
+  urkundlich erwähnt."
+subtype: photo

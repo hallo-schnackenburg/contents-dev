@@ -1,7 +1,7 @@
 id: 01m8rsd36j1b2cspmt83kwcgzt
 type: object
 kind: image
-title: 04 1 1
+title: Logo mit konzentrischen Kreisen und Punkten (Website-Symbol)
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -14,3 +14,8 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/04-1-1.png
 tags:
   - _import
+  - Virtuell
+  - _korrigiert
+caption: Orangefarbenes Symbol aus konzentrischen Kreisen mit verbundenen Punkten.
+alt: "Orangefarbenes Liniensymbol auf weißem Grund: mehrere konzentrische
+  Kreise, verbunden mit kleinen Punkten und einem Pfeil in der Mitte."

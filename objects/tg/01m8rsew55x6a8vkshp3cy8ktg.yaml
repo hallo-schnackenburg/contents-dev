@@ -1,9 +1,13 @@
 id: 01m8rsew55x6a8vkshp3cy8ktg
 type: object
 kind: image
-title: "1"
-alt: Auftritt in den 1980er Jahren
-caption: Auftritt in den 1980er Jahren
+title: Gemischter Chor Schnackenburg bei einem Auftritt im Freien, 1980er Jahre
+alt: "Schwarzweißfoto: Ein Chor aus Frauen in weißen Blusen und dunklen Röcken
+  und Männern im dunklen Anzug steht im Freien vor einem Backsteinhaus mit
+  weißem Fenster. Vorn steht ein Dirigent mit dem Rücken zum Betrachter, links
+  sitzen einige Zuhörer."
+caption: Der Gemischte Chor Schnackenburg singt in den 1980er Jahren vor einem
+  Backsteinhaus, mit dem Dirigenten im Vordergrund.
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +20,16 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/1.jpg
 tags:
   - _import
+  - Chor
+  - Vereine
+  - Kultur und Veranstaltungen
+  - Schnackenburg
+  - Historie
+  - _korrigiert
+description: Das Foto zeigt den gemischten Chor Schnackenburg bei einem Auftritt
+  im Freien vor einem Backsteinhaus. Die Sängerinnen tragen weiße Blusen und
+  dunkle Röcke, die Sänger dunkle Anzüge, und ein Dirigent steht mit dem Rücken
+  zur Kamera vor dem Chor. Der Chor wurde 1924 gegründet und probte nach dem
+  Zweiten Weltkrieg ab November 1945 wieder wöchentlich.
+date: 198X
+subtype: photo
