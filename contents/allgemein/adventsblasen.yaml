@@ -2,12 +2,12 @@ id: adventsblasen
 type: content
 title: Adventsblasen
 published: 2025-03-31
-about: [sonstige/schnackenburg, posaunenchor]
+about: [ sonstige/schnackenburg, posaunenchor ]
 text:
   body: |
     ## Festliche Lieder in gemütlicher Atmosphäre
 
-    ![Adventsblasen vor der St.-Nicolai-Kirche](https://schnackenburg.de/wp-content/uploads/Adventsblasen_001_Priess-1.jpg)
+    ![Adventsblasen vor der St.-Nicolai-Kirche](object:01m8rsd2bx9d2p4h50q6vpwdzx)
 
     #### Eine festliche Tradition
 
@@ -21,7 +21,10 @@ text:
 
     Trotz kleiner Veränderungen bleibt das Adventsblasen in Schnackenburg eine feste Größe im vorweihnachtlichen Kalender und bringt die Dorfgemeinschaft in stimmungsvoller Weise zusammen.
 
-    ![Schmalzstullen](https://schnackenburg.de/wp-content/uploads/Adventsblasen_002_Priess.jpg)
+    ![Schmalzstullen](object:01m8rsd2pbfgg26f6jqtcw80cb)
 tags:
   - _wp-3314
   - _import
+objects:
+  - 01m8rsd2bx9d2p4h50q6vpwdzx
+  - 01m8rsd2pbfgg26f6jqtcw80cb

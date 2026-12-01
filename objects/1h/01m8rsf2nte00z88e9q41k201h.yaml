@@ -1,0 +1,18 @@
+id: 01m8rsf2nte00z88e9q41k201h
+type: object
+kind: image
+title: IMG_5491-Kopie.jpeg
+alt: IMG_5491-Kopie.jpeg
+caption: IMG_5491-Kopie.jpeg
+parents:
+  - 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG_5491-Kopie.jpeg
+    path: files/56/a7/56a7c3e68d9e1edeeaf6881b88212bec2eef2e359329b0d2b3f5c22384792ef0/original.jpg
+    sha256: 56a7c3e68d9e1edeeaf6881b88212bec2eef2e359329b0d2b3f5c22384792ef0
+    mime: image/jpeg
+    bytes: 1129054
+notes: Importiert von https://schnackenburg.de/wp-content/uploads/IMG_5491-Kopie.jpeg
+tags:
+  - _import

@@ -10,7 +10,7 @@ text:
 
     #### Wer heute durch Schnackenburg spaziert, sucht vergebens nach Mauern, Wällen oder Türmen. Von der Burg, die dem Ort seinen Namen gab, ist nichts mehr zu sehen. Und doch lässt sich ihr genauer Standort erstaunlich präzise rekonstruieren – zwei historische Karten aus dem Niedersächsischen Landesarchiv verraten ihn: am Aland, kurz vor dessen Mündung in die Elbe.
 
-    ![So könnte die erste slawische Ringwallburg am Aland ausgesehen haben (Mit KI generiert)](https://schnackenburg.de/wp-content/uploads/2026/09/Burg_001-2.jpg)
+    ![So könnte die erste slawische Ringwallburg am Aland ausgesehen haben (Mit KI generiert)](object:01m8rsd8g5esspc5kcjv1h0q05)
 
     #### Eine Burg am Aland
 
@@ -28,9 +28,9 @@ text:
 
     Die Familie hatte die Burg an der Elbe also längst verlassen, als deren wechselvolle Geschichte im 14. Jahrhundert erst richtig Fahrt aufnahm.
 
-    ![Wappen des Rittergeschlechts von Schnackenburg](https://schnackenburg.de/wp-content/uploads/2026/09/Burg_003.jpg)
+    ![Wappen des Rittergeschlechts von Schnackenburg](object:01m8rsd8j674nbyfy6644mjvjj)
 
-    ![Kaiser Karl IV. (Quelle: Mittelalter Wiki, CC-BY-SA)](https://schnackenburg.de/wp-content/uploads/2026/09/Burg_003-3.jpg)
+    ![Kaiser Karl IV. (Quelle: Mittelalter Wiki, CC-BY-SA)](object:01m8rsd8mkp9nwkg94bxahz8dj)
 
     #### Zankapfel zwischen Fürsten
 
@@ -43,9 +43,9 @@ text:
     Weil von der Burg selbst nichts erhalten ist, muss ihr genauer Standort aus historischem Kartenmaterial erschlossen werden. Zwei Karten im Niedersächsischen Landesarchiv spielen dabei die zentrale Rolle: [Eine wurde 1695 von Rallen im Maßstab 1:8.000 gezeichnet](https://www.arcinsys.niedersachsen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=4543441) und zeigt einen Burgwall im Bereich um Schnackenburg. [Die andere entstand kurze Zeit später Anfang des 18. Jahrhunderts durch G. D. Michaelsen im Maßstab 1:5.700](https://www.arcinsys.niedersachsen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=4543002) und dokumentiert die Landesgrenze zwischen Schnackenburg, Kapern und Bömenzien – auch sie verzeichnet denselben Burgwall.
     Dass zwei unabhängig voneinander entstandene Karten übereinstimmend auf denselben Ort verweisen, ist ein starkes Indiz. Zusammen mit der Urkunde von 1446 ergibt sich ein stimmiges Bild: Die Burg stand am Aland, nahe seiner Mündung in die Elbe.
 
-    ![Karte Anfang des 18. Jahrhunderts mit eingezeichnetem Burgwall (Quelle: Niedersächsisches Landesarchiv, CC-BY-NC-SA)](https://schnackenburg.de/wp-content/uploads/2026/09/Burg_004.jpg)
+    ![Karte Anfang des 18. Jahrhunderts mit eingezeichnetem Burgwall (Quelle: Niedersächsisches Landesarchiv, CC-BY-NC-SA)](object:01m8rsd8wp5at2p6fha4n958j3)
 
-    ![Kupferstich von Schnackenburg 1654 (Quelle: Matthäus Merian, Topographia Germaniae, Braunschweig-Lüneburg)](https://schnackenburg.de/wp-content/uploads/2026/09/Burg_003-1.jpg)
+    ![Kupferstich von Schnackenburg 1654 (Quelle: Matthäus Merian, Topographia Germaniae, Braunschweig-Lüneburg)](object:01m8rsd925gtrfk1m8cccamw8t)
 
     #### Wie die Burg verschwand
 
@@ -63,3 +63,9 @@ tags:
   - Schloss
   - _wp-9284
   - _import
+objects:
+  - 01m8rsd8g5esspc5kcjv1h0q05
+  - 01m8rsd8j674nbyfy6644mjvjj
+  - 01m8rsd8mkp9nwkg94bxahz8dj
+  - 01m8rsd8wp5at2p6fha4n958j3
+  - 01m8rsd925gtrfk1m8cccamw8t

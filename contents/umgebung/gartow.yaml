@@ -6,9 +6,9 @@ text:
   body: |
     ## Von Adel bis Karl May
 
-    ![Hauptstraße von Gartow mit vielen Läden](https://schnackenburg.de/wp-content/uploads/Gartow_001_Priess.jpg)
+    ![Hauptstraße von Gartow mit vielen Läden](object:01m8rsdyvp7ks136z8zf223q43)
 
-    ![Gartower Schloss](https://schnackenburg.de/wp-content/uploads/Gartow_002_Priess.jpg)
+    ![Gartower Schloss](object:01m8rsdz9qr9ee00twpcwea231)
 
     Die Infrastruktur der Gemeinde Gartow ist umfassend und gut ausgebaut und hält sowohl für Besucher als auch Einwohner zahlreiche Angebote bereit.
 
@@ -38,9 +38,9 @@ text:
 
     -   Wellness und Sport: Reha- und Sportmöglichkeiten sowie ein Restaurant.
 
-    ![](https://schnackenburg.de/wp-content/uploads/Gartow_003.png)
+    ![](object:01m8rsdzbej0vxn79vphkabvt5)
 
-    ![Gartower See mit Bootssteg und dem monatlich stattfindenden Flohmarkt im Hintergrund](https://schnackenburg.de/wp-content/uploads/Gartow_003_Priess.jpg)
+    ![Gartower See mit Bootssteg und dem monatlich stattfindenden Flohmarkt im Hintergrund](object:01m8rsdzmmscn0ha2anw5bnvf2)
 
     ### Gartower See
 
@@ -49,3 +49,8 @@ tags:
   - Gartow
   - _wp-2554
   - _import
+objects:
+  - 01m8rsdyvp7ks136z8zf223q43
+  - 01m8rsdz9qr9ee00twpcwea231
+  - 01m8rsdzbej0vxn79vphkabvt5
+  - 01m8rsdzmmscn0ha2anw5bnvf2

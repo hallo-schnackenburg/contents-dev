@@ -1,0 +1,18 @@
+id: 01m8rsd89a89sdyk1w7hvrde9a
+type: object
+kind: image
+title: Stadterkundung_003.png
+alt: Stadterkundung_003.png
+caption: Stadterkundung_003.png
+parents:
+  - 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Stadterkundung_003.png
+    path: files/df/e8/dfe82e9bf7227c9f9ebb66deb9cb1350ce7ce52229c23dd63784ca0e2a7dfea9/original.png
+    sha256: dfe82e9bf7227c9f9ebb66deb9cb1350ce7ce52229c23dd63784ca0e2a7dfea9
+    mime: image/png
+    bytes: 1282366
+notes: Importiert von https://schnackenburg.de/wp-content/uploads/Stadterkundung_003.png
+tags:
+  - _import

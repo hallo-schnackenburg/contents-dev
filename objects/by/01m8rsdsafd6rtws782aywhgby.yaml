@@ -1,0 +1,18 @@
+id: 01m8rsdsafd6rtws782aywhgby
+type: object
+kind: image
+title: Plakat zur Eröffnung der Fährverbindung Schnackenburg - Lütkenwisch
+alt: Plakat zur Eröffnung der Fährverbindung Schnackenburg - Lütkenwisch
+caption: Plakat zur Eröffnung der Fährverbindung Schnackenburg - Lütkenwisch
+parents:
+  - 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Faehre-Ilka_002.png
+    path: files/5b/eb/5bebc270088f45ea58d9a5ab34e899299dcd61011edf2d935d4ce95a094d5f85/original.png
+    sha256: 5bebc270088f45ea58d9a5ab34e899299dcd61011edf2d935d4ce95a094d5f85
+    mime: image/png
+    bytes: 367669
+notes: Importiert von https://schnackenburg.de/wp-content/uploads/Faehre-Ilka_002.png
+tags:
+  - _import

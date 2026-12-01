@@ -2,10 +2,10 @@ id: einheitsfeuer-text
 type: content
 title: Einheitsfeuer
 published: 2025-03-27
-about: [einheitsfeuer, sonstige/schnackenburg, sonstige/luetkenwisch, sonstige/lanz, karl-hans-john, hans-borchert, freiwillige-feuerwehr, sonstige/marktplatz]
+about: [ einheitsfeuer, sonstige/schnackenburg, sonstige/luetkenwisch, sonstige/lanz, karl-hans-john, hans-borchert, freiwillige-feuerwehr, sonstige/marktplatz ]
 text:
   body: |
-    ![Einheitsfeuer am Elbufer in Lütkenwisch 2026](https://schnackenburg.de/wp-content/uploads/2026/10/Einheitsfeier_001.jpg)
+    ![Einheitsfeuer am Elbufer in Lütkenwisch 2026](object:01m8rsd3cw74vepbj0mym33bqd)
 
     #### Erinnerung an die Deutsche Wiedervereinigung
 
@@ -15,9 +15,9 @@ text:
 
     Das Einheitsfeuer steht symbolisch für Frieden, Freiheit und Zusammenhalt und wurde von den Bürgermeistern aus Schnackenburg, Karl-Hans John, und aus Lanz, Hans Borchert, initiiert und von Beginn an durch die Freiwillige Feuerwehr unterstützt. Es ist ein Moment des Gedenkens, aber auch der Begegnung und des Austauschs. Mit einem Programm aus Redebeiträgen, Musik und kulinarischen Angeboten begehen die Einheimischen und die Gäste den Tag der Deutschen Einheit gemeinsam. Bereits seit 1990 wechselt der Veranstaltungsort jährlich zwischen Schnackenburg und Lütkenwisch, wobei Schnackenburg die “Traditionsfeier” in den ungeraden Jahren ausrichtet.
 
-    ![Blick auf Schnackenburg 2026](https://schnackenburg.de/wp-content/uploads/2026/10/Einheitsfeier_002.jpg)
+    ![Blick auf Schnackenburg 2026](object:01m8rsd3hrczrajpf0j0nmzsvr)
 
-    ![Fähre Ilka auf dem Weg nach Lütkenwisch](https://schnackenburg.de/wp-content/uploads/Einheitsfeier_003_Priess.jpg)
+    ![Fähre Ilka auf dem Weg nach Lütkenwisch](object:01m8rsd3q8hche64aprq33p6x9)
 
     #### Symbol der Wiedervereinigung
 
@@ -27,3 +27,7 @@ text:
 tags:
   - _wp-3108
   - _import
+objects:
+  - 01m8rsd3cw74vepbj0mym33bqd
+  - 01m8rsd3hrczrajpf0j0nmzsvr
+  - 01m8rsd3q8hche64aprq33p6x9

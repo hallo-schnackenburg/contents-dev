@@ -1,0 +1,18 @@
+id: 01m8rsdgysd53gpskxem27xsgs
+type: object
+kind: image
+title: "Seeadler (Foto: Thomas Krauß)"
+alt: "Seeadler (Foto: Thomas Krauß)"
+caption: "Seeadler (Foto: Thomas Krauß)"
+parents:
+  - 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Vogelbeobachtung_001_Krauss.jpg
+    path: files/78/3b/783bef079db03781c16589409f8af8e1dfd64a31683a6eac869118186de929ba/original.jpg
+    sha256: 783bef079db03781c16589409f8af8e1dfd64a31683a6eac869118186de929ba
+    mime: image/jpeg
+    bytes: 611210
+notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/01/Vogelbeobachtung_001_Krauss.jpg
+tags:
+  - _import

@@ -1,0 +1,18 @@
+id: 01m8rsdgdz42wyvy3w4akjq06m
+type: object
+kind: image
+title: Hafen-7-web.jpg
+alt: Hafen-7-web.jpg
+caption: Hafen-7-web.jpg
+parents:
+  - 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Hafen-7-web.jpg
+    path: files/b5/f3/b5f31a2913436ec6d1ec2b7d3aec03a7d89db3e70d5814f86a6ad3585c7ad9b5/original.jpg
+    sha256: b5f31a2913436ec6d1ec2b7d3aec03a7d89db3e70d5814f86a6ad3585c7ad9b5
+    mime: image/jpeg
+    bytes: 105863
+notes: Importiert von https://schnackenburg.de/wp-content/uploads/Hafen-7-web.jpg
+tags:
+  - _import

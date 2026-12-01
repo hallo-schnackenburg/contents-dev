@@ -2,12 +2,12 @@ id: grenzlandmuseum
 type: content
 title: Grenzlandmuseum
 published: 2025-04-29
-about: [sonstige/grenzlandmuseum-schnackenburg, sonstige/schnackenburg, sonstige/stresow, foerderverein-grenzland-museum-schnackenburg, hans-borchardt, aktion-ungeziefer, karin-teschner, kai-bethge]
+about: [ sonstige/grenzlandmuseum-schnackenburg, sonstige/schnackenburg, sonstige/stresow, foerderverein-grenzland-museum-schnackenburg, hans-borchardt, aktion-ungeziefer, karin-teschner, kai-bethge ]
 text:
   body: |
     ## Deutsch-deutsche Geschichte
 
-    ![](https://schnackenburg.de/wp-content/uploads/PHOTO-2021-05-16-15-01-13.jpg)
+    ![](object:01m8rsd3svtd9k8ch2qpgd9bgb)
 
     #### Erinnern hilft gegen vergessen
 
@@ -19,9 +19,9 @@ text:
 
     Bestandteil des Museums ist die Außenanlage Gedenk- und Begegnungsstätte Stresow (Sachsen-Anhalt), welche nur wenige Kilometer entfernt (3,5 km) besichtigt werden kann. Sie erinnert an die „Aktion Ungeziefer“, welches die Zwangsaussiedlungen an der innerdeutschen Grenze vorsah.
 
-    ![Gedenkstätte Stresow](https://schnackenburg.de/wp-content/uploads/IMG_6683.jpg)
+    ![Gedenkstätte Stresow](object:01m8rsd4cdq11p6dz7t35wag9g)
 
-    ![](https://schnackenburg.de/wp-content/uploads/PHOTO-2021-05-16-14-38-46-2.jpg)
+    ![](object:01m8rsd4f66y7gjs5g2t062sc6)
 
     #### „Das besondere Angebot“ und Förderverein
 
@@ -45,9 +45,9 @@ text:
 
     [kontakt@grenzland-museum-schnackenburg.de](mailto:kontakt@grenzland-museum-schnackenburg.de)
 
-    ![Außenanlage des Grenzlandmuseums Schnackenburg](https://schnackenburg.de/wp-content/uploads/PHOTO-2021-05-16-14-38-46.jpg)
+    ![Außenanlage des Grenzlandmuseums Schnackenburg](object:01m8rsd4ht3hyqjmx1cwa67g2m)
 
-    ![](https://schnackenburg.de/wp-content/uploads/Bildschirmfoto-2025-01-28-um-12.51.34.png)
+    ![](object:01m8rsd50cxe6bh19svpnan34x)
 
     #### Öffnungszeiten
 
@@ -61,3 +61,9 @@ text:
 tags:
   - _wp-3915
   - _import
+objects:
+  - 01m8rsd3svtd9k8ch2qpgd9bgb
+  - 01m8rsd4cdq11p6dz7t35wag9g
+  - 01m8rsd4f66y7gjs5g2t062sc6
+  - 01m8rsd4ht3hyqjmx1cwa67g2m
+  - 01m8rsd50cxe6bh19svpnan34x

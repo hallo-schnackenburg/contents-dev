@@ -1,0 +1,18 @@
+id: 01m8rsect34hnj4d818szdsp0d
+type: object
+kind: image
+title: Taufengel in der St. Nicolai Kirche
+alt: Taufengel in der St. Nicolai Kirche
+caption: Taufengel in der St. Nicolai Kirche
+parents:
+  - 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Schubertiaden_003_Priess.jpg
+    path: files/e0/af/e0af81e43cf94a33e4594f325357cdaa431af2660123e085dabb9590f7f31903/original.jpg
+    sha256: e0af81e43cf94a33e4594f325357cdaa431af2660123e085dabb9590f7f31903
+    mime: image/jpeg
+    bytes: 609465
+notes: Importiert von https://schnackenburg.de/wp-content/uploads/Schubertiaden_003_Priess.jpg
+tags:
+  - _import

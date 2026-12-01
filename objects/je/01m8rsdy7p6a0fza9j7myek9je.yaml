@@ -1,0 +1,18 @@
+id: 01m8rsdy7p6a0fza9j7myek9je
+type: object
+kind: image
+title: Zeitgeschichte am Woodhenge in Restorf
+alt: Zeitgeschichte am Woodhenge in Restorf
+caption: Zeitgeschichte am Woodhenge in Restorf
+parents:
+  - 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Hoehbeck_001_Priess-2.jpg
+    path: files/5d/22/5d2261a03e8a271f29eda92c0234317de1f2844470eee63b6d57d628469c8551/original.jpg
+    sha256: 5d2261a03e8a271f29eda92c0234317de1f2844470eee63b6d57d628469c8551
+    mime: image/jpeg
+    bytes: 1025376
+notes: Importiert von https://schnackenburg.de/wp-content/uploads/Hoehbeck_001_Priess-2.jpg
+tags:
+  - _import

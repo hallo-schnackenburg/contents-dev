@@ -1,0 +1,18 @@
+id: 01m8rsf20xekfd5wrvrhpdfr7h
+type: object
+kind: image
+title: IMG_4803-Kopie.jpeg
+alt: IMG_4803-Kopie.jpeg
+caption: IMG_4803-Kopie.jpeg
+parents:
+  - 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: IMG_4803-Kopie.jpeg
+    path: files/f2/c4/f2c437b7a3899f472d8320581bcb2bd6980e175ca15bc7147716b6987192504d/original.jpg
+    sha256: f2c437b7a3899f472d8320581bcb2bd6980e175ca15bc7147716b6987192504d
+    mime: image/jpeg
+    bytes: 600839
+notes: Importiert von https://schnackenburg.de/wp-content/uploads/IMG_4803-Kopie.jpeg
+tags:
+  - _import

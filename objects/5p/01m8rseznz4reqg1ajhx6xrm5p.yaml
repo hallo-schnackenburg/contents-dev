@@ -1,0 +1,18 @@
+id: 01m8rseznz4reqg1ajhx6xrm5p
+type: object
+kind: image
+title: Landfrauen_Logo.jpg
+alt: Landfrauen_Logo.jpg
+caption: Landfrauen_Logo.jpg
+parents:
+  - 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Landfrauen_Logo.jpg
+    path: files/04/08/04082546bdd268c132ef9ef59c57c8baacdc79db035f421f555c00e797f63717/original.jpg
+    sha256: 04082546bdd268c132ef9ef59c57c8baacdc79db035f421f555c00e797f63717
+    mime: image/jpeg
+    bytes: 87671
+notes: Importiert von https://schnackenburg.de/wp-content/uploads/Landfrauen_Logo.jpg
+tags:
+  - _import

@@ -6,9 +6,9 @@ text:
   body: |
     ## Geschichte aktiv erleben
 
-    ![KI-generiert](https://schnackenburg.de/wp-content/uploads/2026/03/Virtueller-Stadtrundgang_01.jpg)
+    ![KI-generiert](object:01m8rseftgngywgre88xsawrt2)
 
-    ![](https://schnackenburg.de/wp-content/uploads/2026/03/Virtueller-Stadtrundgang_02.jpg)
+    ![](object:01m8rsefxcwrhj5h8bfbys6s2f)
 
     **Haben Sie sich jemals gefragt, wie Schnackenburg vor 100 Jahren aussah? Mit dem virtuellen Stadtrundgang der Future History App wird die Vergangenheit lebendig!**
 
@@ -37,7 +37,7 @@ text:
 
     Oder **[Hier](https://www.future-history.eu/de/fh-entdecken-map?y=51.31491849367987&x=9.460614849999956&z=6&k=&d=all&s=dist&a=8354)** am PC entdecken.
 
-    ![Foto: B. Vogt](https://schnackenburg.de/wp-content/uploads/2025/10/EJZ_01-2.jpg)
+    ![Foto: B. Vogt](object:01m8rseg27st3ygg82hgmcks1b)
   teaser: |
     Über 100 Orte. Unzählige Geschichten. Zeitreise durch Schnackenburg, Gummern, Kapern und Holtorf. Mit der Future History App – kostenlos und jederzeit.
 tags:
@@ -51,3 +51,7 @@ tags:
   - Virtuell
   - _wp-6349
   - _import
+objects:
+  - 01m8rseftgngywgre88xsawrt2
+  - 01m8rsefxcwrhj5h8bfbys6s2f
+  - 01m8rseg27st3ygg82hgmcks1b

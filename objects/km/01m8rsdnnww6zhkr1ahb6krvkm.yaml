@@ -1,0 +1,18 @@
+id: 01m8rsdnnww6zhkr1ahb6krvkm
+type: object
+kind: image
+title: "Historische Postkarte von 1919 (Quelle: Wendland-Archiv)"
+alt: "Historische Postkarte von 1919 (Quelle: Wendland-Archiv)"
+caption: "Historische Postkarte von 1919 (Quelle: Wendland-Archiv)"
+parents:
+  - 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Holtorff_003.jpeg
+    path: files/9b/b6/9bb60fc6180bec82ee521f5aaf03b239bd511a5540bce77d58fa05211eb4c011/original.jpg
+    sha256: 9bb60fc6180bec82ee521f5aaf03b239bd511a5540bce77d58fa05211eb4c011
+    mime: image/jpeg
+    bytes: 741323
+notes: Importiert von https://schnackenburg.de/wp-content/uploads/Holtorff_003.jpeg
+tags:
+  - _import

@@ -1,0 +1,18 @@
+id: 01m8rsdyjb4bz4ay2nxw33jmg7
+type: object
+kind: image
+title: Höhbeck-Museum in Vietze
+alt: Höhbeck-Museum in Vietze
+caption: Höhbeck-Museum in Vietze
+parents:
+  - 01m8rsd21tfn8yat8f7w0hcamt
+files:
+  - role: main
+    original_name: Hoehbeck_001_Priess.jpg
+    path: files/06/8a/068aaac929701df4e4724645fbd75dba82ca08cba41e6e5bd2ff468ae268c0ff/original.jpg
+    sha256: 068aaac929701df4e4724645fbd75dba82ca08cba41e6e5bd2ff468ae268c0ff
+    mime: image/jpeg
+    bytes: 613640
+notes: Importiert von https://schnackenburg.de/wp-content/uploads/Hoehbeck_001_Priess.jpg
+tags:
+  - _import

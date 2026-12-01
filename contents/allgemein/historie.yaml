@@ -2,7 +2,7 @@ id: historie
 type: content
 title: Historie
 published: 2024-05-30
-about: [sonstige/schnackenburg, sonstige/luetkenwisch, sonstige/marktplatz, sonstige/hermann-ahrens-bruecke]
+about: [ sonstige/schnackenburg, sonstige/luetkenwisch, sonstige/marktplatz, sonstige/hermann-ahrens-bruecke ]
 text:
   body: |
     ## Schnackenburger Geschichte
@@ -11,7 +11,7 @@ text:
 
     ### Eine bewegte Geschichte im Vierländereck
 
-    ![Schnackenburg 1754 (Quelle: Archivinformationssystem Niedersachsen Bremen, Karte der Landesgrenze im Bereich Schnackenburg, Zeichner G. D. Michaelsen)](https://schnackenburg.de/wp-content/uploads/Historie_001.jpg)
+    ![Schnackenburg 1754 (Quelle: Archivinformationssystem Niedersachsen Bremen, Karte der Landesgrenze im Bereich Schnackenburg, Zeichner G. D. Michaelsen)](object:01m8rsd57zkvsrsh296wt8bbfn)
 
     #### 1218 – 2024
 
@@ -25,9 +25,9 @@ text:
 
     Die Stadt selbst war über die Jahrhunderte immer wieder Überschwemmungen durch Deichbrüche und verheerenden Feuersbrünsten ausgesetzt. Der letzte große Brand von 1728 hat die Stadt bis auf die romanische Backsteinkirche vollständig zerstört. Die danach aufgebaute neue Stadt mit zahlreichen schmuckvoll verzierten Fachwerkhäusern steht heute aufgrund ihrer geschichtlichen und städtebaulichen Bedeutung unter Denkmalschutz. Das es einmal sogar Torhäuser in Schnackenburg gab ist im [Stadtwappen](https://www.future-history.eu/de/ansicht/stadtwappen-schnackenburg-1929-stephan) erkennbar. Bereits Anfang des 17. Jahrhunderts gab es einen Fährbetrieb über die Elbe zwischen Schnackenburg und dem gegenüberliegenden Lütkenwisch in Brandenburg. Mit der [Elbfähre “Ilka”](https://www.future-history.eu/de/ansicht/elbfaehre-schnackenburg-1928-stephan) wurde diese historische Verbindung nach der Wende wiederbelebt.
 
-    ![Fliegeraufnahme 1930er Jahre (Quelle: Werbekarte des Gasthofs Deutsches Haus, Burghard  Kulow / Wendland-Archiv)](https://schnackenburg.de/wp-content/uploads/Historie_001.jpeg)
+    ![Fliegeraufnahme 1930er Jahre (Quelle: Werbekarte des Gasthofs Deutsches Haus, Burghard  Kulow / Wendland-Archiv)](object:01m8rsd5ecwa8qsvycg8jzdzps)
 
-    ![Erste Holzbrücke über den Aland](https://schnackenburg.de/wp-content/uploads/Historie_003.jpg)
+    ![Erste Holzbrücke über den Aland](object:01m8rsd5kemx791eg7mjm9mb5k)
 
     #### 19. Jahrhundert
 
@@ -48,7 +48,7 @@ text:
     oder ein virtueller Stadtrundgang mit der Future History App:
     [Virtueller Stadtrundgang](https://schnackenburg.de/historie/virtueller-stadtrundgang-2/)
 
-    ![Zollboot "Schnackenburg" 1960er Jahre (Quelle: Christoph  Meyer / Wendland-Archiv)](https://schnackenburg.de/wp-content/uploads/Historie_004-1.jpeg)
+    ![Zollboot "Schnackenburg" 1960er Jahre (Quelle: Christoph  Meyer / Wendland-Archiv)](object:01m8rsd5rnjrp3941hn7m48k87)
 
     ## Stadtbild im Wandel
 
@@ -56,3 +56,8 @@ text:
 tags:
   - _wp-396
   - _import
+objects:
+  - 01m8rsd57zkvsrsh296wt8bbfn
+  - 01m8rsd5ecwa8qsvycg8jzdzps
+  - 01m8rsd5kemx791eg7mjm9mb5k
+  - 01m8rsd5rnjrp3941hn7m48k87
