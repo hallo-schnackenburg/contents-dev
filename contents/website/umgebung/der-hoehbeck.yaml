@@ -6,7 +6,7 @@ text:
   body: |
     ## Ein Berg mit Geschichte
 
-    ![Zeitgeschichte am Woodhenge in Restorf](https://schnackenburg.de/wp-content/uploads/Hoehbeck_001_Priess-2.jpg)
+    ![Zeitgeschichte am Woodhenge in Restorf](object:01m8rsdy7p6a0fza9j7myek9je)
 
     ### Höhbeck
 
@@ -16,9 +16,9 @@ text:
 
     Der Höhbeck bietet zahlreiche Möglichkeiten für Freizeitaktivitäten und Erholung. Wanderer und Naturfreunde finden ein gut ausgeschildertes Wegenetz vor, das sie durch die schönsten Teile der Region führt. Die Wanderwege bieten abwechslungsreiche Strecken durch Wälder, entlang von Seen und über offene Wiesen, immer begleitet von der Möglichkeit, die reichhaltige Tier- und Pflanzenwelt zu entdecken. Für Radfahrer gibt es ebenfalls attraktive Routen, die sich durch die hügelige Landschaft schlängeln und atemberaubende Ausblicke auf die Elbe und die umliegende Natur bieten. Besonders die Strecke entlang des Elberadwegs ist bei Radfahrern beliebt und bietet eine perfekte Kombination aus sportlicher Betätigung und Naturgenuss. Ein weiteres Highlight ist der Aussichtsturm an der Schwedenschanze, der einen weiten Blick über die Elbtalaue und die umliegende Landschaft bietet. Der Turm ist ein beliebtes Ausflugsziel und bietet bei klarem Wetter eine Fernsicht, die weit über die Elbe hinaus reicht.
 
-    ![Aussichtsturm an der Schwedenschanze](https://schnackenburg.de/wp-content/uploads/Hoehbeck_002_Priess.jpg)
+    ![Aussichtsturm an der Schwedenschanze](object:01m8rsdyctr9htk0nggscwvcrj)
 
-    ![Höhbeck-Museum in Vietze](https://schnackenburg.de/wp-content/uploads/Hoehbeck_001_Priess.jpg)
+    ![Höhbeck-Museum in Vietze](object:01m8rsdyjb4bz4ay2nxw33jmg7)
 
     #### Besiedlung seit der Bronzezeit
 
@@ -27,3 +27,7 @@ tags:
   - Höhbeck
   - _wp-2548
   - _import
+objects:
+  - 01m8rsdy7p6a0fza9j7myek9je
+  - 01m8rsdyctr9htk0nggscwvcrj
+  - 01m8rsdyjb4bz4ay2nxw33jmg7
