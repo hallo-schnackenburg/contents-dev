@@ -1,9 +1,12 @@
 id: 01m8rsepa362g0new7vvmeh9bd
 type: object
 kind: image
-title: 2024 08 10 1
-alt: Jubiläumsfeier zum 100-jährigen Bestehen des DRK-Ortsvereins 2024 ©DRK-Ortsverein Schnackenburg
-caption: Jubiläumsfeier zum 100-jährigen Bestehen des DRK-Ortsvereins 2024 ©DRK-Ortsverein Schnackenburg
+title: Festzelt des DRK-Ortsvereins Schnackenburg bei der 100-Jahr-Feier 2024
+alt: Viele Menschen sitzen an Bierzeltbänken unter einem weißen Festzelt mit der
+  Aufschrift "Deutsches Rotes Kreuz" und einem roten Kreuz. Im Hintergrund sind
+  weitere Zeltbereiche und Personen zu sehen.
+caption: Gäste sitzen im Festzelt des DRK-Ortsvereins Schnackenburg bei der
+  Jubiläumsfeier zum 100-jährigen Bestehen 2024.
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +19,9 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/2024-08-10-1.jpg
 tags:
   - _import
+  - DRK
+  - Vereine
+  - Veranstaltungen
+  - Schnackenburg
+  - _korrigiert
+subtype: photo
