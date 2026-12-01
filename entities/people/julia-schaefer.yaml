@@ -5,3 +5,4 @@ relations:
   - kind: deputy_mayor
     with: schnackenburg
     period: /2026
+gender: female
