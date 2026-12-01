@@ -6,7 +6,7 @@ text:
   body: |
     ## Kunsträume in Schnackenburg
 
-    ![](https://schnackenburg.de/wp-content/uploads/Elbe-5_000.jpg)
+    ![](object:01m8rsd5yppftnyshdqyv39e8e)
 
     Wir laden Sie herzlich ein in die kleinste Stadt Niedersachsens, in das 2017 gegründete Kunsthaus. Gründungsmitglieder waren fünf Künstler/innen aus Schnackenburg. Ziel der Gruppe ist es, in dieser wunderschönen Umgebung Kunsträume zu schaffen, Kunst zu leben, zu erleben und dadurch schöpferisch zu bereichern.
 
@@ -28,3 +28,5 @@ text:
 tags:
   - _wp-3639
   - _import
+objects:
+  - 01m8rsd5yppftnyshdqyv39e8e
