@@ -6,7 +6,7 @@ text:
   body: |
     ## Mit Rundumblick
 
-    ![Blick vom Aussichtsturm am Hafen](https://schnackenburg.de/wp-content/uploads/Aussichtstuerme_000.jpg)
+    ![Blick vom Aussichtsturm am Hafen](object:01m8rsdcscjxwhshxw2gb45v2w)
 
     ### Panoramablick über Schnackenburg und Elbtalaue
 
@@ -16,9 +16,9 @@ text:
 
     Bereits in den 1970er Jahren gab es in Niedersachsen entlang der Elbe mehrere Aussichtstürme, die einen Blick in die damalige DDR erlaubten. Diese Türme waren mit der Zeit in die Jahre gekommen. Im Rahmen eines Projektes des Biosphärenreservats Niedersächsische Elbtalaue wurden diese 2010 durch neue höhere Aussichtstürme ersetzt. Der Aussichtsturm in Schnackenburg stand schon immer an der heutigen Stelle auf der Deichkrone am Hafen. Der alte Turm war lediglich acht Meter hoch und somit sechs Meter kleiner als der heutige Turm. Weitere Aussichtstürme dieser Art befinden sich auf dem Höhbeck an der Schwedenschanze und in Grippel.
 
-    ![Aussichtsturm am Hafen](https://schnackenburg.de/wp-content/uploads/Aussichtsturm-1-web.jpg)
+    ![Aussichtsturm am Hafen](object:01m8rsdcv9aqezmxrj2k3x0w3e)
 
-    ![Blick vom Aussichtsturm an der Schwedenschanze](https://schnackenburg.de/wp-content/uploads/threema-20221006-154006736.jpg)
+    ![Blick vom Aussichtsturm an der Schwedenschanze](object:01m8rsdcyew87y8swrk9bt3cvv)
 
     #### Vogelbeobachtung
 
@@ -30,3 +30,7 @@ tags:
   - Schnackenburg
   - _wp-2038
   - _import
+objects:
+  - 01m8rsdcscjxwhshxw2gb45v2w
+  - 01m8rsdcv9aqezmxrj2k3x0w3e
+  - 01m8rsdcyew87y8swrk9bt3cvv

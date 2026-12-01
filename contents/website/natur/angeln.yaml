@@ -4,7 +4,7 @@ title: Angeln
 published: 2025-01-13
 text:
   body: |
-    ![](https://schnackenburg.de/wp-content/uploads/Auenlandschaft-47.jpg)
+    ![](object:01m8rsdcbhn4fztwjhcyzg4dpm)
 
     #### Eines der schönsten Angelreviere Norddeutschlands
 
@@ -14,9 +14,9 @@ text:
 
     Von der Landesgrenze zu Sachsen-Anhalt an Elbkilometer 472,6 bis Höhe Holtorf befindet sich das Schnackenburger Angelrevier. Um geeignete Flussabschnitte an Elbe und Aland erreichen zu können, wurden zusätzlich zu den auf öffentlichen Wegen zu erreichenden Parkplätzen gesonderte Einstellplätze durch eine naturschutzrechtliche Befreiung geschaffen. Darüber hinaus ist das Befahren des Biosphärenreservats zu Angelzwecken grundsätzlich nicht gestattet und zwingend zu beachten.
 
-    ![Angelrevier Schnackenburg (Quelle: Biospärenreservatsverwaltung Niedersächsische Elbtalaue. Karte: Auszug aus den Geobasisdaten der Niedersächsischen Vermessungs- und Katasterverwaltung 2023)](https://schnackenburg.de/wp-content/uploads/Angeln_002-1.jpg)
+    ![Angelrevier Schnackenburg (Quelle: Biospärenreservatsverwaltung Niedersächsische Elbtalaue. Karte: Auszug aus den Geobasisdaten der Niedersächsischen Vermessungs- und Katasterverwaltung 2023)](object:01m8rsdcg6hzdm2mq2p7z8cza2)
 
-    ![Schnackenburger Hafen](https://schnackenburg.de/wp-content/uploads/Angeln_003_Priess.jpg)
+    ![Schnackenburger Hafen](object:01m8rsdcmwjhn353ef9mc4s4r6)
 
     #### Weitere Informationen und Angelkarten
 
@@ -32,3 +32,7 @@ tags:
   - Schnackenburg
   - _wp-1921
   - _import
+objects:
+  - 01m8rsdcbhn4fztwjhcyzg4dpm
+  - 01m8rsdcg6hzdm2mq2p7z8cza2
+  - 01m8rsdcmwjhn353ef9mc4s4r6
