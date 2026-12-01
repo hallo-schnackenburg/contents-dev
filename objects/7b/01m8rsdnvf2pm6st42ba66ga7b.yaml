@@ -1,9 +1,10 @@
 id: 01m8rsdnvf2pm6st42ba66ga7b
 type: object
 kind: image
-title: 20230925 070557
-alt: Landschaft um Holtorf
-caption: Landschaft um Holtorf
+title: Rinder auf einer Weide bei Holtorf
+alt: Zwei helle Rinder auf einer grasbewachsenen Weide am Morgen, dahinter ein
+  Strauchgürtel und ein kahler Baum unter einem blassen Himmel.
+caption: Rinder grasen auf einer Weide in der Landschaft um Holtorf.
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +17,8 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/20230925_070557.jpg
 tags:
   - _import
+  - Holtorf
+  - Natur
+  - Leben im Grünen
+  - Ortsteile
+subtype: photo
