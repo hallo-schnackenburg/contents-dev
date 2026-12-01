@@ -1,7 +1,7 @@
 id: schnackenburg/marktplatz
 type: place
 name: Marktplatz
-parent: schnackenburg/am-markt
+parent: schnackenburg
 location:
   lat: 53.037062
   lon: 11.567188
