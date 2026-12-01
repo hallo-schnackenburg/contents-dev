@@ -1,3 +1,7 @@
 id: julia-schaefer
 type: person
 name: Julia Schäfer
+relations:
+  - kind: deputy_mayor
+    with: schnackenburg
+    period: /2026
