@@ -1,9 +1,10 @@
 id: 01m8rsexpk1x555cdfpjhefe6a
 type: object
 kind: image
-title: 20250306 194949
-alt: Der Vorstand
-caption: Der Vorstand
+title: Vorstand des gemischten Chors
+alt: Vier Frauen stehen nebeneinander vor einer Backsteinwand, hinter ihnen
+  hängt ein gemaltes Bild mit einem Turm und Fachwerkhäusern.
+caption: Der Vorstand des gemischten Chors Schnackenburg.
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +17,8 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/20250306_194949.jpg
 tags:
   - _import
+  - Chor
+  - Vereine
+  - Schnackenburg
+  - Kultur und Veranstaltungen
+subtype: photo
