@@ -1,0 +1,13 @@
+id: 01m8s65wadk6mcjsm0aq0rxbft
+type: event
+name: Osterfeuer
+recurring: true
+schedule: jährlich am Samstag vor Ostern
+places:
+  - 01m8s66y5n511hy9mz1z8ex3np
+organizers:
+  - freiwillige-feuerwehr
+tags:
+  - Osterfeuer
+  - Brauchtum
+  - Ostern
