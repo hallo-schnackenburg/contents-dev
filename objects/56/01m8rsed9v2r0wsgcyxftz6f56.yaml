@@ -1,9 +1,11 @@
 id: 01m8rsed9v2r0wsgcyxftz6f56
 type: object
 kind: image
-title: 20230812 154131
-alt: Großer Andrang bei buntem Programm
-caption: Großer Andrang bei buntem Programm
+title: Stadtfest am Marktplatz mit Chor auf der Bühne
+alt: Viele Zuschauer sitzen und stehen unter Bäumen auf einem Platz vor einer
+  Bühne, auf der ein Chor singt. Im Vordergrund sitzen Frauen auf einer gelben
+  Bank, links fotografiert ein Mann mit erhobenem Arm.
+caption: Großer Andrang bei buntem Programm beim Stadtfest zur 650-Jahr-Feier.
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +18,8 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/20230812_154131.jpg
 tags:
   - _import
+  - Veranstaltungen
+  - Kultur und Veranstaltungen
+  - Chor
+  - Schnackenburg
+subtype: photo
