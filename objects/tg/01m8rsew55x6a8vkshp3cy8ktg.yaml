@@ -1,9 +1,13 @@
 id: 01m8rsew55x6a8vkshp3cy8ktg
 type: object
 kind: image
-title: "1"
-alt: Auftritt in den 1980er Jahren
-caption: Auftritt in den 1980er Jahren
+title: Chor vor altem Backsteinhaus 80er Jahre
+alt: Eine Gruppe von Sängerinnen und Sängern in weißen Blusen und dunklen Röcken
+  bzw. dunklen Anzügen steht im Freien vor einem Backsteinhaus mit weißem
+  Fenster. Ein Dirigent mit dem Rücken zur Kamera leitet den Chor, und links im
+  Bild sitzen und stehen einige Männer in Mützen.
+caption: Der gemischte Chor singt im Freien vor einem Backsteinhaus, in den
+  1980er Jahren.
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +20,9 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/1.jpg
 tags:
   - _import
+  - Chor
+  - Vereine
+  - Kultur und Veranstaltungen
+  - Schnackenburg
+  - _korrigiert
+subtype: photo
