@@ -1,9 +1,9 @@
 id: 01m8rsd9qyescwkbw6jt1wb9am
 type: object
 kind: image
-title: 20240520 105141
-alt: Grenzlandmuseum Schnackenburg
-caption: Grenzlandmuseum Schnackenburg
+title: Grenzlandmuseum Schnackenburg, Ausstellung zur Zollgeschichte
+alt: Eine Aufnahme aus dem Grenzlandmuseum Schnackenburg.
+caption: Blick in das Grenzlandmuseum Schnackenburg.
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +16,8 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/20240520_105141.jpg
 tags:
   - _import
+  - Grenzland
+  - Geschichte
+  - Historie
+  - Zoll
+  - Schnackenburg
