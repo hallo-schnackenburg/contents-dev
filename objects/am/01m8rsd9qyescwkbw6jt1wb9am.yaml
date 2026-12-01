@@ -1,7 +1,7 @@
 id: 01m8rsd9qyescwkbw6jt1wb9am
 type: object
 kind: image
-title: Grenzlandmuseum Schnackenburg, Ausstellung zur Zollgeschichte
+title: Grenzlandmuseum Schnackenburg
 alt: Eine Aufnahme aus dem Grenzlandmuseum Schnackenburg.
 caption: Blick in das Grenzlandmuseum Schnackenburg.
 parents:
@@ -21,3 +21,5 @@ tags:
   - Historie
   - Zoll
   - Schnackenburg
+date: "2022"
+description: Ausstellung zur Zollgeschichte, im alten Fischerhaus
