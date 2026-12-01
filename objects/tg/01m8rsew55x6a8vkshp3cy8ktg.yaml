@@ -1,9 +1,9 @@
 id: 01m8rsew55x6a8vkshp3cy8ktg
 type: object
 kind: image
-title: "1"
-alt: Auftritt in den 1980er Jahren
-caption: Auftritt in den 1980er Jahren
+title: Gemischter Chor Schnackenburg, Auftritt in den 1980er Jahren
+alt: Mehrere Menschen stehen bei einem Auftritt nebeneinander und singen.
+caption: Der Gemischte Chor Schnackenburg bei einem Auftritt in den 1980er Jahren.
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +16,6 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/1.jpg
 tags:
   - _import
+  - Chor
+  - Vereine
+  - Kultur und Veranstaltungen
