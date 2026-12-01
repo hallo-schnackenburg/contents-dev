@@ -1,9 +1,7 @@
 id: 01m8rseg27st3ygg82hgmcks1b
 type: object
 kind: image
-title: "Foto: B. Vogt"
-alt: "Foto: B. Vogt"
-caption: "Foto: B. Vogt"
+title: "EJZ 01 2"
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +14,4 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/10/EJZ_01-2.jpg
 tags:
   - _import
+license: "Foto: B. Vogt"

@@ -1,9 +1,7 @@
 id: 01m8rsdexhh8vfajhzxc4v4h9f
 type: object
 kind: image
-title: © Stephan Prieß
-alt: © Stephan Prieß
-caption: © Stephan Prieß
+title: Threema 20211028 111104428
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +14,4 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/threema-20211028-111104428.jpg
 tags:
   - _import
+license: © Stephan Prieß

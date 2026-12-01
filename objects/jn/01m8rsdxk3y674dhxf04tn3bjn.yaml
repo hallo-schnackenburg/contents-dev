@@ -1,9 +1,7 @@
 id: 01m8rsdxk3y674dhxf04tn3bjn
 type: object
 kind: image
-title: ©Köpke Kreativ
-alt: ©Köpke Kreativ
-caption: ©Köpke Kreativ
+title: Koepke Kreativ 11
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +14,4 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/Koepke-Kreativ-11.jpg
 tags:
   - _import
+license: ©Köpke Kreativ

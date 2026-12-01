@@ -1,9 +1,7 @@
 id: 01m8rsd30cmy1xcmkqdk53nhtx
 type: object
 kind: image
-title: dots.png
-alt: dots.png
-caption: dots.png
+title: Dots
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
