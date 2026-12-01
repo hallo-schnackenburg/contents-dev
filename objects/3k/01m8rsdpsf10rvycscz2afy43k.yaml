@@ -1,9 +1,12 @@
 id: 01m8rsdpsf10rvycscz2afy43k
 type: object
 kind: image
-title: "2fe562f4d80f3904b43bead64d2aec3273394091"
-alt: "Historische Postkarte (Quelle: Wendland-Archiv)"
-caption: "Historische Postkarte (Quelle: Wendland-Archiv)"
+title: Postkarte „Gruss aus Capern“ mit vier Ansichten
+alt: "Historische Postkarte mit vier Schwarzweißfotos: eine Dorfstraße mit
+  Bäumen, ein reetgedecktes Schulhaus mit Zaun, eine Backsteinkirche mit Turm
+  und eine Gastwirtschaft. Unten steht „Gruss aus Capern“."
+caption: Historische Ansichtskarte mit Dorfstraße, Schulhaus, Kirche und der
+  Gastwirtschaft von Aug. Göde in Capern.
 parents:
   - 01m8sc3jtvvf5c1w5a5gzydrpz
 files:
@@ -17,3 +20,8 @@ notes: Importiert von
   https://schnackenburg.de/wp-content/uploads/2fe562f4d80f3904b43bead64d2aec3273394091.jpeg
 tags:
   - _import
+  - Kapern
+  - Historie
+  - Kirche
+  - Geschichte
+  - Ortsteile
