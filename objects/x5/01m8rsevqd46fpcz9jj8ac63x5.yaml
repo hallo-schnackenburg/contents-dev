@@ -1,7 +1,7 @@
 id: 01m8rsevqd46fpcz9jj8ac63x5
 type: object
 kind: image
-title: "2"
+title: Lied an Schnackenburg (Liedtext)
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -14,3 +14,15 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/2.jpg
 tags:
   - _import
+  - Schnackenburg
+  - Geschichte
+  - Kultur und Veranstaltungen
+  - Chor
+  - Kirche
+  - _korrigiert
+subtype: drawing
+caption: Der Liedtext „Lied an Schnackenburg“ mit Zeichnungen von Kirchturm und
+  Fahnenmast.
+alt: Gedruckter Liedtext „Lied an Schnackenburg“ mit Text von Martin Heuke und
+  Musik von Ewald Köhn, flankiert von einer Zeichnung einer Kirche und eines
+  Fahnenmastes mit Wimpeln.
