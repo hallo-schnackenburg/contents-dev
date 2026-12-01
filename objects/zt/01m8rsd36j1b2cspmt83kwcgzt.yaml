@@ -1,7 +1,7 @@
 id: 01m8rsd36j1b2cspmt83kwcgzt
 type: object
 kind: image
-title: 04 1 1
+title: Logo mit Zielscheibe und Pfeil
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -14,3 +14,11 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/04-1-1.png
 tags:
   - _import
+  - Virtuell
+  - Historie
+  - _korrigiert
+subtype: drawing
+caption: Ein orangefarbenes Liniensymbol aus konzentrischen Kreisen, Punkten und
+  einem Pfeil.
+alt: "Orangefarbenes Liniensymbol auf hellgrauem Grund: konzentrische Kreise mit
+  einem Pfeil, der auf die Mitte zeigt, verbunden durch kleine Punkte."
