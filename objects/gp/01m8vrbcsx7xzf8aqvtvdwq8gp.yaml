@@ -1,6 +1,6 @@
 id: 01m8vrbcsx7xzf8aqvtvdwq8gp
 type: object
-title: "Winterbild 1"
+title: Winterliche Elblandschaft mit Schnee und Flusslauf
 kind: image
 parents:
   - 01m8vrb96d77vt8xys3t203bpe
@@ -36,3 +36,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Winterlicher Blick über eine schneebedeckte Elbniederung mit Wasserlauf
+  und kahlen Bäumen.
+alt: Weite schneebedeckte Fläche im Vordergrund, dahinter ein offenes Wasser mit
+  kahlen Bäumen am Ufer und blauer Himmel mit weißen Wolken.
+tags:
+  - Elbe
+  - Natur
+  - Leben im Grünen
+  - Winter
+  - _huebsch
