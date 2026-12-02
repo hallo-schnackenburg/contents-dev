@@ -1,6 +1,6 @@
 id: 01m8vq7hqpv7j3dmtrfregejds
 type: object
-title: "Winterbild 2"
+title: Winterlicher Blick auf Elbe und Hafen Schnackenburg, Januar 2026
 kind: image
 parents:
   - 01m8vq7d3b11tv2t1pyazq38x2
@@ -39,3 +39,19 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt eine winterliche Landschaft an der Elbe mit
+  schneebedeckten Wiesen, einem Waldstück und einem Steganlage am Ufer. Das Bild
+  entstand am 5. Januar 2026 mit einer Drohne. Der Ort ist nach Dateiname und
+  Bildinhalt die Gegend um Schnackenburg an der Elbe.
+caption: Luftaufnahme der verschneiten Elbe mit dem Bootsliegeplatz bei
+  Schnackenburg im Winter.
+alt: "Luftaufnahme einer verschneiten Landschaft: links ein Waldstück und
+  Häuser, in der Mitte eine Reihe kleiner Stege an einem Ufer, rechts ein
+  dunkles Fließgewässer zwischen schneebedeckten Wiesen unter bewölktem Himmel."
+tags:
+  - Elbe
+  - Schnackenburg
+  - Natur
+  - Leben im Grünen
+  - Virtuell
+  - _huebsch
