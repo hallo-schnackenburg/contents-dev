@@ -1,6 +1,6 @@
 id: 01m8w7hktcjkpsd3m53bv7dcvq
 type: object
-title: "Winterbild 2"
+title: Winterluftbild der Elbe mit Buhnen bei Schnackenburg
 kind: image
 parents:
   - 01m8w7hfkhs62abdestgx99fqc
@@ -39,3 +39,17 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt die verschneite Elbe mit einer Reihe von
+  Buhnen, die von den Ufern in den Fluss ragen, und dem angrenzenden
+  schneebedeckten Vorland. Links im Bild sind Bäume und einzelne Gebäude zu
+  erkennen. Die Aufnahme entstand am 5. Januar 2026 mit einer Drohne.
+caption: Luftbild der verschneiten Elbe mit den Buhnen im Winter.
+alt: "Luftaufnahme einer verschneiten Flusslandschaft: links ein schneebedeckter
+  Uferbereich mit Bäumen und Gebäuden, rechts ein dunkler Fluss, an dessen Ufer
+  mehrere Buhnen in das Wasser ragen. Der Himmel ist bewölkt."
+tags:
+  - Elbe
+  - Natur
+  - Winter
+  - Schnackenburg
+  - _huebsch
