@@ -1,6 +1,6 @@
 id: 01m8w8625vjdw5fb57zf66k878
 type: object
-title: "Winterbild 4"
+title: Winter über Schnackenburg und der Elbniederung, Luftbild
 kind: image
 parents:
   - 01m8w85yj1t4tsj0pjrsjta1b4
@@ -36,3 +36,19 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme, aufgenommen mit einer Drohne am 5. Januar 2026,
+  zeigt eine winterliche Landschaft mit schneebedeckten Feldern, Waldstreifen
+  und einem kleinen Dorf mit Straßen. Über dem Horizont steht die tiefe Sonne
+  unter einer geschlossenen Wolkendecke. Die Aufnahme dient als Winterbild der
+  Stadt Schnackenburg an der Elbe.
+caption: Luftaufnahme einer verschneiten Landschaft mit Dorf und Feldern im Winterlicht.
+alt: Luftbild einer verschneiten Ebene mit Feldern, Waldstreifen und einem Dorf
+  im Vordergrund. Die tief stehende Sonne bricht durch eine Wolkendecke und
+  färbt den Horizont orange.
+tags:
+  - Natur
+  - Leben im Grünen
+  - Ortsteile
+  - Elbe
+  - Schnackenburg
+  - _huebsch
