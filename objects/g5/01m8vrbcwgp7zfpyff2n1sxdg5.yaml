@@ -1,6 +1,6 @@
 id: 01m8vrbcwgp7zfpyff2n1sxdg5
 type: object
-title: "Winterbild 2"
+title: Winterlandschaft an der Elbe mit Hafenanlage bei Schnackenburg, Januar 2026
 kind: image
 parents:
   - 01m8vrb96d77vt8xys3t203bpe
@@ -36,3 +36,18 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt die Elbe im Winter mit schneebedeckten Ufern
+  und Wiesen. Am linken Ufer liegen eine Steganlage mit mehreren Booten sowie
+  einzelne Gebäude und Bäume. Die Aufnahme stammt vom 5. Januar 2026.
+caption: Luftaufnahme einer verschneiten Elblandschaft mit Steganlage und Fluss
+  im Winter.
+alt: "Luftaufnahme einer verschneiten Flusslandschaft: links ein Waldstück und
+  Häuser, in der Mitte Stege an einem Ufer, rechts ein breiter dunkler Fluss
+  zwischen schneebedeckten Wiesen unter bewölktem Himmel."
+tags:
+  - Elbe
+  - Natur
+  - Schnackenburg
+  - Leben im Grünen
+  - Veranstaltungen
+  - _huebsch
