@@ -1,6 +1,6 @@
 id: 01m8vkcks9xxrej3qm7z3tazka
 type: object
-title: "Winterbild 1"
+title: Winterluftbild der Elbe bei Schnackenburg, 2026
 kind: image
 parents:
   - 01m8vfj95f7p05nbqjnnw236be
@@ -39,3 +39,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: "Luftbild aus dem Winter: Die Elbe mit ihren schneebedeckten Buhnen und
+  Uferflächen bei Schnackenburg."
+alt: Luftaufnahme einer verschneiten Flusslandschaft. Ein Fluss zieht sich von
+  rechts nach links durch die weite, schneebedeckte Ebene, am Ufer stehen Reihen
+  von Buhnen und einige Bäume, links ein kleiner Waldstreifen unter dunkelgrauem
+  Himmel.
+tags:
+  - Elbe
+  - Natur
+  - Schnackenburg
+  - Historie
+  - _huebsch
