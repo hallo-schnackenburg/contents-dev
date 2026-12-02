@@ -1,6 +1,6 @@
 id: 01m8vq7hkz3bn9ahxjwjy39szz
 type: object
-title: "Winterbild 1"
+title: Winterliche Elblandschaft bei Schnackenburg, Januar 2026
 kind: image
 parents:
   - 01m8vq7d3b11tv2t1pyazq38x2
@@ -39,3 +39,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Verschneite Flusslandschaft mit offenem Wasser und blattlosen Bäumen
+  unter blauem Winterhimmel.
+alt: Weite verschneite Fläche im Vordergrund, dahinter ein breiter Wasserlauf
+  mit kahlen Bäumen am Ufer und einzelnen Sträuchern. Der Himmel ist blau mit
+  weißen Wolken.
+tags:
+  - Elbe
+  - Natur
+  - Leben im Grünen
+  - _huebsch
