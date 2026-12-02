@@ -1,6 +1,6 @@
 id: 01m8vhkvhq0jb1gsdxq39nnjtx
 type: object
-title: "Winterlandschaft Elbe"
+title: Winterlandschaft an der Elbe bei Schnackenburg, Januar 2026
 kind: image
 parents:
   - 01m8vfj95f7p05nbqjnnw236be
@@ -36,3 +36,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+subtype: photo
+caption: Schneebedeckte Elbniederung unter winterlichem Himmel.
+alt: Weite schneebedeckte Fläche im Vordergrund, dahinter ein Fluss mit offenem
+  Wasser, kahle Bäume am gegenüberliegenden Ufer und blauer Himmel mit Wolken.
+tags:
+  - Elbe
+  - Natur
+  - Leben im Grünen
+  - _huebsch
