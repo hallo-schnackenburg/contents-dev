@@ -1,6 +1,6 @@
 id: 01m8vqnasp4ez80vq2jgdmqgds
 type: object
-title: "Winterbild 1"
+title: Winterliche Elbelandschaft bei Schnackenburg, Januar 2026
 kind: image
 parents:
   - 01m8vqn6673cbpmbw0fz8q3n2v
@@ -39,3 +39,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Schneebedeckte Ufer und offene Wasserfläche der Elbe an einem sonnigen
+  Wintertag.
+alt: Weite schneebedeckte Fläche im Vordergrund, dahinter ein Fluss mit offenem
+  Wasser, kahle Bäume am gegenüberliegenden Ufer und blauer Himmel mit Wolken.
+tags:
+  - Elbe
+  - Natur
+  - Winter
+  - _huebsch
