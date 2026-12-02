@@ -1,6 +1,6 @@
 id: 01m8vqnax7wbpayc76npcnvq5z
 type: object
-title: "Winterbild 2"
+title: Winterliche Elbelandschaft bei Schnackenburg, Januar 2026
 kind: image
 parents:
   - 01m8vqn6673cbpmbw0fz8q3n2v
@@ -39,3 +39,19 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt die Elbe bei Schnee, mit mehreren schmalen
+  Buhnen, die von den Ufern in den Fluss ragen. Links liegen verschneite
+  Waldflächen und ein kleiner Ort mit Gebäuden, rechts weite, schneebedeckte
+  Flächen. Nach Angaben der Person, die das Bild kennt, handelt es sich nicht um
+  eine Steganlage, sondern um Buhnen in der Elbe.
+caption: Die Elbe mit ihren Buhnen im winterlichen Schnee, Luftbild im Januar 2026.
+alt: "Luftbild einer verschneiten Flusslandschaft: Ein breiter Fluss zieht sich
+  von rechts nach links durch die Landschaft, von den Ufern ragen mehrere
+  schmale Buhnen ins Wasser. Links stehen Bäume und Gebäude, rechts liegen
+  weite, schneebedeckte Flächen unter bewölktem Himmel."
+tags:
+  - Elbe
+  - Winter
+  - Natur
+  - Schnackenburg
+  - _huebsch
