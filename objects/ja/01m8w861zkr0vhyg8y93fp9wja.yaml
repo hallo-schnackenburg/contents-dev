@@ -1,6 +1,6 @@
 id: 01m8w861zkr0vhyg8y93fp9wja
 type: object
-title: "Winterbild 1"
+title: Winterliche Elbelandschaft mit schneebedecktem Ufer
 kind: image
 parents:
   - 01m8w85yj1t4tsj0pjrsjta1b4
@@ -36,3 +36,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Verschneites Elbufer unter blauem Himmel mit Blick auf das Wasser und
+  kahle Bäume.
+alt: Weite verschneite Fläche im Vordergrund, dahinter ein offenes Gewässer mit
+  kahlen Bäumen am Ufer, darüber ein blauer Himmel mit Wolken.
+tags:
+  - Elbe
+  - Natur
+  - Leben im Grünen
+  - _huebsch
