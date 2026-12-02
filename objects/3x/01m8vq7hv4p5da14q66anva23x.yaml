@@ -1,6 +1,6 @@
 id: 01m8vq7hv4p5da14q66anva23x
 type: object
-title: "Winterbild 4"
+title: Winterlandschaft mit Dorf im Schnee bei Schnackenburg, Januar 2026
 kind: image
 parents:
   - 01m8vq7d3b11tv2t1pyazq38x2
@@ -39,3 +39,20 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt eine verschneite Landschaft mit einem Dorf,
+  Feldern, Baumreihen und einer Straße, aufgenommen im Winter bei tiefstehender
+  Sonne unter einer geschlossenen Wolkendecke. Das Bild entstand laut
+  Aufnahmedatum am 5. Januar 2026. Ort und Ortsteil sind auf dem Bild nicht
+  eindeutig zu erkennen.
+caption: Luftaufnahme einer verschneiten Winterlandschaft mit Dorf und weiten
+  Feldern bei tiefstehender Sonne.
+alt: Luftaufnahme einer weiten, verschneiten Ebene mit einzelnen Gehöften und
+  Baumreihen. Am linken Bildrand verläuft eine Straße, die Wolkendecke ist am
+  Himmel dicht, und am Horizont leuchtet die tiefstehende Sonne.
+tags:
+  - Natur
+  - Leben im Grünen
+  - Ortsteile
+  - Elbe
+  - Grünes Band
+  - _huebsch
