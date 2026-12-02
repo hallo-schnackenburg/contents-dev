@@ -1,0 +1,41 @@
+id: 01m8vpf5xyb8n9rgd6yvf3vr4k
+type: object
+title: "Winterbild 4"
+kind: image
+parents:
+  - 01m8vpez3wffjf9t2gj51rga0a
+subtype: photo
+date: 2026-01-05
+origin:
+  by:
+    - 01m8vpf0y4frg0mz8362a8yxgr
+files:
+  - role: main
+    original_name: DJI_20260105140120_0064_D.JPG
+    path: files/3a/8c/3a8c870900b76fe341be5226bbe11868c8cdcb8adb2e0dd0dcb34542b82bc931/original.jpg
+    sha256: 3a8c870900b76fe341be5226bbe11868c8cdcb8adb2e0dd0dcb34542b82bc931
+    mime: image/jpeg
+    bytes: 11087872
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/3a/8c/3a8c870900b76fe341be5226bbe11868c8cdcb8adb2e0dd0dcb34542b82bc931/preview-400.a2d6e9d524f1.jpg
+        sha256: a2d6e9d524f1273839d608d853e7ca0af1c0621bef1d4396f5447a922ede2bac
+        mime: image/jpeg
+        bytes: 37476
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/3a/8c/3a8c870900b76fe341be5226bbe11868c8cdcb8adb2e0dd0dcb34542b82bc931/web-2000.61ccb26221c5.jpg
+        sha256: 61ccb26221c526b6142f28927c4643b09fe8111a4470ba606667ea633d39b879
+        mime: image/jpeg
+        bytes: 567600
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
