@@ -1,6 +1,6 @@
 id: 01m8vkckwy86wrpwz8zrb35fmt
 type: object
-title: "Winterbild 2"
+title: Winterliche Elbe bei Schnackenburg, Luftbild Januar 2026
 kind: image
 parents:
   - 01m8vfj95f7p05nbqjnnw236be
@@ -39,3 +39,19 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt die Elbe im Winter, deren Ufer und die
+  umliegende Landschaft mit Schnee bedeckt sind. Am Ufer stehen Häuser und
+  Bäume, im Vordergrund sind verschneite Dächer zu sehen. Das Bild stammt vom 5.
+  Januar 2026 und zeigt die Gegend um Schnackenburg an der Elbe.
+caption: Luftaufnahme der verschneiten Elbe mit Uferbebauung und winterlichen
+  Feldern bei Schnackenburg.
+alt: "Luftaufnahme aus der Drohne: Ein Fluss schlängelt sich durch eine weite,
+  schneebedeckte Landschaft. Am linken Ufer liegen Häuser und Bäume, rechts am
+  Ufer ein kleiner Ort mit schneebedeckten Dächern. Der Himmel ist bewölkt."
+tags:
+  - Elbe
+  - Winter
+  - Schnackenburg
+  - Natur
+  - Leben im Grünen
+  - _huebsch
