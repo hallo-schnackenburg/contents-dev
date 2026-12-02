@@ -1,6 +1,6 @@
 id: 01m8vq7hsfdea206804ntqyryp
 type: object
-title: "Winterbild 3"
+title: Winterliche Elbe bei Schnackenburg, Luftbild
 kind: image
 parents:
   - 01m8vq7d3b11tv2t1pyazq38x2
@@ -39,3 +39,14 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme der verschneiten Elbe mit Blick auf die Uferorte im Winter.
+alt: "Luftaufnahme einer verschneiten Winterlandschaft: Links fließt die Elbe
+  zwischen schneebedeckten Wiesen und Uferbäumen, rechts stehen verschneite
+  Häuser am Ufer. Der Himmel ist bewölkt."
+tags:
+  - Elbe
+  - Natur
+  - Winter
+  - Schnackenburg
+  - Leben im Grünen
+  - _huebsch
