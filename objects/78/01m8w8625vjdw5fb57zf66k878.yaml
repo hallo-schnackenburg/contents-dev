@@ -38,9 +38,10 @@ files:
           version: "1"
 description: Die Luftaufnahme, aufgenommen mit einer Drohne am 5. Januar 2026,
   zeigt eine winterliche Landschaft mit schneebedeckten Feldern, Waldstreifen
-  und einem kleinen Dorf mit Straßen. Über dem Horizont steht die tiefe Sonne
-  unter einer geschlossenen Wolkendecke. Die Aufnahme dient als Winterbild der
-  Stadt Schnackenburg an der Elbe.
+  und dem Ort Schnackenburg mit Straßen, darunter die Gartenstraße, und dem
+  Fluss Aland. Der Blick geht Richtung Gummern und Kapern. Über dem Horizont
+  steht die tiefe Sonne unter einer geschlossenen Wolkendecke. Die Aufnahme
+  dient als Winterbild der Stadt Schnackenburg an der Elbe.
 caption: Luftaufnahme einer verschneiten Landschaft mit Dorf und Feldern im Winterlicht.
 alt: Luftbild einer verschneiten Ebene mit Feldern, Waldstreifen und einem Dorf
   im Vordergrund. Die tief stehende Sonne bricht durch eine Wolkendecke und
@@ -52,3 +53,7 @@ tags:
   - Elbe
   - Schnackenburg
   - _huebsch
+about:
+  - sonstige/schnackenburg
+  - sonstige/gummern
+  - sonstige/kapern
