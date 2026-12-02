@@ -1,6 +1,6 @@
 id: 01m8w7hkxmt71ntr0wegxsg97j
 type: object
-title: "Winterbild 4"
+title: Winterlandschaft mit verschneiten Dörfern bei Schnackenburg, Luftbild
 kind: image
 parents:
   - 01m8w7hfkhs62abdestgx99fqc
@@ -39,3 +39,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme einer verschneiten Winterlandschaft mit Dörfern und
+  Feldern an der Elbe.
+alt: "Luftaufnahme aus der Vogelperspektive: Schneebedeckte Felder und Wiesen,
+  dazwischen verstreute Dörfer mit Gebäuden und Baumreihen, darüber ein Himmel
+  mit Wolken und tief stehender Sonne."
+tags:
+  - Natur
+  - Leben im Grünen
+  - Ortsteile
+  - Elbe
+  - Schnackenburg
+  - _huebsch
