@@ -1,6 +1,6 @@
 id: 01m8wm6f2aveezbr74k9sczstk
 type: object
-title: "Winterbild 3"
+title: Winterlandschaft an der Elbe bei Schnackenburg, Luftbild, Januar 2026
 kind: image
 parents:
   - 01m8wm696p2ba8f4gf03nyvh0s
@@ -36,3 +36,16 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftbild der verschneiten Elbelandschaft bei Schnackenburg mit Blick
+  auf den Fluss und die Uferorte.
+alt: "Luftaufnahme einer verschneiten Flusslandschaft: Die Elbe zieht sich
+  dunkel und fast eisfrei durch weiße Felder, am linken Ufer liegen kleine
+  Häuser und Bäume, rechts unten ein schneebedecktes Dorf unter blauem
+  Winterhimmel."
+tags:
+  - Elbe
+  - Winter
+  - Natur
+  - Schnackenburg
+  - Leben im Grünen
+  - _huebsch
