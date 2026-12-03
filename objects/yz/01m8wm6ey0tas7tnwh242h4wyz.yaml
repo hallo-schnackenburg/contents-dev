@@ -1,6 +1,6 @@
 id: 01m8wm6ey0tas7tnwh242h4wyz
 type: object
-title: "Winterbild 1"
+title: Winterlandschaft an der Elbe bei Schnackenburg, Januar 2026
 kind: image
 parents:
   - 01m8wm696p2ba8f4gf03nyvh0s
@@ -36,3 +36,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Schneebedeckte Elbwiesen mit Blick über das offene Wasser und die
+  kahlen Bäume am Ufer im Winter.
+alt: Weite, verschneite Flachlandschaft unter blauem Himmel mit Wolken. Im
+  Vordergrund liegt Schnee mit Spuren, dahinter ist ein Wasserlauf mit kahlen
+  Bäumen am Ufer zu sehen.
+tags:
+  - Elbe
+  - Natur
+  - Leben im Grünen
+  - _huebsch
