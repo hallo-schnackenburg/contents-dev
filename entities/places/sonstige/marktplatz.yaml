@@ -2,6 +2,6 @@ id: sonstige/marktplatz
 type: place
 name: Marktplatz
 kind: square
-parent: sonstige/schnackenburg
 tags:
   - Marktplatz
+parent: sonstige/schnackenburg
