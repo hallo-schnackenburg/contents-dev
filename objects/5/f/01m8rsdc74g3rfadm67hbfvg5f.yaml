@@ -2,8 +2,10 @@ id: 01m8rsdc74g3rfadm67hbfvg5f
 type: object
 kind: image
 title: IMG 0039
-alt: Tambor-Major, Gilde-Musiker und Königsanwärter auf dem Marktplatz auf dem Weg zum Königsschießen
-caption: Tambor-Major, Gilde-Musiker und Königsanwärter auf dem Marktplatz auf dem Weg zum Königsschießen
+alt: Tambor-Major, Gilde-Musiker und Königsanwärter auf dem Marktplatz auf dem
+  Weg zum Königsschießen
+caption: Tambor-Major, Gilde-Musiker und Königsanwärter auf dem Marktplatz auf
+  dem Weg zum Königsschießen
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +18,4 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/IMG_0039.jpg
 tags:
   - _import
+parent: 01m8z10bpwtkzvcy5sa1wf6dbf

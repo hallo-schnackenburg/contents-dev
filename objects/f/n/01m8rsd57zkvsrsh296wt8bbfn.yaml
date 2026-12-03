@@ -2,8 +2,11 @@ id: 01m8rsd57zkvsrsh296wt8bbfn
 type: object
 kind: image
 title: "Historie 001"
-alt: "Schnackenburg 1754 (Quelle: Archivinformationssystem Niedersachsen Bremen, Karte der Landesgrenze im Bereich Schnackenburg, Zeichner G. D. Michaelsen)"
-caption: "Schnackenburg 1754 (Quelle: Archivinformationssystem Niedersachsen Bremen, Karte der Landesgrenze im Bereich Schnackenburg, Zeichner G. D. Michaelsen)"
+alt: "Schnackenburg 1754 (Quelle: Archivinformationssystem Niedersachsen Bremen,
+  Karte der Landesgrenze im Bereich Schnackenburg, Zeichner G. D. Michaelsen)"
+caption: "Schnackenburg 1754 (Quelle: Archivinformationssystem Niedersachsen
+  Bremen, Karte der Landesgrenze im Bereich Schnackenburg, Zeichner G. D.
+  Michaelsen)"
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +19,4 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/Historie_001.jpg
 tags:
   - _import
+parent: 01m8z10bpwtkzvcy5sa1wf6dbf

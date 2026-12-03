@@ -2,8 +2,10 @@ id: 01m8rsd5ecwa8qsvycg8jzdzps
 type: object
 kind: image
 title: "Historie 001"
-alt: "Fliegeraufnahme 1930er Jahre (Quelle: Werbekarte des Gasthofs Deutsches Haus, Burghard  Kulow / Wendland-Archiv)"
-caption: "Fliegeraufnahme 1930er Jahre (Quelle: Werbekarte des Gasthofs Deutsches Haus, Burghard  Kulow / Wendland-Archiv)"
+alt: "Fliegeraufnahme 1930er Jahre (Quelle: Werbekarte des Gasthofs Deutsches
+  Haus, Burghard  Kulow / Wendland-Archiv)"
+caption: "Fliegeraufnahme 1930er Jahre (Quelle: Werbekarte des Gasthofs
+  Deutsches Haus, Burghard  Kulow / Wendland-Archiv)"
 parents:
   - 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -16,3 +18,4 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/Historie_001.jpeg
 tags:
   - _import
+parent: 01m8z10bpwtkzvcy5sa1wf6dbf
