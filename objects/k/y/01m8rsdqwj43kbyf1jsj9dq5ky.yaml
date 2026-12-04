@@ -4,8 +4,7 @@ kind: image
 title: Turmuhr Von C. Heuser Elberfeld 1902
 alt: Turmuhr von Carl Heuser, Elberfeld, 1902 ©Stephan Prieß 2025
 caption: Turmuhr von Carl Heuser, Elberfeld, 1902 ©Stephan Prieß 2025
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Turmuhr-von-C.-Heuser-Elberfeld-1902.jpg

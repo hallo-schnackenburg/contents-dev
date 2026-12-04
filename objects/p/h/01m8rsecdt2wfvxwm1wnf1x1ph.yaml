@@ -4,8 +4,7 @@ kind: image
 title: Schubertiaden 004 Lee
 alt: Atmosphäre ©Mafalda Lee
 caption: Atmosphäre ©Mafalda Lee
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Schubertiaden_004_Lee.jpg

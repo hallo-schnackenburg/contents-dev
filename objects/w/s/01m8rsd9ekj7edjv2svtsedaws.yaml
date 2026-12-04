@@ -4,8 +4,7 @@ kind: image
 title: "Zoll 003"
 alt: "Am Ufer Zollboote, vorne Boot der Wasserschutzpolizei Hamburg 1967 (Quelle: Christoph Meyer/Wendland-Archiv)"
 caption: "Am Ufer Zollboote, vorne Boot der Wasserschutzpolizei Hamburg 1967 (Quelle: Christoph Meyer/Wendland-Archiv)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Zoll_003.jpeg

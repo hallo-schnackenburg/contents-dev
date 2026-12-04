@@ -4,8 +4,7 @@ kind: image
 title: Nemitzer Heide 001 Priess
 alt: Eingang zur Nemitzer Heide
 caption: Eingang zur Nemitzer Heide
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Nemitzer-Heide_001_Priess.jpg

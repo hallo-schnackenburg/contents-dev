@@ -2,8 +2,7 @@ id: 01m8rsdtm7x4swb9yhbpddyp4r
 type: object
 kind: image
 title: Storchennest
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Storchennest.png

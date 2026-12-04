@@ -4,8 +4,7 @@ kind: image
 title: Historie 003
 alt: Erste Holzbrücke über den Aland
 caption: Erste Holzbrücke über den Aland
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Historie_003.jpg

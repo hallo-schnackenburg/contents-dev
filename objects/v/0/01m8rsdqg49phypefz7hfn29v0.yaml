@@ -4,8 +4,7 @@ kind: image
 title: St. Nicolai Kirche 001 Fischer
 alt: St.-Nicolai-Kirche ©Christian Fischer
 caption: St.-Nicolai-Kirche ©Christian Fischer
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: St.-Nicolai-Kirche_001_Fischer.jpg

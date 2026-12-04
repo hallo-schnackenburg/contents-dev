@@ -4,8 +4,7 @@ kind: image
 title: Radfahren 1
 alt: Immer wieder laden Bänke zum Verweilen und Genießen ein © Stephan Prieß
 caption: Immer wieder laden Bänke zum Verweilen und Genießen ein © Stephan Prieß
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Radfahren-1.jpg

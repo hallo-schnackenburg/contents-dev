@@ -4,8 +4,7 @@ kind: image
 title: "Dorfkirche Kapern 002"
 alt: "Dorfkirche Kapern 1931 (Quelle: Von einer historischen Postkarte, Wendland-Archiv)"
 caption: "Dorfkirche Kapern 1931 (Quelle: Von einer historischen Postkarte, Wendland-Archiv)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Dorfkirche-Kapern_002.jpeg

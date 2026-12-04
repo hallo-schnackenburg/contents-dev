@@ -4,8 +4,7 @@ kind: image
 title: Foerderverein Schubertiaden 003 Lee
 alt: Kammermusikensemble ©Mafalda Lee
 caption: Kammermusikensemble ©Mafalda Lee
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Foerderverein-Schubertiaden_003_Lee.jpg

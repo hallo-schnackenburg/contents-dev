@@ -4,8 +4,7 @@ kind: image
 title: "B7104f074513dc3c9a7a34fade54ebc3f7ab46e9"
 alt: "Schiffe im Schutzhafen 1973 (Quelle: Monika  Schubert / Wendland-Archiv)"
 caption: "Schiffe im Schutzhafen 1973 (Quelle: Monika  Schubert / Wendland-Archiv)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: b7104f074513dc3c9a7a34fade54ebc3f7ab46e9.jpeg

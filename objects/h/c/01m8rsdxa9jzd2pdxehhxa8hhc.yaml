@@ -4,8 +4,7 @@ kind: image
 title: Infrastruktur 002 1
 alt: Hauptbahnhof Wittenberge rund 30 km, Gartow rund 10 km von Schnackenburg entfernt (Karte © 2025 basemap.de, DB-Logo ™/®Deutsche Bahn AG)
 caption: Hauptbahnhof Wittenberge rund 30 km, Gartow rund 10 km von Schnackenburg entfernt (Karte © 2025 basemap.de, DB-Logo ™/®Deutsche Bahn AG)
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Infrastruktur_002-1.png

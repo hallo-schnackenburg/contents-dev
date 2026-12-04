@@ -2,8 +2,7 @@ id: 01m8rsdvye92yh0y4n8x688mt0
 type: object
 kind: image
 title: Elbeglueck
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Elbeglueck.jpg

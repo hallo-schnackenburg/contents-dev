@@ -2,8 +2,7 @@ id: 01m8rsdxgaxdvsp2szx2n65bjt
 type: object
 kind: image
 title: Koepke Kreativ 3
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Koepke-Kreativ-3.jpg

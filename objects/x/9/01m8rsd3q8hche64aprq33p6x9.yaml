@@ -4,8 +4,7 @@ kind: image
 title: Einheitsfeier 003 Priess
 alt: Fähre Ilka auf dem Weg nach Lütkenwisch
 caption: Fähre Ilka auf dem Weg nach Lütkenwisch
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Einheitsfeier_003_Priess.jpg

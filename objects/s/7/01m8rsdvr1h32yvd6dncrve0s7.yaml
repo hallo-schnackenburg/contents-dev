@@ -2,8 +2,7 @@ id: 01m8rsdvr1h32yvd6dncrve0s7
 type: object
 kind: image
 title: Bootshaus
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Bootshaus.jpg

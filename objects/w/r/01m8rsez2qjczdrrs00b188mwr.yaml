@@ -4,8 +4,7 @@ kind: image
 title: Hallo Schnackenburg 004 1
 alt: Entdeckungstouren mit komoot und Geocaching
 caption: Entdeckungstouren mit komoot und Geocaching
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Hallo-Schnackenburg_004-1.jpg

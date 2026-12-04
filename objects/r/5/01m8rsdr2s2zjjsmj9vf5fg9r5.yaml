@@ -4,8 +4,7 @@ kind: image
 title: St. Nicolai Kirche 004 Priess
 alt: Der Taufengel - eine bemerkenswerte Sehenswürdigkeit
 caption: Der Taufengel - eine bemerkenswerte Sehenswürdigkeit
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: St.-Nicolai-Kirche_004_Priess.jpg

@@ -4,8 +4,7 @@ kind: image
 title: IMG 8726
 alt: Fahnenausmarsch der hiesigen Vereine auf dem Marktplatz in Schnackenburg
 caption: Fahnenausmarsch der hiesigen Vereine auf dem Marktplatz in Schnackenburg
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: IMG_8726.jpg

@@ -4,8 +4,7 @@ kind: image
 title: "Holtorfer Kirche 002"
 alt: "Holtorfer Kirche in den 1930er Jahren (Quelle:  Wendland-Archiv)"
 caption: "Holtorfer Kirche in den 1930er Jahren (Quelle:  Wendland-Archiv)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Holtorfer-Kirche_002.jpeg

@@ -4,8 +4,7 @@ kind: image
 title: "Trommler 2017"
 alt: "Tambor-Major und Trommler der Schützengilde Schnackenburg. Von links: Trommler Lutz Lehmann, Trommler Michael Dornblüth, Tambor-Major Malte Elsner, Trommler Clemens Flöter, 1. Trommler Ronald Schmidt"
 caption: "Tambor-Major und Trommler der Schützengilde Schnackenburg. Von links: Trommler Lutz Lehmann, Trommler Michael Dornblüth, Tambor-Major Malte Elsner, Trommler Clemens Flöter, 1. Trommler Ronald Schmidt"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Trommler-2017.jpg

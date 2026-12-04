@@ -4,8 +4,7 @@ kind: image
 title: "2fe562f4d80f3904b43bead64d2aec3273394091"
 alt: "Historische Postkarte (Quelle: Wendland-Archiv)"
 caption: "Historische Postkarte (Quelle: Wendland-Archiv)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: 2fe562f4d80f3904b43bead64d2aec3273394091.jpeg

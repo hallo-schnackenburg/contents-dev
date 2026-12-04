@@ -4,8 +4,7 @@ kind: image
 title: 'Schifferbruederschaft 004'
 alt: 'Das Wahrzeichen der Schifferbrüderschaft: Die über 125 Jahre alte "Schnacke" © Stephan Prieß'
 caption: 'Das Wahrzeichen der Schifferbrüderschaft: Die über 125 Jahre alte "Schnacke" © Stephan Prieß'
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Schifferbruederschaft_004.jpg

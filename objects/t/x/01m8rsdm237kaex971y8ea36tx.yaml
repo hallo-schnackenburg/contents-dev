@@ -4,8 +4,7 @@ kind: image
 title: Bildschirmfoto 2025 01 12 Um 18.40.57
 alt: Ausbildungsdienst "Löschangriff"
 caption: Ausbildungsdienst "Löschangriff"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Bildschirmfoto-2025-01-12-um-18.40.57.png

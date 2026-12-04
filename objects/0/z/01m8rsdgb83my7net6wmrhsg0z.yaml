@@ -4,8 +4,7 @@ kind: image
 title: Hafen 4 Web
 alt: Der Hafen von Schnackenburg
 caption: Der Hafen von Schnackenburg
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Hafen-4-web.jpg

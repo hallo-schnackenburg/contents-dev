@@ -4,8 +4,7 @@ kind: image
 title: Stadtfest 003 Priess
 alt: Rockkonzert auf dem Marktplatz
 caption: Rockkonzert auf dem Marktplatz
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Stadtfest_003_Priess.jpg

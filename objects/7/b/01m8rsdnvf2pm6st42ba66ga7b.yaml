@@ -4,8 +4,7 @@ kind: image
 title: 20230925 070557
 alt: Landschaft um Holtorf
 caption: Landschaft um Holtorf
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: 20230925_070557.jpg

@@ -4,8 +4,7 @@ kind: image
 title: "DRK 002 DRK"
 alt: "Der Vorstand des DRK-Ortsvereins Schnackenburg (von links): Beate Weber-Teege (Schriftführerin), Andrea Rosowski (Vorsitzende), Doris Otto (Kassenführerin) und Edeltraud Schermer (stellvertretende Vorsitzende). ©DRK-Ortsverein Schnackenburg"
 caption: "Der Vorstand des DRK-Ortsvereins Schnackenburg (von links): Beate Weber-Teege (Schriftführerin), Andrea Rosowski (Vorsitzende), Doris Otto (Kassenführerin) und Edeltraud Schermer (stellvertretende Vorsitzende). ©DRK-Ortsverein Schnackenburg"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: DRK_002_DRK.png

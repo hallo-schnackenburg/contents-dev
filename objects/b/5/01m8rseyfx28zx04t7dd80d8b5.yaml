@@ -4,8 +4,7 @@ kind: image
 title: IMG 20260109 WA0001
 alt: Instagram-Account
 caption: Instagram-Account
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: IMG-20260109-WA0001.jpg

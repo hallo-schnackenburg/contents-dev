@@ -2,8 +2,7 @@ id: 01m8rsf1mbpnfmpxfyh0wnmjpk
 type: object
 kind: image
 title: Posaunenchor 001
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Posaunenchor_001.jpg

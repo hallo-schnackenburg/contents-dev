@@ -4,8 +4,7 @@ kind: image
 title: IMG 20211028 112605
 alt: Kanufahrer auf dem Aland © Stephan Prieß
 caption: Kanufahrer auf dem Aland © Stephan Prieß
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: IMG_20211028_112605.jpg

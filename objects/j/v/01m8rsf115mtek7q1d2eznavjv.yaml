@@ -4,8 +4,7 @@ kind: image
 title: MGV 003 Priess
 alt: Auftritt bei der 650-Jahrfeier der Stadt Schnackenburg 2023
 caption: Auftritt bei der 650-Jahrfeier der Stadt Schnackenburg 2023
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: MGV_003_Priess.jpg

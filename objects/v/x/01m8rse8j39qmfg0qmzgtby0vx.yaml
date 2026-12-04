@@ -2,8 +2,7 @@ id: 01m8rse8j39qmfg0qmzgtby0vx
 type: object
 kind: image
 title: Osterfeuer Schnackenburg 3
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Osterfeuer-Schnackenburg-3.jpg

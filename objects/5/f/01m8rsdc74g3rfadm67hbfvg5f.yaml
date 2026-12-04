@@ -4,8 +4,7 @@ kind: image
 title: IMG 0039
 alt: Tambor-Major, Gilde-Musiker und Königsanwärter auf dem Marktplatz auf dem Weg zum Königsschießen
 caption: Tambor-Major, Gilde-Musiker und Königsanwärter auf dem Marktplatz auf dem Weg zum Königsschießen
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: IMG_0039.jpg

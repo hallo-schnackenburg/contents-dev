@@ -4,8 +4,7 @@ kind: image
 title: 'Somogyfajsz 002'
 alt: '"Ein Schild zur Welt", Artikel aus der Zeitung "Somogyi Hirlap" vom 01.03.1993'
 caption: '"Ein Schild zur Welt", Artikel aus der Zeitung "Somogyi Hirlap" vom 01.03.1993'
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Somogyfajsz_002.png

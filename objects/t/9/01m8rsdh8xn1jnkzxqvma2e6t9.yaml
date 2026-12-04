@@ -4,8 +4,7 @@ kind: image
 title: Wandern 3
 alt: Weitsicht in den Schnackenburger Elbwiesen
 caption: Weitsicht in den Schnackenburger Elbwiesen
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Wandern-3.jpg

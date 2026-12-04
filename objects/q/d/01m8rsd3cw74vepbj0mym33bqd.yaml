@@ -4,8 +4,7 @@ kind: image
 title: Einheitsfeier 001
 alt: Einheitsfeuer am Elbufer in Lütkenwisch 2026
 caption: Einheitsfeuer am Elbufer in Lütkenwisch 2026
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Einheitsfeier_001.jpg

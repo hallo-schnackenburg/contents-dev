@@ -4,8 +4,7 @@ kind: image
 title: Nemitzer Heide 003 Priess
 alt: Idyllische Rastplätze
 caption: Idyllische Rastplätze
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Nemitzer-Heide_003_Priess.jpg

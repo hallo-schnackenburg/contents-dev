@@ -4,8 +4,7 @@ kind: image
 title: Adventsblasen 002 Priess
 alt: Schmalzstullen
 caption: Schmalzstullen
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Adventsblasen_002_Priess.jpg

@@ -4,8 +4,7 @@ kind: image
 title: Burg 003
 alt: Wappen des Rittergeschlechts von Schnackenburg
 caption: Wappen des Rittergeschlechts von Schnackenburg
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Burg_003.jpg

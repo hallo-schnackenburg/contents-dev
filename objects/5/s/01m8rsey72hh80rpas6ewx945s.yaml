@@ -4,8 +4,7 @@ kind: image
 title: Hallo Schnackenburg 001
 alt: Gründungsversammlung im Januar 2025
 caption: Gründungsversammlung im Januar 2025
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Hallo-Schnackenburg_001.jpg

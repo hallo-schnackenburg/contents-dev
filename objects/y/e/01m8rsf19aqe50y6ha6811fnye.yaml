@@ -4,8 +4,7 @@ kind: image
 title: MGV 002 Priess 1
 alt: Auftritt bei der Einheitsfeier in Lütkenwisch 2024
 caption: Auftritt bei der Einheitsfeier in Lütkenwisch 2024
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: MGV_002_Priess-1.jpg

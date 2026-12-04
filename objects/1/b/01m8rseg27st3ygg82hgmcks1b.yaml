@@ -2,8 +2,7 @@ id: 01m8rseg27st3ygg82hgmcks1b
 type: object
 kind: image
 title: "EJZ 01 2"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: EJZ_01-2.jpg

@@ -4,8 +4,7 @@ kind: image
 title: Schnackenbur Natur Reiten 03 Web
 alt: Reiten am Grünen Band
 caption: Reiten am Grünen Band
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: schnackenbur-natur-reiten-03-web.jpg

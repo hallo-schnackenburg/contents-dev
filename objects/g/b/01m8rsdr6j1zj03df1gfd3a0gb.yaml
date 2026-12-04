@@ -2,8 +2,7 @@ id: 01m8rsdr6j1zj03df1gfd3a0gb
 type: object
 kind: image
 title: Gartenstrasse
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Gartenstrasse.jpeg

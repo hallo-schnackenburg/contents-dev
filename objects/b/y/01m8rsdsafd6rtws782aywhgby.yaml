@@ -4,8 +4,7 @@ kind: image
 title: Faehre Ilka 002
 alt: Plakat zur Eröffnung der Fährverbindung Schnackenburg - Lütkenwisch
 caption: Plakat zur Eröffnung der Fährverbindung Schnackenburg - Lütkenwisch
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Faehre-Ilka_002.png

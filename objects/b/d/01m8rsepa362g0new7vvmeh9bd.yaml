@@ -4,8 +4,7 @@ kind: image
 title: 2024 08 10 1
 alt: Jubiläumsfeier zum 100-jährigen Bestehen des DRK-Ortsvereins 2024 ©DRK-Ortsverein Schnackenburg
 caption: Jubiläumsfeier zum 100-jährigen Bestehen des DRK-Ortsvereins 2024 ©DRK-Ortsverein Schnackenburg
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: 2024-08-10-1.jpg

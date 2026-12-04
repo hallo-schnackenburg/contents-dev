@@ -4,8 +4,7 @@ kind: image
 title: "Holtorf 001"
 alt: "Holtorf 1695 (Quelle: Arcinsys Niedersachsen Bremen, Zum Hause Gartow gehörige Dörfer, Zeichner Rallen)"
 caption: "Holtorf 1695 (Quelle: Arcinsys Niedersachsen Bremen, Zum Hause Gartow gehörige Dörfer, Zeichner Rallen)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Holtorf_001.jpg

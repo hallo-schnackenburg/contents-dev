@@ -2,8 +2,7 @@ id: 01m8rset2m4f0y1crr9pamcc1z
 type: object
 kind: image
 title: DRK 004
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: DRK_004.jpg

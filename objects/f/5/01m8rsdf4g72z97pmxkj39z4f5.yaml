@@ -4,8 +4,7 @@ kind: image
 title: Radfahren 01
 alt: Die Stadt Schnackenburg liegt direkt am Elberadweg © Stephan Prieß
 caption: Die Stadt Schnackenburg liegt direkt am Elberadweg © Stephan Prieß
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Radfahren_01.jpg

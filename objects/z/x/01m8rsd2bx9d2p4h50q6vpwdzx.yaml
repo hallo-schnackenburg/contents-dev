@@ -4,8 +4,7 @@ kind: image
 title: Adventsblasen 001 Priess 1
 alt: Adventsblasen vor der St.-Nicolai-Kirche
 caption: Adventsblasen vor der St.-Nicolai-Kirche
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Adventsblasen_001_Priess-1.jpg

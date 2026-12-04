@@ -2,8 +2,7 @@ id: 01m8rsd813fak0g0g46vc447e7
 type: object
 kind: image
 title: Stadterkundung 002
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Stadterkundung_002.png

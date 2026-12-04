@@ -4,8 +4,7 @@ kind: image
 title: Wandern 1
 alt: Wanderungen entlang des Elbdeichs durch eine vielfältige Naturlandschaft
 caption: Wanderungen entlang des Elbdeichs durch eine vielfältige Naturlandschaft
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Wandern-1.jpg

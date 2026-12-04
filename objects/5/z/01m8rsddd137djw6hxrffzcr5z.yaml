@@ -4,8 +4,7 @@ kind: image
 title: Schnackenburg Therme Spruehfunke MG 0190
 alt: Familientherme Gartow Eingang
 caption: Familientherme Gartow Eingang
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: schnackenburg-therme-spruehfunke_MG_0190.jpg

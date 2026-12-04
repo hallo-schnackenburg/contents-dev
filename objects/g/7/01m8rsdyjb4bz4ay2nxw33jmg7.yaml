@@ -4,8 +4,7 @@ kind: image
 title: Hoehbeck 001 Priess
 alt: Höhbeck-Museum in Vietze
 caption: Höhbeck-Museum in Vietze
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Hoehbeck_001_Priess.jpg

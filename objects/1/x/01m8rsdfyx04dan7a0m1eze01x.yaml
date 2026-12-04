@@ -4,8 +4,7 @@ kind: image
 title: Schnackenbur Natur Reiten 02 Web
 alt: Reiten entlang der Elbe
 caption: Reiten entlang der Elbe
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: schnackenbur-natur-reiten-02-web.jpg

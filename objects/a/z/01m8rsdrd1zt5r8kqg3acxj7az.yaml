@@ -2,8 +2,7 @@ id: 01m8rsdrd1zt5r8kqg3acxj7az
 type: object
 kind: image
 title: Clubhaus
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Clubhaus.jpeg

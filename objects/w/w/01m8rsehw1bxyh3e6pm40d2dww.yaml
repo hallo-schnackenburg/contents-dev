@@ -2,8 +2,7 @@ id: 01m8rsehw1bxyh3e6pm40d2dww
 type: object
 kind: image
 title: WhatsApp Bild 2025 04 03 Um 17.43.18
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: WhatsApp-Bild-2025-04-03-um-17.43.18_6b91d084.jpg

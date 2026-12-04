@@ -4,8 +4,7 @@ kind: image
 title: "Burg 004"
 alt: "Karte Anfang des 18. Jahrhunderts mit eingezeichnetem Burgwall (Quelle: Niedersächsisches Landesarchiv, CC-BY-NC-SA)"
 caption: "Karte Anfang des 18. Jahrhunderts mit eingezeichnetem Burgwall (Quelle: Niedersächsisches Landesarchiv, CC-BY-NC-SA)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Burg_004.jpg

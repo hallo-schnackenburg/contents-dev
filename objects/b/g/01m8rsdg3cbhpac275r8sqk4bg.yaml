@@ -2,8 +2,7 @@ id: 01m8rsdg3cbhpac275r8sqk4bg
 type: object
 kind: image
 title: Auenlandschaft 10
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Auenlandschaft-10.jpg

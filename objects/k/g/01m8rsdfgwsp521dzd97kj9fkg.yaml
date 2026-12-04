@@ -4,8 +4,7 @@ kind: image
 title: Radfahren 04
 alt: E-Bike-Ladestationen am Grenzlandmuseum und an der Alten Poststelle
 caption: E-Bike-Ladestationen am Grenzlandmuseum und an der Alten Poststelle
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Radfahren_04.png

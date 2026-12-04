@@ -4,8 +4,7 @@ kind: image
 title: MG 3370 ©jslomka Web
 alt: Kirche zu Holtorf ©jslomka
 caption: Kirche zu Holtorf ©jslomka
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: MG_3370-©jslomka-web.jpg

@@ -4,8 +4,7 @@ kind: image
 title: Nemitzer Heide 002 Priess 2
 alt: Ausgeschilderte Wanderwege
 caption: Ausgeschilderte Wanderwege
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Nemitzer-Heide_002_Priess-2.jpg

@@ -2,8 +2,7 @@ id: 01m8rsdwn8gj7m3wae75qewp43
 type: object
 kind: image
 title: 20250906 121923
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: 20250906_121923.jpg

@@ -4,8 +4,7 @@ kind: image
 title: "Holtorff 003"
 alt: "Historische Postkarte von 1919 (Quelle: Wendland-Archiv)"
 caption: "Historische Postkarte von 1919 (Quelle: Wendland-Archiv)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Holtorff_003.jpeg

@@ -4,8 +4,7 @@ kind: image
 title: IMG 3972 Scaled R5bduczwsvoufauhtacjbiqzqz85dk5mp9w1d9yavc
 alt: IMG_3972
 caption: IMG_3972
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: IMG_3972-scaled-r5bduczwsvoufauhtacjbiqzqz85dk5mp9w1d9yavc.jpeg

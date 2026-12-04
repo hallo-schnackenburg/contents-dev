@@ -4,8 +4,7 @@ kind: image
 title: Einheitsfeier 002
 alt: Blick auf Schnackenburg 2026
 caption: Blick auf Schnackenburg 2026
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Einheitsfeier_002.jpg

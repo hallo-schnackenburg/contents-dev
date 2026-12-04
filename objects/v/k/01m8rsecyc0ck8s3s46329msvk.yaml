@@ -4,8 +4,7 @@ kind: image
 title: Stadtfest 002
 alt: Plakat zum Schnackenburger Stadtfest 2023
 caption: Plakat zum Schnackenburger Stadtfest 2023
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Stadtfest_002.jpg

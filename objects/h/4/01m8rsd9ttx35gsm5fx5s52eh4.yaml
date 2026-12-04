@@ -2,8 +2,7 @@ id: 01m8rsd9ttx35gsm5fx5s52eh4
 type: object
 kind: image
 title: Wappen Neu
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Wappen-neu.png

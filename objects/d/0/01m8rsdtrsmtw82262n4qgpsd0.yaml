@@ -2,8 +2,7 @@ id: 01m8rsdtrsmtw82262n4qgpsd0
 type: object
 kind: image
 title: Unterkuenfte 009 Nagel
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Unterkuenfte_009_Nagel.jpg

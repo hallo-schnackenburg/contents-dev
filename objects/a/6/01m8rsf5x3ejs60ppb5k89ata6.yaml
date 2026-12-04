@@ -4,8 +4,7 @@ kind: image
 title: Fahnenweihe 1961 04 Scaled 1
 alt: Fahnenweihe 1961 ©Schifferbrüderschaft Schnackenburg
 caption: Fahnenweihe 1961 ©Schifferbrüderschaft Schnackenburg
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Fahnenweihe_1961_04-scaled-1.webp

@@ -4,8 +4,7 @@ kind: image
 title: "Historie 001"
 alt: "Fliegeraufnahme 1930er Jahre (Quelle: Werbekarte des Gasthofs Deutsches Haus, Burghard  Kulow / Wendland-Archiv)"
 caption: "Fliegeraufnahme 1930er Jahre (Quelle: Werbekarte des Gasthofs Deutsches Haus, Burghard  Kulow / Wendland-Archiv)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Historie_001.jpeg

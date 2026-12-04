@@ -2,8 +2,7 @@ id: 01m8rsdwqm81zhy43rnchcb2pe
 type: object
 kind: image
 title: IMG 3621
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: IMG_3621.jpeg

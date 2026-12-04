@@ -4,8 +4,7 @@ kind: image
 title: "Burg 003 3"
 alt: "Kaiser Karl IV. (Quelle: Mittelalter Wiki, CC-BY-SA)"
 caption: "Kaiser Karl IV. (Quelle: Mittelalter Wiki, CC-BY-SA)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Burg_003-3.jpg

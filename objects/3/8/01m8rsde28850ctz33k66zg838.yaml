@@ -4,8 +4,7 @@ kind: image
 title: Fitnesspark 15
 alt: Die Landfrauen spendeten diese Bank zur Einweihung des Fitnessparks in Schnackenburg
 caption: Die Landfrauen spendeten diese Bank zur Einweihung des Fitnessparks in Schnackenburg
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Fitnesspark-15.jpg

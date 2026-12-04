@@ -2,8 +2,7 @@ id: 01m8rse3y9m133ystnm7q39des
 type: object
 kind: image
 title: Adventsblasen 01
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Adventsblasen_01.png

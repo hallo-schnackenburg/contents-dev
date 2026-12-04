@@ -4,8 +4,7 @@ kind: image
 title: Wanzer 001 Buck
 alt: Mühlenfest an der historischen Bockwindmühle ©Windmühlen- und Heimatverein "Garbe" e.V.
 caption: Mühlenfest an der historischen Bockwindmühle ©Windmühlen- und Heimatverein "Garbe" e.V.
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Wanzer_001_Buck.jpg

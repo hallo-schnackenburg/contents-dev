@@ -4,8 +4,7 @@ kind: image
 title: Infrastruktur 003 Priess
 alt: Fährüberfahrt nach Schnackenburg
 caption: Fährüberfahrt nach Schnackenburg
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Infrastruktur_003_Priess.jpg

@@ -2,8 +2,7 @@ id: 01m8rsf8hvwnw40eqzyhbys57a
 type: object
 kind: image
 title: Fitnesspark Schaefer 21
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Fitnesspark_Schaefer-21.jpg

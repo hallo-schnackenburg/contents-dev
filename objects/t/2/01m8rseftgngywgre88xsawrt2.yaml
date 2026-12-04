@@ -4,8 +4,7 @@ kind: image
 title: Virtueller Stadtrundgang 01
 alt: KI-generiert
 caption: KI-generiert
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Virtueller-Stadtrundgang_01.jpg

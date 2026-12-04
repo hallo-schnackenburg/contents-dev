@@ -4,8 +4,7 @@ kind: image
 title: Wanzer 001 Buck 1
 alt: Wanzers Backsteinkirche aus dem 14. Jahrhundert ©Windmühlen- und Heimatverein "Garbe" e.V.
 caption: Wanzers Backsteinkirche aus dem 14. Jahrhundert ©Windmühlen- und Heimatverein "Garbe" e.V.
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Wanzer_001_Buck-1.jpg

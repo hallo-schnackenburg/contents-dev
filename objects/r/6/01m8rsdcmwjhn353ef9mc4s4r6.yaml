@@ -4,8 +4,7 @@ kind: image
 title: Angeln 003 Priess
 alt: Schnackenburger Hafen
 caption: Schnackenburger Hafen
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Angeln_003_Priess.jpg

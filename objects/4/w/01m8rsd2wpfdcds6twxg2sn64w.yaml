@@ -4,8 +4,7 @@ kind: image
 title: Buergermeister
 alt: Ein Portraitbild des Bürgermeister der Stadt Schnackenburg – Matthias Köhler. Ein grauhaariger Mann mit Brille und 3 Tage Bart im dunkel blauen Anzug und weißem Hemd, der mit offenen Augen in die Kamera schaut. Der Hintergrund ist unscharf verschwommen.
 caption: Ein Portraitbild des Bürgermeister der Stadt Schnackenburg – Matthias Köhler. Ein grauhaariger Mann mit Brille und 3 Tage Bart im dunkel blauen Anzug und weißem Hemd, der mit offenen Augen in die Kamera schaut. Der Hintergrund ist unscharf verschwommen.
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Buergermeister.jpg

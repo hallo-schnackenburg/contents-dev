@@ -2,8 +2,7 @@ id: 01m8rsevqd46fpcz9jj8ac63x5
 type: object
 kind: image
 title: "2"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: 2.jpg

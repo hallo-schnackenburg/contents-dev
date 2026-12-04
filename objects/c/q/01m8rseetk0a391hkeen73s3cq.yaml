@@ -2,8 +2,7 @@ id: 01m8rseetk0a391hkeen73s3cq
 type: object
 kind: image
 title: PHOTO 2025 01 28 14 15 23
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: PHOTO-2025-01-28-14-15-23.jpg

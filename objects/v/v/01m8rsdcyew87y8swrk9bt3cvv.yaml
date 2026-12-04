@@ -4,8 +4,7 @@ kind: image
 title: Threema 20221006 154006736
 alt: Blick vom Aussichtsturm an der Schwedenschanze
 caption: Blick vom Aussichtsturm an der Schwedenschanze
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: threema-20221006-154006736.jpg

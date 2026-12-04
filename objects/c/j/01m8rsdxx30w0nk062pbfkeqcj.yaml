@@ -4,8 +4,7 @@ kind: image
 title: Schnackenburg Oehlmuehle Web 2
 alt: In verschiedenen Behältnissen abgefüllte Öle ©privat
 caption: In verschiedenen Behältnissen abgefüllte Öle ©privat
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: schnackenburg-oehlmuehle-web-2.jpg

@@ -4,8 +4,7 @@ kind: image
 title: Lichterkettenfest 003 Koch 1
 alt: Jagdhornbläser-Gruppe aus Gartow 2024
 caption: Jagdhornbläser-Gruppe aus Gartow 2024
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Lichterkettenfest_003_Koch-1.png

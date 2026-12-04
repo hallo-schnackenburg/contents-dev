@@ -4,8 +4,7 @@ kind: image
 title: Somogyfajsz 001 1
 alt: Herrenhaus Kund, heute Sitz der Landesnaturschutzorganisation Somogy © 2017 arturtfb
 caption: Herrenhaus Kund, heute Sitz der Landesnaturschutzorganisation Somogy © 2017 arturtfb
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Somogyfajsz_001-1.jpg

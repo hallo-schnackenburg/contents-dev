@@ -2,8 +2,7 @@ id: 01m8rsdvtjsp7g7yadk8q9svv1
 type: object
 kind: image
 title: Bauernstuben
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Bauernstuben.jpg

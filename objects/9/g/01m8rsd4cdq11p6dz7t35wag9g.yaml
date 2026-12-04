@@ -4,8 +4,7 @@ kind: image
 title: IMG 6683
 alt: Gedenkstätte Stresow
 caption: Gedenkstätte Stresow
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: IMG_6683.jpg

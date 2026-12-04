@@ -2,8 +2,7 @@ id: 01m8rsdv5p766nq2mmjpv1ty2n
 type: object
 kind: image
 title: Genuss Werkstatt
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Genuss-Werkstatt.jpg

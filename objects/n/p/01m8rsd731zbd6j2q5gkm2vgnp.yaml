@@ -2,8 +2,7 @@ id: 01m8rsd731zbd6j2q5gkm2vgnp
 type: object
 kind: image
 title: Schnackenburg Fruehstueckt 003
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Schnackenburg-fruehstueckt_003.jpg

@@ -4,8 +4,7 @@ kind: image
 title: Hafen 17 Web
 alt: Anleger mit Sportbooten
 caption: Anleger mit Sportbooten
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Hafen-17-web.jpg

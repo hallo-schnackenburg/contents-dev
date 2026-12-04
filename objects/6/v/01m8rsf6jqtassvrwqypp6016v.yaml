@@ -4,8 +4,7 @@ kind: image
 title: Gilde 1900
 alt: Schützengilde Schnackenburg im Jahr 1900
 caption: Schützengilde Schnackenburg im Jahr 1900
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Gilde-1900.jpg

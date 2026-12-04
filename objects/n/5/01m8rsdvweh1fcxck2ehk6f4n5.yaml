@@ -2,8 +2,7 @@ id: 01m8rsdvweh1fcxck2ehk6f4n5
 type: object
 kind: image
 title: Place To V
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: place-to-V.png

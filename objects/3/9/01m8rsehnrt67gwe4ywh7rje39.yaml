@@ -2,8 +2,7 @@ id: 01m8rsehnrt67gwe4ywh7rje39
 type: object
 kind: image
 title: VSB 005 1
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: VSB_005-1.jpg

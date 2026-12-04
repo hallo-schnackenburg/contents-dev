@@ -4,8 +4,7 @@ kind: image
 title: Drohne 05
 alt: Altstadt von Schnackenburg mit St.-Nicolai-Kirche
 caption: Altstadt von Schnackenburg mit St.-Nicolai-Kirche
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Drohne_05.jpg

@@ -2,8 +2,7 @@ id: 01m8rsdenv71rgxpqy1e8y3yjj
 type: object
 kind: image
 title: 20250824 144447
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: 20250824_144447.jpg

@@ -4,8 +4,7 @@ kind: image
 title: Schubertiaden 003 Priess
 alt: Taufengel in der St. Nicolai Kirche
 caption: Taufengel in der St. Nicolai Kirche
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Schubertiaden_003_Priess.jpg

@@ -2,8 +2,7 @@ id: 01m8rsdxd42y9nk896pjwkrx9z
 type: object
 kind: image
 title: Koepke 001
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Koepke_001.jpg

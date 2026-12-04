@@ -2,8 +2,7 @@ id: 01m8rsdxmzyf943fem9az8rgcg
 type: object
 kind: image
 title: Spargelhof
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Spargelhof.jpg

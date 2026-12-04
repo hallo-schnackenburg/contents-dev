@@ -4,8 +4,7 @@ kind: image
 title: Bildschirmfoto 2025 01 12 Um 17.29.56
 alt: Jugendfeuerwehr Kapern bei einem Leistungs-Wettkampf
 caption: Jugendfeuerwehr Kapern bei einem Leistungs-Wettkampf
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Bildschirmfoto-2025-01-12-um-17.29.56.png

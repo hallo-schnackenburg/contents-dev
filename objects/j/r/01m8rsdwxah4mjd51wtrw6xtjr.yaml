@@ -4,8 +4,7 @@ kind: image
 title: Immobilien 003
 alt: Stadt Schnackenburg Baugebiet schematische Abbildung
 caption: Stadt Schnackenburg Baugebiet schematische Abbildung
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Immobilien_003.jpg

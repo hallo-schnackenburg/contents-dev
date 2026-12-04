@@ -4,8 +4,7 @@ kind: image
 title: Schnackenburg Lage 0001 Radfahren 5
 alt: Die Fähre Ilka
 caption: Die Fähre Ilka
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: schnackenburg-lage-_0001_Radfahren-5.jpg

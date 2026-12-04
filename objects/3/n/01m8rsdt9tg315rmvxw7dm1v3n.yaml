@@ -2,8 +2,7 @@ id: 01m8rsdt9tg315rmvxw7dm1v3n
 type: object
 kind: image
 title: Unterkuenfte Wohnmobilstellplatz
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Unterkuenfte_Wohnmobilstellplatz.jpg

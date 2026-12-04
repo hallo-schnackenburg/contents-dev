@@ -2,8 +2,7 @@ id: 01m8rsefxcwrhj5h8bfbys6s2f
 type: object
 kind: image
 title: Virtueller Stadtrundgang 02
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Virtueller-Stadtrundgang_02.jpg

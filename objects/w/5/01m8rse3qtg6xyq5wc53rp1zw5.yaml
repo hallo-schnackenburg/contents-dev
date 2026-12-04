@@ -2,8 +2,7 @@ id: 01m8rse3qtg6xyq5wc53rp1zw5
 type: object
 kind: image
 title: Schnackenburg Lage 0000 Radfahren 6
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: schnackenburg-lage-_0000_Radfahren-6.jpg

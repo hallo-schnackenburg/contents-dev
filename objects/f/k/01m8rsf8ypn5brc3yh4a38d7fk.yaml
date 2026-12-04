@@ -4,8 +4,7 @@ kind: image
 title: Fitnesspark Schaefer 10
 alt: Einweihungsfeier des Fitnessparks 2024
 caption: Einweihungsfeier des Fitnessparks 2024
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Fitnesspark_Schaefer-10.jpg

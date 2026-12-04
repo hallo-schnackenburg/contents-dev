@@ -2,8 +2,7 @@ id: 01m8rsdfwcbfpgp39qjh1y0qc5
 type: object
 kind: image
 title: Radfahren 009
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Radfahren_009.jpg

@@ -4,8 +4,7 @@ kind: image
 title: "Dorfkirche Kapern 003 Kayser"
 alt: "Dorfkirche Kapern ©Jakob Kayser (Quelle: Denkmalatlas Niedersachsen)"
 caption: "Dorfkirche Kapern ©Jakob Kayser (Quelle: Denkmalatlas Niedersachsen)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Dorfkirche-Kapern_003_Kayser.jpg

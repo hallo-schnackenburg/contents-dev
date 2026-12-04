@@ -4,8 +4,7 @@ kind: image
 title: "Holtorfer Kirche 001 Kayser"
 alt: "Holtorfer Kirche ©Jakob Kayser (Quelle: Denkmalatlas Niedersachsen)"
 caption: "Holtorfer Kirche ©Jakob Kayser (Quelle: Denkmalatlas Niedersachsen)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Holtorfer-Kirche_001_Kayser.jpg

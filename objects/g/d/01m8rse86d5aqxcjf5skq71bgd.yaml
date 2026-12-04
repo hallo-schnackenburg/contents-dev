@@ -2,8 +2,7 @@ id: 01m8rse86d5aqxcjf5skq71bgd
 type: object
 kind: image
 title: Lichterfest 03
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Lichterfest_03.jpg

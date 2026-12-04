@@ -2,8 +2,7 @@ id: 01m8rsde4rvx9hg5qsvnkeaxzc
 type: object
 kind: image
 title: Fitnesspark 004
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Fitnesspark_004.jpg

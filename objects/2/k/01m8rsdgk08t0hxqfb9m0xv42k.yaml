@@ -4,8 +4,7 @@ kind: image
 title: Schnackenburg Neowise MG 4072 ©jslomka Web
 alt: Komet Neowise ©jslomka
 caption: Komet Neowise ©jslomka
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: schnackenburg-neowise_MG_4072-©jslomka-web.jpg

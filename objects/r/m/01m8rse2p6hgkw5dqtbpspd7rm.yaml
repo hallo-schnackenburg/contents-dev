@@ -4,8 +4,7 @@ kind: image
 title: Stresow 003 Slomka
 alt: Nachbauten der Grenzbestigungsanlagen ©Jan Slomka
 caption: Nachbauten der Grenzbestigungsanlagen ©Jan Slomka
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Stresow_003_Slomka.jpg

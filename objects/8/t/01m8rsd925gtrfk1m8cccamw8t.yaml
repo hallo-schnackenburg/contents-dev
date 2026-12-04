@@ -4,8 +4,7 @@ kind: image
 title: "Burg 003 1"
 alt: "Kupferstich von Schnackenburg 1654 (Quelle: Matthäus Merian, Topographia Germaniae, Braunschweig-Lüneburg)"
 caption: "Kupferstich von Schnackenburg 1654 (Quelle: Matthäus Merian, Topographia Germaniae, Braunschweig-Lüneburg)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Burg_003-1.jpg

@@ -4,8 +4,7 @@ kind: image
 title: "Gummern 001"
 alt: "Gummern 1754 (Quelle: Arcinsys Niedersachsen Bremen, Karte der Landesgrenze gegen die Altmark, Zeichner G. D. Michaelsen)"
 caption: "Gummern 1754 (Quelle: Arcinsys Niedersachsen Bremen, Karte der Landesgrenze gegen die Altmark, Zeichner G. D. Michaelsen)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Gummern_001.jpg

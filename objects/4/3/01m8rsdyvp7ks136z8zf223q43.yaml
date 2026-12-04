@@ -4,8 +4,7 @@ kind: image
 title: Gartow 001 Priess
 alt: Hauptstraße von Gartow mit vielen Läden
 caption: Hauptstraße von Gartow mit vielen Läden
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Gartow_001_Priess.jpg

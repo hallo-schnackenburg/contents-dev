@@ -4,8 +4,7 @@ kind: image
 title: 'Zoll 001'
 alt: 'Zollboot "Laase" 1959 (Quelle: Wendland-Archiv)'
 caption: 'Zollboot "Laase" 1959 (Quelle: Wendland-Archiv)'
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Zoll_001.jpeg

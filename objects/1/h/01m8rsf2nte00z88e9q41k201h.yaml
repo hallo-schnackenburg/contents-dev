@@ -2,8 +2,7 @@ id: 01m8rsf2nte00z88e9q41k201h
 type: object
 kind: image
 title: IMG 5491 Kopie
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: IMG_5491-Kopie.jpeg

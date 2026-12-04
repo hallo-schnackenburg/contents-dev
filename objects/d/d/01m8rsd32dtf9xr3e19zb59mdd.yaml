@@ -2,8 +2,7 @@ id: 01m8rsd32dtf9xr3e19zb59mdd
 type: object
 kind: image
 title: Schnackenburg Favicon
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: schnackenburg-favicon.png

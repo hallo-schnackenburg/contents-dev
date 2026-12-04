@@ -4,8 +4,7 @@ kind: image
 title: TuS 002 2
 alt: Schnackenburger Männerturnverein um 1900
 caption: Schnackenburger Männerturnverein um 1900
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: TuS_002-2.jpg

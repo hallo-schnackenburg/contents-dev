@@ -4,8 +4,7 @@ kind: image
 title: Aussichtstuerme 000
 alt: Blick vom Aussichtsturm am Hafen
 caption: Blick vom Aussichtsturm am Hafen
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Aussichtstuerme_000.jpg

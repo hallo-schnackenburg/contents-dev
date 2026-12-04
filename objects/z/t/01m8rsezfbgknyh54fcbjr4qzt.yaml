@@ -4,8 +4,7 @@ kind: image
 title: Foto 1
 alt: Jahreshauptversammlung 2026
 caption: Jahreshauptversammlung 2026
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Foto-1.jpg

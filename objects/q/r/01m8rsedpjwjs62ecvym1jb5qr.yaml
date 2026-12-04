@@ -4,8 +4,7 @@ kind: image
 title: "Stadtfest 004"
 alt: "Rückblick: Plakat des ersten Stadtfestes 1989"
 caption: "Rückblick: Plakat des ersten Stadtfestes 1989"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Stadtfest_004.jpg

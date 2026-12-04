@@ -2,8 +2,7 @@ id: 01m8rsd30cmy1xcmkqdk53nhtx
 type: object
 kind: image
 title: Dots
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: dots.png

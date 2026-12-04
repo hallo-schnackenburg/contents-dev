@@ -4,8 +4,7 @@ kind: image
 title: 20250306 194949
 alt: Der Vorstand
 caption: Der Vorstand
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: 20250306_194949.jpg

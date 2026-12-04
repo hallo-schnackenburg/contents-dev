@@ -2,8 +2,7 @@ id: 01m8rsdt0syvg7d6sg4y21stxm
 type: object
 kind: image
 title: Elbblick
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Elbblick.jpg

@@ -4,8 +4,7 @@ kind: image
 title: "Zoll 002"
 alt: "Zollboote bei Schnackenburg 1950er Jahre (Quelle: Wendland-Archiv)"
 caption: "Zollboote bei Schnackenburg 1950er Jahre (Quelle: Wendland-Archiv)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Zoll_002.jpeg

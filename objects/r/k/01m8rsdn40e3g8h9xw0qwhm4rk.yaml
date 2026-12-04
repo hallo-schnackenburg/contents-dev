@@ -4,8 +4,7 @@ kind: image
 title: "Gummern 004"
 alt: "DDR-Grenzbefestigungsanlagen bei Gummern 1980 (Quelle: Wendland-Archiv)"
 caption: "DDR-Grenzbefestigungsanlagen bei Gummern 1980 (Quelle: Wendland-Archiv)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Gummern_004.jpeg

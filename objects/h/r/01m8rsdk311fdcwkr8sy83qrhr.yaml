@@ -4,8 +4,7 @@ kind: image
 title: IMG 1800
 alt: Ausbildungsdienst "Retten und Selbstretten" am Turm an der Schwedenschanze
 caption: Ausbildungsdienst "Retten und Selbstretten" am Turm an der Schwedenschanze
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: IMG_1800.jpeg

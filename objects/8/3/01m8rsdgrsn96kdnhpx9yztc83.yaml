@@ -4,8 +4,7 @@ kind: image
 title: "Vogelbeobachtung 002 Krauss"
 alt: "Kraniche vor den Toren der Stadt (Foto: Thomas Krauß)"
 caption: "Kraniche vor den Toren der Stadt (Foto: Thomas Krauß)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Vogelbeobachtung_002_Krauss.jpg

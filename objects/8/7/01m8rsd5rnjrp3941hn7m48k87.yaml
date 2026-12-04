@@ -4,8 +4,7 @@ kind: image
 title: 'Historie 004 1'
 alt: 'Zollboot "Schnackenburg" 1960er Jahre (Quelle: Christoph  Meyer / Wendland-Archiv)'
 caption: 'Zollboot "Schnackenburg" 1960er Jahre (Quelle: Christoph  Meyer / Wendland-Archiv)'
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Historie_004-1.jpeg

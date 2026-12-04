@@ -4,8 +4,7 @@ kind: image
 title: "Stresow 001"
 alt: "Stresow 1754 (Quelle: Archivinformationssystem Niedersachsen Bremen, Karte der Landesgrenze im Bereich Schnackenburg, G. D. Michaelsen)"
 caption: "Stresow 1754 (Quelle: Archivinformationssystem Niedersachsen Bremen, Karte der Landesgrenze im Bereich Schnackenburg, G. D. Michaelsen)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Stresow_001.jpg

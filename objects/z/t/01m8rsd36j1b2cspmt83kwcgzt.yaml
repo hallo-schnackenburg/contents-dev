@@ -2,8 +2,7 @@ id: 01m8rsd36j1b2cspmt83kwcgzt
 type: object
 kind: image
 title: 04 1 1
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: 04-1-1.png

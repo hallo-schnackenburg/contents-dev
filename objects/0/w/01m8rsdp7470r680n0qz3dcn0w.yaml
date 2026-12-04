@@ -4,8 +4,7 @@ kind: image
 title: "Holtorfer Kirche 004 Mattner"
 alt: "Grundriss ©Mattner (Quelle: kirchbau.de)"
 caption: "Grundriss ©Mattner (Quelle: kirchbau.de)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Holtorfer-Kirche_004_Mattner.jpg

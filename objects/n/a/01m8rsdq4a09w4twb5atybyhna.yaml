@@ -4,8 +4,7 @@ kind: image
 title: "Kapern 004 Kayser"
 alt: "Ehemaliges Gasthaus Porath ©Jakob Kayser (Quelle: Denkmalatlas Niedersachsen)"
 caption: "Ehemaliges Gasthaus Porath ©Jakob Kayser (Quelle: Denkmalatlas Niedersachsen)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Kapern_004_Kayser.jpg

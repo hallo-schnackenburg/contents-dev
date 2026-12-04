@@ -4,8 +4,7 @@ kind: image
 title: Infrastruktur 001 1
 alt: Schnackenburgzwischen Hamburg und Berlin (Karte © 2025 basemap.de)
 caption: Schnackenburgzwischen Hamburg und Berlin (Karte © 2025 basemap.de)
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Infrastruktur_001-1.png

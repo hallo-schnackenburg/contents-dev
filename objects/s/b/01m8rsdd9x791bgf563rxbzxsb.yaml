@@ -2,8 +2,7 @@ id: 01m8rsdd9x791bgf563rxbzxsb
 type: object
 kind: image
 title: Gartow 004 Priess
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Gartow_004_Priess.jpg

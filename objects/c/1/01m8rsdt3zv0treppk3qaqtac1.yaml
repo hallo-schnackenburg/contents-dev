@@ -2,8 +2,7 @@ id: 01m8rsdt3zv0treppk3qaqtac1
 type: object
 kind: image
 title: Poolzimmer
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Poolzimmer.jpg

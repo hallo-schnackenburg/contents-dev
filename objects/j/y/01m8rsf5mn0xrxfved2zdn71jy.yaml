@@ -4,8 +4,7 @@ kind: image
 title: Raddampfer Schnackenburg 1900
 alt: Raddampfer "Schnackenburg" der Reederei Heuer um 1900 ©Schifferbrüderschaft Schnackenburg
 caption: Raddampfer "Schnackenburg" der Reederei Heuer um 1900 ©Schifferbrüderschaft Schnackenburg
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Raddampfer-Schnackenburg_1900.jpg

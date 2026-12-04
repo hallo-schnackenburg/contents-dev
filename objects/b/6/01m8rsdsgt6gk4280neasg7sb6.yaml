@@ -2,8 +2,7 @@ id: 01m8rsdsgt6gk4280neasg7sb6
 type: object
 kind: image
 title: Faehre Ilka 003 Priess
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Faehre-Ilka_003_Priess.png

@@ -4,8 +4,7 @@ kind: image
 title: Radfahren 2
 alt: Ausflüge ins Elbauenhinterland für Enteckungslustige © Stephan Prieß
 caption: Ausflüge ins Elbauenhinterland für Enteckungslustige © Stephan Prieß
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Radfahren-2.jpg

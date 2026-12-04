@@ -4,8 +4,7 @@ kind: image
 title: "Hafen 001"
 alt: "Schutzhafen 1977 (Quelle: Otto Kiehn / Wendland-Archiv)"
 caption: "Schutzhafen 1977 (Quelle: Otto Kiehn / Wendland-Archiv)"
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Hafen_001.jpeg

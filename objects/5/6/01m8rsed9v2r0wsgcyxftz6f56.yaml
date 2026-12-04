@@ -4,8 +4,7 @@ kind: image
 title: 20230812 154131
 alt: Großer Andrang bei buntem Programm
 caption: Großer Andrang bei buntem Programm
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: 20230812_154131.jpg

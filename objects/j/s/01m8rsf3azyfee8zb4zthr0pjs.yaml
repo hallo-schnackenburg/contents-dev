@@ -4,8 +4,7 @@ kind: image
 title: IMG 5484 Posaunenchor Nachwuchs
 alt: Uwe Lehmann, Thomas Köhler und Helmut Dunker, drei damalige Jungbläser
 caption: Uwe Lehmann, Thomas Köhler und Helmut Dunker, drei damalige Jungbläser
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: IMG_5484-Posaunenchor-Nachwuchs.jpeg

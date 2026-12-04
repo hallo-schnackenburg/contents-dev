@@ -4,8 +4,7 @@ kind: image
 title: Schnackenburg ©JSlomka Badesee
 alt: Baden im Gartower See
 caption: Baden im Gartower See
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: schnackenburg_©JSlomka_badesee.jpg

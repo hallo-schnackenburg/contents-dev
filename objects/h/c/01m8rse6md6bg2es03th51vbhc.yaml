@@ -2,8 +2,7 @@ id: 01m8rse6md6bg2es03th51vbhc
 type: object
 kind: image
 title: Screenshot 2025 03 27 070705
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Screenshot-2025-03-27-070705.png

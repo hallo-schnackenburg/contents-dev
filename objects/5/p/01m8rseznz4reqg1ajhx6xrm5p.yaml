@@ -2,8 +2,7 @@ id: 01m8rseznz4reqg1ajhx6xrm5p
 type: object
 kind: image
 title: Landfrauen Logo
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Landfrauen_Logo.jpg

@@ -4,8 +4,7 @@ kind: image
 title: 20251129 164850
 alt: Auftritt Gemischter Chor Schnackenburg 2025
 caption: Auftritt Gemischter Chor Schnackenburg 2025
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: 20251129_164850.jpg

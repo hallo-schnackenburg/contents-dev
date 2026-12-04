@@ -4,8 +4,7 @@ kind: image
 title: DGH 002 Priess
 alt: Kürbiscontest und Fischräucherei 2024
 caption: Kürbiscontest und Fischräucherei 2024
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: DGH_002_Priess.jpg

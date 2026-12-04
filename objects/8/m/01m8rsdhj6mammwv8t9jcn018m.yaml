@@ -4,8 +4,7 @@ kind: image
 title: Wandern 2
 alt: Landwirtschaftlich geprägte Kulturlandschaft für Ruhe und Erholungssuchende
 caption: Landwirtschaftlich geprägte Kulturlandschaft für Ruhe und Erholungssuchende
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: Wandern-2.jpg

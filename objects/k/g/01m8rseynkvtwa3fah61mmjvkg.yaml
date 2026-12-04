@@ -4,8 +4,7 @@ kind: image
 title: EJZ 01 1
 alt: Stadterkundung mit der Future History App
 caption: Stadterkundung mit der Future History App
-parents:
-  - 01m8rsd21tfn8yat8f7w0hcamt
+parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
     original_name: EJZ_01-1.jpg
