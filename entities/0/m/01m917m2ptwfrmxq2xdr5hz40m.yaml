@@ -4,3 +4,7 @@ name: "Verbandsgemeinde Seehausen"
 kind: locality
 parent: 01m917m2pqqcpxhjndra0pnaq0
 subtype: joint_municipality
+location:
+  lat: 52.98853
+  lon: 11.54687
+postal_code: "39615"
