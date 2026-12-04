@@ -1,3 +1,15 @@
 id: 01m8yrf2vaamnzbwgg7qd9dxkd
 type: place
 name: Schnackenburg
+kind: locality
+subtype: city
+location:
+  lat: 53.03647
+  lon: 11.56448
+postal_code: "29493"
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Schnackenburg
+  - label: Homepage
+    url: https://schnackenburg.de
+parent: 01m91201afr0dbqkpcadngxd2p
