@@ -1,0 +1,12 @@
+id: 01m911jy8ten61f6n0b07zf338
+type: place
+name: "Samtgemeinde Gartow"
+kind: locality
+parent: 01m911jy8q3wdr3n6nj2ef6yk6
+subtype: joint_municipality
+location:
+  lat: 53.02733
+  lon: 11.51028
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Samtgemeinde_Gartow
