@@ -1,0 +1,11 @@
+id: 01m90nfb0jty93c0avkb2kn68h
+type: organization
+name: Stadt Schnackenburg
+tags:
+  - Stadt
+  - Kommunalverwaltung
+places:
+  - 01m8yrf2vaamnzbwgg7qd9dxkd
+relations:
+  - kind: operator
+    with: 01m8yrf2va0dvb0m8jvnzykd8t
