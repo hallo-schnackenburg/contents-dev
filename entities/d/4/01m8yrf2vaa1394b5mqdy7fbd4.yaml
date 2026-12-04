@@ -2,3 +2,6 @@ id: 01m8yrf2vaa1394b5mqdy7fbd4
 type: place
 name: Lütkenwisch
 kind: locality
+location:
+  lat: 53.0399
+  lon: 11.57218
