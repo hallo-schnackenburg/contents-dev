@@ -3,3 +3,6 @@ type: place
 name: "Niedersachsen"
 kind: locality
 subtype: state
+tags:
+  - Bundesland
+description: Land der Bundesrepublik Deutschland. Schnackenburg liegt in Niedersachsen.
