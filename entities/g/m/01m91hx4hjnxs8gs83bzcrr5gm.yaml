@@ -3,3 +3,7 @@ type: place
 name: "Brandenburg"
 kind: locality
 subtype: state
+tags:
+  - Bundesland
+description: Bundesland im Osten Deutschlands, Nachbarland von Niedersachsen und
+  Teil der Region um Schnackenburg an der Elbe.
