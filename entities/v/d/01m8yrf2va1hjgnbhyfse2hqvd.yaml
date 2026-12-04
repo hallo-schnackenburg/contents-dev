@@ -2,3 +2,9 @@ id: 01m8yrf2va1hjgnbhyfse2hqvd
 type: place
 name: Grenzlandmuseum Schnackenburg
 kind: building
+parent: 01m8yrf2vaamnzbwgg7qd9dxkd
+tags:
+  - Museum
+location:
+  lat: 53.03698
+  lon: 11.56766
