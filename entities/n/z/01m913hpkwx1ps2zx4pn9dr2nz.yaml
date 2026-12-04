@@ -1,0 +1,10 @@
+id: 01m913hpkwx1ps2zx4pn9dr2nz
+type: place
+name: "Verbandsgemeinde Seehausen"
+kind: locality
+parent: 01m913hpkskp2mw6q6psdtxmae
+subtype: joint_municipality
+location:
+  lat: 52.98853
+  lon: 11.54687
+postal_code: "39615"

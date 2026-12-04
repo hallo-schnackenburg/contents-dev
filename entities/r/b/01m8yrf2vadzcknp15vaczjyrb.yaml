@@ -1,3 +1,12 @@
 id: 01m8yrf2vadzcknp15vaczjyrb
 type: place
 name: Stresow
+kind: locality
+location:
+  lat: 53.01013
+  lon: 11.56992
+postal_code: "39615"
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Stresow_(Aulosen)
+parent: 01m913hpkyer322aydat095833
