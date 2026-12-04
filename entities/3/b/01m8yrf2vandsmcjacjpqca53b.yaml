@@ -2,7 +2,8 @@ id: 01m8yrf2vandsmcjacjpqca53b
 type: place
 name: Holtorf
 parent: 01m8yrf2vaamnzbwgg7qd9dxkd
-kind: district
+kind: locality
 postal_code: "29493"
 tags:
   - Ortsteil
+subtype: district
