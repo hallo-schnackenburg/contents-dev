@@ -1,3 +1,24 @@
 id: 01m8yrf2vaamnzbwgg7qd9dxkd
 type: place
-name: Schnackenburg
+name: Schnackenburg (Stadt)
+kind: locality
+subtype: city
+location:
+  lat: 53.03647
+  lon: 11.56448
+postal_code: "29493"
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Schnackenburg
+parent: 01m91gzdvkvwj0tg5ktp545tzp
+description: Stadt im Landkreis Lüchow-Dannenberg in Niedersachsen.
+  Mitgliedsgemeinde der Samtgemeinde Gartow, die östlichste Gemeinde
+  Niedersachsens. Kleinste Gemeinde mit Stadtrecht in Niedersachsen; 521
+  Einwohner auf 23,70 km². Während der Deutschen Teilung war hier ein Messpunkt
+  für die Tauchtiefe der Elbe, die damals die Grenze bildete.
+other_names:
+  - name: Schnackenburg an der Elbe
+tags:
+  - Stadt
+  - Elbe
+  - Grenzland

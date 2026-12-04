@@ -1,0 +1,11 @@
+id: 01m91j0y2n77ry5qvwakaazgsb
+type: place
+name: "Aland"
+kind: locality
+parent: 01m91j0y2jnjkpz6xenh1ws554
+subtype: city
+location:
+  lat: 52.99019
+  lon: 11.58485
+description: Ortsteil der Verbandsgemeinde Seehausen im Landkreis Stendal, Sachsen-Anhalt.
+postal_code: "39615"

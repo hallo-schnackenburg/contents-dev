@@ -1,3 +1,18 @@
 id: 01m8yrf2va0dvb0m8jvnzykd8t
 type: place
-name: Elbstr. 9
+name: Stadtbüro
+kind: building
+subtype: dwelling
+location:
+  lat: 53.03808
+  lon: 11.56533
+address: Elbstraße 9, 29493 Schnackenburg
+parent: 01m91h740c3x76d8aq70qezyjh
+tags:
+  - Wohnhaus
+  - Elbstraße
+relations:
+  - kind: operated_by
+    with: 01m91h7r36x8hvsjh1sx215235
+description: Gebäude in der Elbstraße in Schnackenburg, Samtgemeinde Gartow,
+  Landkreis Lüchow-Dannenberg, Niedersachsen. Es wird als Stadtbüro genutzt.

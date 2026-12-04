@@ -1,0 +1,14 @@
+id: 01m91j0y2jnjkpz6xenh1ws554
+type: place
+name: "Verbandsgemeinde Seehausen"
+kind: locality
+parent: 01m91j0y2f4zjjq4tyaa53p5hn
+subtype: joint_municipality
+location:
+  lat: 52.98853
+  lon: 11.54687
+tags:
+  - Verbandsgemeinde
+  - Landkreis Stendal
+description: Verbandsgemeinde im Landkreis Stendal, Sachsen-Anhalt.
+postal_code: "39615"

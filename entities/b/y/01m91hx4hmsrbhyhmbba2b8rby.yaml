@@ -1,0 +1,17 @@
+id: 01m91hx4hmsrbhyhmbba2b8rby
+type: place
+name: "Landkreis Prignitz"
+kind: locality
+parent: 01m91hx4hjnxs8gs83bzcrr5gm
+subtype: county
+description: Der Landkreis Prignitz ist ein Landkreis im äußersten Nordwesten
+  des Landes Brandenburg. Er ist nach der historischen Landschaft Prignitz
+  benannt.
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Landkreis_Prignitz
+other_names:
+  - name: Kreis Prignitz
+tags:
+  - Landkreis
+  - Brandenburg

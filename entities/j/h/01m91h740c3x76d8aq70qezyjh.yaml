@@ -1,0 +1,14 @@
+id: 01m91h740c3x76d8aq70qezyjh
+type: place
+name: "Elbstraße"
+kind: street
+parent: 01m91hvaxvrzgwn85ednvdy6n3
+location:
+  lat: 53.03774
+  lon: 11.5666
+other_names:
+  - name: Elbstr.
+description: Straße in Schnackenburg an der Elbe.
+tags:
+  - Straße
+  - Schnackenburg
