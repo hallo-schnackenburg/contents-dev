@@ -3,4 +3,7 @@ type: place
 name: "Aland"
 kind: locality
 parent: 01m917m2ptwfrmxq2xdr5hz40m
-subtype: city
+subtype: municipality
+location:
+  lat: 52.99019
+  lon: 11.58485
