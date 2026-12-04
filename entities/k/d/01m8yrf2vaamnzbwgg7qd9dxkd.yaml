@@ -6,3 +6,4 @@ postal_code: "29493"
 location:
   lat: 53.03647
   lon: 11.56448
+subtype: city
