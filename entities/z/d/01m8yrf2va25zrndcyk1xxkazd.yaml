@@ -1,3 +1,13 @@
 id: 01m8yrf2va25zrndcyk1xxkazd
 type: place
 name: Lanz
+kind: locality
+subtype: city
+location:
+  lat: 53.07304
+  lon: 11.59811
+postal_code: "19309"
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Lanz_(Prignitz)
+parent: 01m911qh50ataaz1aqx4szqg78
