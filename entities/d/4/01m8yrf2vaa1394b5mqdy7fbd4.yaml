@@ -1,3 +1,9 @@
 id: 01m8yrf2vaa1394b5mqdy7fbd4
 type: place
 name: Lütkenwisch
+kind: locality
+subtype: hamlet
+parent: 01m8yrf2va25zrndcyk1xxkazd
+location:
+  lat: 53.0377384
+  lon: 11.5900807
