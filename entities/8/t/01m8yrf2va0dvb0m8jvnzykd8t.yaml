@@ -7,3 +7,6 @@ location:
   lat: 53.0380801
   lon: 11.5653271
 address: Elbstraße 9, 29493 Schnackenburg
+relations:
+  - kind: operated_by
+    with: 01m90nfb0jty93c0avkb2kn68h
