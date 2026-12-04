@@ -1,4 +1,7 @@
 id: 01m8yrf2va0dvb0m8jvnzykd8t
 type: place
-name: Elbstr. 9
+name: Stadtbüro
 parent: 01m9194z0e066v2r97jn4knq2z
+kind: building
+subtype: town_hall
+address: Elbstraße 9, 29493 Schnackenburg
