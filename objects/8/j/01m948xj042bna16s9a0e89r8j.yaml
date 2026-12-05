@@ -1,6 +1,6 @@
 id: 01m948xj042bna16s9a0e89r8j
 type: object
-title: "Luftaufnahme 05.01.2026, 14:00:57"
+title: Verschneite Uferlandschaft, Buhnen am Ufer
 kind: image
 parent: 01m948xggpctej6yr27t9ax1ec
 subtype: photo
@@ -35,3 +35,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Luftaufnahme einer verschneiten Landschaft am Fluss unter bewölktem
+  Himmel. Am Ufer ragen mehrere Buhnen in das Wasser. Links liegen einige Häuser
+  und Bäume, rechts erstreckt sich die weite Schneefläche. Das Bild wurde am 5.
+  Januar 2026 aus der Luft aufgenommen.
+caption: Verschneite Uferlandschaft mit Buhnen, von oben gesehen.
+alt: Luftbild einer Schneelandschaft mit einem Fluss. Am Ufer ragen Buhnen ins
+  Wasser, links stehen Bäume und Häuser, darüber liegen Wolken.
+tags:
+  - Natur
+  - _huebsch
