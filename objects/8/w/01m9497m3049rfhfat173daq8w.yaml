@@ -1,6 +1,6 @@
 id: 01m9497m3049rfhfat173daq8w
 type: object
-title: "Luftaufnahme 05.01.2026, 14:02:36"
+title: Verschneites Schnackenburg von oben, Ortskern an der Elbe
 kind: image
 parent: 01m9497kzntn9ka0wmv26jtzr3
 subtype: photo
@@ -35,3 +35,14 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Drohnenaufnahme zeigt die Häuser von Schnackenburg im Schnee.
+  Links liegt die Elbe, im Vorland sind verschneite Wiesen zu sehen. Das Bild
+  entstand am 5. Januar 2026 als eine von mehreren Luftaufnahmen an der Elbe.
+caption: Schnackenburg im Schnee, Luftaufnahme mit der Drohne vom 5. Januar 2026.
+alt: Luftaufnahme eines verschneiten Ortes mit dicht stehenden Häusern und einer
+  Straße am Rand. Links verläuft die Elbe, dahinter liegen weiße Wiesen.
+tags:
+  - Schnackenburg
+  - Elbe
+  - Natur
+  - _huebsch
