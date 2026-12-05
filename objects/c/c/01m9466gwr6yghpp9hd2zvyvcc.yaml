@@ -1,6 +1,6 @@
 id: 01m9466gwr6yghpp9hd2zvyvcc
 type: object
-title: "Luftaufnahme"
+title: Verschneites Ufer mit Bäumen und Wasserlauf
 kind: image
 parent: 01m9466fp8n4v9vsdqhqwrz2p8
 subtype: photo
@@ -39,3 +39,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Winterliche Landschaft mit schneebedecktem Ufer und offenem Wasser
+  unter blauem Himmel.
+alt: Schneebedeckte Fläche im Vordergrund, dahinter ein offenes Gewässer mit
+  einigen kahlen Bäumen am gegenüberliegenden Ufer unter weiten, hellen Wolken.
+tags:
+  - Natur
+  - Elbe
+  - Leben im Grünen
+  - _huebsch
