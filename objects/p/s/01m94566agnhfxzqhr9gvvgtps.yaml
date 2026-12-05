@@ -1,6 +1,6 @@
 id: 01m94566agnhfxzqhr9gvvgtps
 type: object
-title: "Luftaufnahme"
+title: Winterliche Elblandschaft mit Dorf unter Schnee, Luftaufnahme
 kind: image
 parent: 01m945652rtc4sevk3r8cxtv47
 subtype: photo
@@ -35,3 +35,14 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme der verschneiten Neustadt von Schnackenburg mit
+  Elbniederung im Hintergrund.
+alt: Luftaufnahme einer verschneiten Landschaft mit einem Dorf in der Bildmitte
+  und Feldern, Waldstücken und Bäumen im Hintergrund.
+tags:
+  - Schnackenburg
+  - Winter
+  - Elbe
+  - Luftaufnahme
+  - Ortsteile
+  - _huebsch
