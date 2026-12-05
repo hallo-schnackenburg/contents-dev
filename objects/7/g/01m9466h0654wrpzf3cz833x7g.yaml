@@ -1,6 +1,6 @@
 id: 01m9466h0654wrpzf3cz833x7g
 type: object
-title: "Luftaufnahme"
+title: Verschneites Dorf mit Elbufer von oben, Januar 2026
 kind: image
 parent: 01m9466fp8n4v9vsdqhqwrz2p8
 subtype: photo
@@ -39,3 +39,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme des verschneiten Ortes mit Elbufer und Flusslauf im Januar 2026.
+alt: Luftaufnahme eines schneebedeckten Ortes mit dichten Dächern, Feldern und
+  einem Flusslauf am linken Bildrand.
+tags:
+  - Winter
+  - Elbe
+  - Luftaufnahme
+  - Natur
+  - Schnackenburg
+  - _huebsch
