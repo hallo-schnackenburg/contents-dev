@@ -1,6 +1,6 @@
 id: 01m9497m0ec0cs6vcrskpb8btj
 type: object
-title: "Luftaufnahme 05.01.2026, 13:34:25"
+title: Verschneite Elbwiesen mit Wasserfläche und Wolkenhimmel
 kind: image
 parent: 01m9497kzntn9ka0wmv26jtzr3
 subtype: photo
@@ -35,3 +35,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Das Bild zeigt schneebedeckte Elbwiesen und dahinter eine
+  Wasserfläche mit Baumgruppen am anderen Ufer. Der Himmel ist blau mit Wolken.
+  Es ist eine Luftaufnahme, die am 5. Januar 2026 mit der Drohne an der Elbe
+  entstand.
+caption: Verschneite Elbwiesen mit freier Wasserfläche, Luftaufnahme vom 5. Januar 2026.
+alt: Weite, schneebedeckte Wiese an der Elbe. Dahinter liegt eine Wasserfläche
+  mit Bäumen am fernen Ufer unter blauem Himmel mit Wolken.
+tags:
+  - Elbe
+  - Natur
+  - Schnackenburg
+  - _huebsch
