@@ -39,3 +39,4 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Aufnahme von Dächern, kein Wasser.
