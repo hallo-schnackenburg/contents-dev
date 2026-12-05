@@ -1,6 +1,6 @@
 id: 01m9497m75c5gn0949tcqcrryb
 type: object
-title: "Luftaufnahme 05.01.2026, 14:22:46"
+title: Verschneites Schnackenburg von oben, Ortskern mit Kirche an der Elbe
 kind: image
 parent: 01m9497kzntn9ka0wmv26jtzr3
 subtype: photo
@@ -35,3 +35,16 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Drohnenaufnahme vom 5. Januar 2026. Sie zeigt die Häuser von
+  Schnackenburg mit der Kirche im Schnee. Links liegt die Elbe, rechts und
+  dahinter die verschneiten Elbwiesen.
+caption: Schnackenburg im Schnee, aus der Luft gesehen, mit der Elbe links im Bild.
+alt: Luftaufnahme eines verschneiten Ortes mit dicht stehenden Häusern und einem
+  Kirchturm. Links verläuft die Elbe, dahinter liegen weiße, verschneite Wiesen
+  unter grauem Himmel.
+tags:
+  - Schnackenburg
+  - Elbe
+  - Kirche
+  - Natur
+  - _huebsch
