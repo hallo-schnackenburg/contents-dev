@@ -1,6 +1,6 @@
 id: 01m9466h0z7ka8e21h016h7d9n
 type: object
-title: "Luftaufnahme"
+title: Verschneite Elbe mit Ufer und Buhnen von oben, Januar 2026
 kind: image
 parent: 01m9466fp8n4v9vsdqhqwrz2p8
 subtype: photo
@@ -39,3 +39,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme einer verschneiten Elblandschaft mit Ufer, Bäumen und
+  offenem Wasser im Januar 2026.
+alt: "Luftaufnahme: Schneebedecktes Ufer mit einzelnen Bäumen und Dachflächen am
+  linken Bildrand, rechts ein breiter, dunkler Wasserlauf mit einer Reihe kurzer
+  Buhnen in den Schnee."
+tags:
+  - Winter
+  - Elbe
+  - Luftaufnahme
+  - Natur
+  - Schnackenburg
+  - _huebsch
