@@ -1,6 +1,6 @@
 id: 01m944z416xccnc90mm22bwc4x
 type: object
-title: "Luftaufnahme"
+title: Winterliches Dorf aus der Luft, Felder und Wald im Schnee
 kind: image
 subtype: photo
 date: 2026-01-05
@@ -35,3 +35,11 @@ files:
           name: browser-canvas
           version: "1"
 parent: 01m944xfeb4bf1zgkz32ceq97d
+caption: Luftaufnahme eines verschneiten Dorfes mit weiten Feldern und Waldrändern.
+alt: Luftaufnahme eines Dorfes mit Häusern und kahlen Bäumen, umgeben von
+  schneebedeckten Feldern und dunklen Waldflächen unter einem hellen
+  Winterhimmel.
+tags:
+  - Natur
+  - Ortsteile
+  - _huebsch
