@@ -1,6 +1,6 @@
 id: 01m9466gy19vyejd7rmnk1dz1y
 type: object
-title: "Luftaufnahme"
+title: Verschneite Buhnen an der Elbe von oben, Januar 2026
 kind: image
 parent: 01m9466fp8n4v9vsdqhqwrz2p8
 subtype: photo
@@ -39,3 +39,18 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt die verschneite Elbe mit einer Reihe von
+  Buhnen, die vom Ufer in den Fluss hineinragen. Links am Ufer stehen Bäume und
+  einige Gebäude, rechts liegen schneebedeckte Flächen. Die Aufnahme entstand im
+  Januar 2026.
+caption: Luftaufnahme einer verschneiten Elbe mit Buhnen, die vom Ufer ins
+  Wasser ragen, im Januar 2026.
+alt: "Luftaufnahme: Eine Reihe schmaler Buhnen ragt vom verschneiten Ufer in
+  einen dunklen Flusslauf. Links stehen Bäume und einzelne Gebäude am Ufer,
+  rechts breiten sich schneebedeckte Felder aus."
+tags:
+  - Elbe
+  - Natur
+  - Schnackenburg
+  - Winter
+  - _huebsch
