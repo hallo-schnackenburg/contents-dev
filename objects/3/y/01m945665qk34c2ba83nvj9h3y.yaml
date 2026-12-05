@@ -1,6 +1,6 @@
 id: 01m945665qk34c2ba83nvj9h3y
 type: object
-title: "Luftaufnahme"
+title: Winterliche Elblandschaft mit Schnee und Wasserfläche
 kind: image
 parent: 01m945652rtc4sevk3r8cxtv47
 subtype: photo
@@ -35,3 +35,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Schneebedecktes Elbufer mit offenem Wasser und kahlen Bäumen unter
+  blauem Himmel.
+alt: Verschneite Wiesen und Ufer im Vordergrund, dahinter eine breite
+  Wasserfläche mit kahlen Bäumen am gegenüberliegenden Ufer und blauem Himmel
+  mit Wolken.
+tags:
+  - Natur
+  - Elbe
+  - Leben im Grünen
+  - _huebsch
