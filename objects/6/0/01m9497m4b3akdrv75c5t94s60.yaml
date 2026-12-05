@@ -1,6 +1,6 @@
 id: 01m9497m4b3akdrv75c5t94s60
 type: object
-title: "Luftaufnahme 05.01.2026, 14:03:39"
+title: Verschneite Neustadt von Schnackenburg von oben
 kind: image
 parent: 01m9497kzntn9ka0wmv26jtzr3
 subtype: photo
@@ -35,3 +35,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Drohnenaufnahme zeigt die Neustadt von Schnackenburg im Schnee.
+  Um die Häuser liegen weite verschneite Felder, rechts ist ein Waldstück zu
+  sehen. Das Bild entstand am 5. Januar 2026 an der Elbe.
+caption: Die verschneite Neustadt von Schnackenburg, Drohnenaufnahme vom 5. Januar 2026.
+alt: Luftaufnahme einer Siedlung mit Häusern und Bäumen in einer verschneiten
+  Landschaft mit weiten, weißen Feldern unter leicht bewölktem Himmel.
+tags:
+  - Schnackenburg
+  - Elbe
+  - Natur
+  - Ortsteile
+  - _huebsch
