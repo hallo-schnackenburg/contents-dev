@@ -1,6 +1,6 @@
 id: 01m9497m2eekdpbnpk8xbkc3mw
 type: object
-title: "Luftaufnahme 05.01.2026, 14:01:20"
+title: Verschneites Schnackenburg von oben, Häuser und Felder im Abendlicht
 kind: image
 parent: 01m9497kzntn9ka0wmv26jtzr3
 subtype: photo
@@ -35,3 +35,16 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Drohnenaufnahme vom 5. Januar 2026 zeigt die Häuser von
+  Schnackenburg im Schnee. Dahinter liegen weite, verschneite Felder und Wiesen
+  an der Elbe. Am Horizont leuchtet der Himmel zwischen Wolken im Abendlicht.
+caption: Blick aus der Luft über die verschneiten Häuser von Schnackenburg und
+  die Felder an der Elbe, Januar 2026.
+alt: Luftaufnahme einer verschneiten Landschaft mit Häusern im Vordergrund,
+  weiten weißen Feldern und einem Himmel mit Wolken und Abendlicht am Horizont.
+tags:
+  - Schnackenburg
+  - Elbe
+  - Natur
+  - Ortsteile
+  - _huebsch
