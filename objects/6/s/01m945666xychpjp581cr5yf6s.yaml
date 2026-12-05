@@ -1,6 +1,6 @@
 id: 01m945666xychpjp581cr5yf6s
 type: object
-title: "Luftaufnahme"
+title: Winterliche Elblandschaft mit Buhnen und Wasserfläche, Luftaufnahme
 kind: image
 parent: 01m945652rtc4sevk3r8cxtv47
 subtype: photo
@@ -35,3 +35,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme der verschneiten Elbe mit den Buhnen, die in das Wasser ragen.
+alt: Luftaufnahme einer verschneiten Flusslandschaft. Am linken Ufer ragen
+  mehrere schmale Buhnen in den dunklen Fluss, rechts erstrecken sich
+  verschneite Wiesen bis zum Horizont.
+tags:
+  - Elbe
+  - Natur
+  - Winter
+  - Grünes Band
+  - _huebsch
