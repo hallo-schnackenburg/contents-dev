@@ -3,3 +3,7 @@ type: place
 name: "Niedersachsen"
 kind: locality
 subtype: state
+tags:
+  - Bundesland
+description: Bundesland im Norden Deutschlands; Schnackenburg an der Elbe liegt
+  in diesem Land.
