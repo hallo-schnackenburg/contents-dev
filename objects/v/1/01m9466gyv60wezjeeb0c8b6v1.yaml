@@ -1,6 +1,6 @@
 id: 01m9466gyv60wezjeeb0c8b6v1
 type: object
-title: "Luftaufnahme"
+title: Verschneite Elbe mit Ufer und Dorfrand von oben
 kind: image
 parent: 01m9466fp8n4v9vsdqhqwrz2p8
 subtype: photo
@@ -39,3 +39,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme des verschneiten Elbufers mit einem Flussarm und Dächern am Ufer.
+alt: "Blick aus der Luft auf eine verschneite Landschaft: ein breiter Flusslauf
+  schlängelt sich durch weite weiße Flächen, am Ufer stehen Bäume und Häuser mit
+  schneebedeckten Dächern."
+tags:
+  - Elbe
+  - Natur
+  - Schnackenburg
+  - _huebsch
