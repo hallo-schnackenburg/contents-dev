@@ -1,6 +1,6 @@
 id: 01m9497m18m7g5v0ycak22nsvm
 type: object
-title: "Luftaufnahme 05.01.2026, 14:00:57"
+title: Verschneite Elbwiesen mit Buhnen und Wolkenhimmel
 kind: image
 parent: 01m9497kzntn9ka0wmv26jtzr3
 subtype: photo
@@ -35,3 +35,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Drohnenaufnahme vom 5. Januar 2026 zeigt die Elbe im Winter.
+  Schnee bedeckt die Wiesen am Ufer, mehrere Buhnen ragen in den Fluss. Links
+  sind Bäume und einzelne Häuser zu sehen.
+caption: Luftaufnahme der verschneiten Elbe mit Buhnen am Ufer, aufgenommen am
+  5. Januar 2026.
+alt: Luftbild einer verschneiten Flusslandschaft. Die Elbe liegt dunkel zwischen
+  weißen Wiesen, am Ufer ragen Buhnen ins Wasser, darüber ein Wolkenhimmel.
+tags:
+  - Elbe
+  - Natur
+  - Schnackenburg
+  - _huebsch
