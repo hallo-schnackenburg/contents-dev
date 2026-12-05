@@ -1,6 +1,6 @@
 id: 01m948xhyyzxn896w0y98zxc01
 type: object
-title: "Luftaufnahme 05.01.2026, 13:34:25"
+title: Verschneite Uferlandschaft, Blick über die Schneefläche
 kind: image
 parent: 01m948xggpctej6yr27t9ax1ec
 subtype: photo
@@ -35,3 +35,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Das Foto zeigt eine tief verschneite Fläche, an die sich eine
+  offene Wasserfläche anschließt. Am fernen Ufer stehen einzelne Bäume und
+  Büsche, darüber ziehen Wolken. Aufgenommen am 5. Januar 2026 mit einer Drohne.
+caption: Schneebedeckte Fläche am Wasser unter Wolkenhimmel im Januar 2026.
+alt: Weite Schneefläche mit Spuren im Vordergrund, dahinter eine Wasserfläche
+  mit Bäumen am gegenüberliegenden Ufer unter blauem Himmel mit Wolken.
+tags:
+  - Natur
+  - Leben im Grünen
+  - _huebsch
