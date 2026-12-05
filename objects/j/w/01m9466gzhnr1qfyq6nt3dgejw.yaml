@@ -1,6 +1,6 @@
 id: 01m9466gzhnr1qfyq6nt3dgejw
 type: object
-title: "Luftaufnahme"
+title: Verschneites Dorf mit Feldern und Flusslauf von oben, Januar 2026
 kind: image
 parent: 01m9466fp8n4v9vsdqhqwrz2p8
 subtype: photo
@@ -39,3 +39,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme der verschneiten Schnackenburger Neustadt bei tief
+  stehender Abendsonne.
+alt: "Luftaufnahme von oben: verschneite Felder, Schnackenburger Neustadt mit
+  Häusern und Bäumen am Rand, dahinter eine weite Landschaft unter einem
+  bewölkten Himmel mit Sonnenlicht am Horizont."
+tags:
+  - Schnackenburg
+  - Winter
+  - Luftaufnahme
+  - Elbe
+  - Ortsteile
+  - _huebsch
