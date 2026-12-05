@@ -1,0 +1,17 @@
+id: 01m93sgy2bcjwfsrwscxazzkw0
+type: place
+name: "Landkreis Lüchow-Dannenberg"
+kind: locality
+parent: 01m93sgy29z1gqmkh9nt9r2e88
+subtype: county
+other_names:
+  - name: Lüchow-Dannenberg
+tags:
+  - Wendland
+  - Landkreis
+description: Landkreis im östlichen Niedersachsen mit der Kreisstadt Lüchow
+  (Wendland). Er ist Mitglied der Metropolregion Hamburg und gehört zu den am
+  dünnsten besiedelten Landkreisen der alten Bundesländer.
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Landkreis_L%C3%BCchow-Dannenberg

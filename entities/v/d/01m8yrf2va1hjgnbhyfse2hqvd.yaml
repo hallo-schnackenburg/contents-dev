@@ -1,3 +1,14 @@
 id: 01m8yrf2va1hjgnbhyfse2hqvd
 type: place
-name: Grenzlandmuseum Schnackenburg
+name: Grenzlandmuseum
+kind: building
+subtype: museum
+location:
+  lat: 53.03698
+  lon: 11.56766
+address: Am Markt 4, 29493 Schnackenburg
+parent: 01m93sh4v9aa57n4pj7t8vd9k7
+description: Museum in Schnackenburg an der Elbe im Landkreis Lüchow-Dannenberg,
+  Niedersachsen.
+tags:
+  - Museum
