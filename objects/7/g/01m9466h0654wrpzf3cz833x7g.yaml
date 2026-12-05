@@ -1,0 +1,41 @@
+id: 01m9466h0654wrpzf3cz833x7g
+type: object
+title: "Luftaufnahme"
+kind: image
+parent: 01m9466fp8n4v9vsdqhqwrz2p8
+subtype: photo
+date: 2026-01-05
+origin:
+  place: 01m8yrf2vaamnzbwgg7qd9dxkd
+about:
+  - 01m8yrf2vaamnzbwgg7qd9dxkd
+files:
+  - role: main
+    original_name: DJI_20260105140236_0067_D.JPG
+    path: files/fc/9c/fc9c65b536265292ebebb9ab7bddc39e66fee6473cd530faa795214d00b01731/original.jpg
+    sha256: fc9c65b536265292ebebb9ab7bddc39e66fee6473cd530faa795214d00b01731
+    mime: image/jpeg
+    bytes: 14905344
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/fc/9c/fc9c65b536265292ebebb9ab7bddc39e66fee6473cd530faa795214d00b01731/preview-400.e4f10724a535.jpg
+        sha256: e4f10724a5358f8a04a915e204cb3f33cd6943adba2acf54e43d41b32d1bcbc5
+        mime: image/jpeg
+        bytes: 55918
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/fc/9c/fc9c65b536265292ebebb9ab7bddc39e66fee6473cd530faa795214d00b01731/web-2000.37c7d0da5aec.jpg
+        sha256: 37c7d0da5aec42d97ee9033a8aa2fada54479fb11f8637275b66e7d193ea7861
+        mime: image/jpeg
+        bytes: 960776
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
