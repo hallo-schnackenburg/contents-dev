@@ -1,59 +1,6 @@
 {
   "files": [
     {
-      "name": "DJI_20260105133425_0059_D.JPG",
-      "added": "2026-12-05T22:24:33.859Z",
-      "exif": {
-        "taken": "2026-01-05",
-        "at": "2026-01-05T13:34:25",
-        "camera": "DJI FC9313",
-        "serial": "98JFN435S047VF",
-        "gps": "53.03913, 11.56300",
-        "pitch": 0,
-        "yaw": -29.2,
-        "height": 2.1
-      },
-      "entry": {
-        "role": "main",
-        "original_name": "DJI_20260105133425_0059_D.JPG",
-        "path": "files/c4/df/c4df69c7e95bc86ae6e2ec5444663dd15a9608d85ede5008fa47c58c303e5d5a/original.jpg",
-        "sha256": "c4df69c7e95bc86ae6e2ec5444663dd15a9608d85ede5008fa47c58c303e5d5a",
-        "mime": "image/jpeg",
-        "bytes": 10424320,
-        "width": 8192,
-        "height": 4608,
-        "variants": [
-          {
-            "kind": "preview",
-            "path": "files/c4/df/c4df69c7e95bc86ae6e2ec5444663dd15a9608d85ede5008fa47c58c303e5d5a/preview-400.24dd957c8499.jpg",
-            "sha256": "24dd957c8499c4878a6fb0ed4a0a71bc5ab30abbd95a2ae4eafe894d25f95516",
-            "mime": "image/jpeg",
-            "bytes": 33742,
-            "width": 400,
-            "height": 225,
-            "generator": {
-              "name": "browser-canvas",
-              "version": "1"
-            }
-          },
-          {
-            "kind": "web",
-            "path": "files/c4/df/c4df69c7e95bc86ae6e2ec5444663dd15a9608d85ede5008fa47c58c303e5d5a/web-2000.14565f6c4f04.jpg",
-            "sha256": "14565f6c4f04e60efd4cca7d47af9a371b8dee7dbf05e3f348da096db06f72f6",
-            "mime": "image/jpeg",
-            "bytes": 576764,
-            "width": 2000,
-            "height": 1125,
-            "generator": {
-              "name": "browser-canvas",
-              "version": "1"
-            }
-          }
-        ]
-      },
-      "object": "01m944yfq6de0t3vhgc370ta9b"
-    },
-    {
       "name": "DJI_20260105140057_0062_D.JPG",
       "added": "2026-12-05T22:24:33.859Z",
       "exif": {
