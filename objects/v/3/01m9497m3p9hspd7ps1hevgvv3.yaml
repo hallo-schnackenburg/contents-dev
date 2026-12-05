@@ -1,6 +1,6 @@
 id: 01m9497m3p9hspd7ps1hevgvv3
 type: object
-title: "Luftaufnahme 05.01.2026, 14:03:22"
+title: Verschneite Elbe mit Buhnen, Blick auf Schnackenburg und Waldstück
 kind: image
 parent: 01m9497kzntn9ka0wmv26jtzr3
 subtype: photo
@@ -35,3 +35,17 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Drohnenaufnahme vom 5. Januar 2026 zeigt die verschneite Elbe
+  mit mehreren Buhnen, die ins Wasser ragen. Links liegen Häuser von
+  Schnackenburg und ein Waldstück, die Wiesen am Ufer sind schneebedeckt. Der
+  Himmel ist von Wolken überzogen.
+caption: Winterliche Luftaufnahme der Elbe mit Buhnen bei Schnackenburg am 5.
+  Januar 2026.
+alt: "Luftaufnahme einer verschneiten Flusslandschaft: Rechts die Elbe mit
+  Buhnen am Ufer, links Häuser und ein Waldstück, darüber ein Himmel mit
+  Wolken."
+tags:
+  - Schnackenburg
+  - Elbe
+  - Natur
+  - _huebsch
