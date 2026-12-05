@@ -1,6 +1,6 @@
 id: 01m945668cfw83m43cbmyqrv5y
 type: object
-title: "Luftaufnahme"
+title: Winterliche Elblandschaft mit Dorf unter Schnee, Luftaufnahme
 kind: image
 parent: 01m945652rtc4sevk3r8cxtv47
 subtype: photo
@@ -35,3 +35,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme vom verschneiten Schnackenburg mit Blick Richtung Gummern
+  und Kapern.
+alt: Luftaufnahme einer verschneiten Landschaft am Abend mit einem Dorf im
+  Vordergrund, Feldern, Wald und einer Wasserfläche am Horizont unter einem
+  Wolkenhimmel mit Sonnenlicht.
+tags:
+  - Winter
+  - Schnackenburg
+  - Elbe
+  - Gummern
+  - Kapern
+  - _huebsch
