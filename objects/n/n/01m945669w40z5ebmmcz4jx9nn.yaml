@@ -1,6 +1,6 @@
 id: 01m945669w40z5ebmmcz4jx9nn
 type: object
-title: "Luftaufnahme"
+title: Winterliche Elblandschaft mit Buhnen und Uferlinie, Luftaufnahme
 kind: image
 parent: 01m945652rtc4sevk3r8cxtv47
 subtype: photo
@@ -35,3 +35,14 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme der verschneiten Elbe mit Buhnen, Ufer und Wasserfläche im Winter.
+alt: "Luftaufnahme einer verschneiten Flusslandschaft: links ein Waldstreifen
+  und einzelne Gebäude, in der Mitte Buhnen und ein schneebedecktes Ufer, rechts
+  eine dunkle Wasserfläche mit Eisrändern unter bewölktem Himmel."
+tags:
+  - Winter
+  - Elbe
+  - Natur
+  - Grünes Band
+  - Schnackenburg
+  - _huebsch
