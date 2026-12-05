@@ -1,6 +1,6 @@
 id: 01m9497m6h26mrn0dkx70ek4xb
 type: object
-title: "Luftaufnahme 05.01.2026, 14:22:32"
+title: Verschneite Elbe von oben, Blick auf Häuser von Schnackenburg
 kind: image
 parent: 01m9497kzntn9ka0wmv26jtzr3
 subtype: photo
@@ -35,3 +35,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Die verschneite Elbe mit dem Ufer und den Häusern von Schnackenburg,
+  Drohnenaufnahme vom 5. Januar 2026.
+alt: "Luftaufnahme: Dunkles Wasser der Elbe zwischen schneebedeckten Ufern und
+  Wiesen, rechts unten Häuser mit verschneiten Dächern."
+tags:
+  - Schnackenburg
+  - Elbe
+  - Natur
+  - _huebsch
