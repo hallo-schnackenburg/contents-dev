@@ -1,6 +1,6 @@
 id: 01m95t119ph32wb8mj1k17fv4f
 type: object
-title: "Luftaufnahme 05.01.2026, 14:02:36"
+title: Schnackenburg im Schnee, verschneiter Ortskern von oben
 kind: image
 parent: 01m95t0qgvss84yv37ph34z03w
 subtype: photo
@@ -39,3 +39,17 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt Schnackenburg im Winter. Die Dächer der
+  dicht stehenden Häuser und die Wiesen ringsum liegen unter Schnee, eine Straße
+  führt im Bogen um den Ort. Oben links liegt der Fluss mit seinem verschneiten
+  Ufer. Das Bild gehört zu einer Serie von Luftaufnahmen des verschneiten Ortes.
+caption: "Schnackenburg im Schnee: der verschneite Ortskern von oben, dahinter
+  der Fluss."
+alt: Luftaufnahme eines verschneiten Ortes mit dicht stehenden Häusern, um den
+  eine Straße im Bogen führt. Oben links fließt ein Fluss durch die weiße
+  Landschaft.
+tags:
+  - Schnackenburg
+  - Elbe
+  - Natur
+  - _huebsch
