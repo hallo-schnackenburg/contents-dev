@@ -1,0 +1,37 @@
+id: 01m95rvpycvrq03txsxkteq8b8
+type: object
+title: "Luftaufnahme 05.01.2026, 14:01:08"
+kind: image
+parent: 01m95rvnmp2wsvc7j80xg9rkwz
+subtype: photo
+date: 2026-01-05
+files:
+  - role: main
+    original_name: DJI_20260105140108_0063_D.JPG
+    path: files/2b/12/2b12208f993e2647fcc68a5a57419b61740ba730b9fd8f31c84e22b38d480e9e/original.jpg
+    sha256: 2b12208f993e2647fcc68a5a57419b61740ba730b9fd8f31c84e22b38d480e9e
+    mime: image/jpeg
+    bytes: 9195520
+    width: 8192
+    height: 4608
+    variants:
+      - kind: preview
+        path: files/2b/12/2b12208f993e2647fcc68a5a57419b61740ba730b9fd8f31c84e22b38d480e9e/preview-400.f2c89ab42e14.jpg
+        sha256: f2c89ab42e1465328c91e1fc5742be6b29bdd2fc71803cd7f21422ab6d03a1be
+        mime: image/jpeg
+        bytes: 29377
+        width: 400
+        height: 225
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/2b/12/2b12208f993e2647fcc68a5a57419b61740ba730b9fd8f31c84e22b38d480e9e/web-2000.825e268593cd.jpg
+        sha256: 825e268593cd9bddca1381315d67dd9be890491f5d3eb1a551523b084f6f1c63
+        mime: image/jpeg
+        bytes: 432349
+        width: 2000
+        height: 1125
+        generator:
+          name: browser-canvas
+          version: "1"
