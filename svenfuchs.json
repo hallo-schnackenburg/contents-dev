@@ -3311,6 +3311,438 @@
           }
         ]
       }
+    },
+    {
+      "name": "IMG_1945.JPG",
+      "added": "2026-12-06T14:12:13.750Z",
+      "exif": {
+        "taken": "2026-11-28",
+        "at": "2026-11-28T18:22:14",
+        "camera": "Canon EOS 750D",
+        "serial": "103032007716"
+      },
+      "entry": {
+        "role": "main",
+        "original_name": "IMG_1945.JPG",
+        "path": "files/9b/10/9b107009c1ab27c94ae3f2f472e98cdba568a64f7fc7880fda7083f3960ae93f/original.jpg",
+        "sha256": "9b107009c1ab27c94ae3f2f472e98cdba568a64f7fc7880fda7083f3960ae93f",
+        "mime": "image/jpeg",
+        "bytes": 2668258,
+        "width": 1984,
+        "height": 2976,
+        "variants": [
+          {
+            "kind": "preview",
+            "path": "files/9b/10/9b107009c1ab27c94ae3f2f472e98cdba568a64f7fc7880fda7083f3960ae93f/preview-400.945ef9f99fc1.jpg",
+            "sha256": "945ef9f99fc1426a0ed18e047aa7ebd29bd232285b1de5ac28275544a4af2fda",
+            "mime": "image/jpeg",
+            "bytes": 60636,
+            "width": 267,
+            "height": 400,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          },
+          {
+            "kind": "web",
+            "path": "files/9b/10/9b107009c1ab27c94ae3f2f472e98cdba568a64f7fc7880fda7083f3960ae93f/web-2000.599a5549cc86.jpg",
+            "sha256": "599a5549cc86bfe5ee4926e4a575ee3a0c938e40a02363089e5494c17f466d9a",
+            "mime": "image/jpeg",
+            "bytes": 739384,
+            "width": 1333,
+            "height": 2000,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "IMG_1968.JPG",
+      "added": "2026-12-06T14:12:13.750Z",
+      "exif": {
+        "taken": "2026-11-28",
+        "at": "2026-11-28T18:49:58",
+        "camera": "Canon EOS 750D",
+        "serial": "103032007716"
+      },
+      "entry": {
+        "role": "main",
+        "original_name": "IMG_1968.JPG",
+        "path": "files/b8/ba/b8bab695883af5dee852edf53bad98bd471fcfe8bd6af0f806139c5a452b84e6/original.jpg",
+        "sha256": "b8bab695883af5dee852edf53bad98bd471fcfe8bd6af0f806139c5a452b84e6",
+        "mime": "image/jpeg",
+        "bytes": 2430331,
+        "width": 2976,
+        "height": 1984,
+        "variants": [
+          {
+            "kind": "preview",
+            "path": "files/b8/ba/b8bab695883af5dee852edf53bad98bd471fcfe8bd6af0f806139c5a452b84e6/preview-400.ad230896b83e.jpg",
+            "sha256": "ad230896b83e2a645f766be75107209c06aca82e3e854e82ca64cd3979ad782d",
+            "mime": "image/jpeg",
+            "bytes": 42359,
+            "width": 400,
+            "height": 267,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          },
+          {
+            "kind": "web",
+            "path": "files/b8/ba/b8bab695883af5dee852edf53bad98bd471fcfe8bd6af0f806139c5a452b84e6/web-2000.3cf86ba745f0.jpg",
+            "sha256": "3cf86ba745f069357ad0efe0361a245b45b2e5c057efc8e953d0b3724046df4a",
+            "mime": "image/jpeg",
+            "bytes": 536226,
+            "width": 2000,
+            "height": 1333,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "IMG_1976.JPG",
+      "added": "2026-12-06T14:12:13.750Z",
+      "exif": {
+        "taken": "2026-11-28",
+        "at": "2026-11-28T19:21:50",
+        "camera": "Canon EOS 750D",
+        "serial": "103032007716"
+      },
+      "entry": {
+        "role": "main",
+        "original_name": "IMG_1976.JPG",
+        "path": "files/39/da/39da6afffe857829398e146a234c76df6fc0c5e031575ddca30bf96fe69a8f1a/original.jpg",
+        "sha256": "39da6afffe857829398e146a234c76df6fc0c5e031575ddca30bf96fe69a8f1a",
+        "mime": "image/jpeg",
+        "bytes": 2156817,
+        "width": 2976,
+        "height": 1984,
+        "variants": [
+          {
+            "kind": "preview",
+            "path": "files/39/da/39da6afffe857829398e146a234c76df6fc0c5e031575ddca30bf96fe69a8f1a/preview-400.0cc261a34d31.jpg",
+            "sha256": "0cc261a34d31c3ba9b5148326c8f74a207406fc01fef26abf71b80ba961e9b4c",
+            "mime": "image/jpeg",
+            "bytes": 43732,
+            "width": 400,
+            "height": 267,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          },
+          {
+            "kind": "web",
+            "path": "files/39/da/39da6afffe857829398e146a234c76df6fc0c5e031575ddca30bf96fe69a8f1a/web-2000.66ee9757938a.jpg",
+            "sha256": "66ee9757938a95e37b44b8996d55955d599e681520dff720e114fcd64de5a3e5",
+            "mime": "image/jpeg",
+            "bytes": 514203,
+            "width": 2000,
+            "height": 1333,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "IMG_1977.JPG",
+      "added": "2026-12-06T14:12:13.750Z",
+      "exif": {
+        "taken": "2026-11-28",
+        "at": "2026-11-28T19:22:26",
+        "camera": "Canon EOS 750D",
+        "serial": "103032007716"
+      },
+      "entry": {
+        "role": "main",
+        "original_name": "IMG_1977.JPG",
+        "path": "files/2a/dd/2adda1c7ca6fc649232576e03573ae4a38880c41e59551e84624602d77ec52ae/original.jpg",
+        "sha256": "2adda1c7ca6fc649232576e03573ae4a38880c41e59551e84624602d77ec52ae",
+        "mime": "image/jpeg",
+        "bytes": 2186488,
+        "width": 2976,
+        "height": 1984,
+        "variants": [
+          {
+            "kind": "preview",
+            "path": "files/2a/dd/2adda1c7ca6fc649232576e03573ae4a38880c41e59551e84624602d77ec52ae/preview-400.fb267ed7ce8d.jpg",
+            "sha256": "fb267ed7ce8d681f0ba6b1e8ca7ba403a6d2a77743883f29a20c9f1bf0004347",
+            "mime": "image/jpeg",
+            "bytes": 44347,
+            "width": 400,
+            "height": 267,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          },
+          {
+            "kind": "web",
+            "path": "files/2a/dd/2adda1c7ca6fc649232576e03573ae4a38880c41e59551e84624602d77ec52ae/web-2000.989d726cc467.jpg",
+            "sha256": "989d726cc467e6ee047310d73a3536ee8017f564553f44722ab00057a97b8ffd",
+            "mime": "image/jpeg",
+            "bytes": 480254,
+            "width": 2000,
+            "height": 1333,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "IMG_1944.JPG",
+      "added": "2026-12-06T14:12:13.751Z",
+      "exif": {
+        "taken": "2026-11-28",
+        "at": "2026-11-28T18:21:25",
+        "camera": "Canon EOS 750D",
+        "serial": "103032007716"
+      },
+      "entry": {
+        "role": "main",
+        "original_name": "IMG_1944.JPG",
+        "path": "files/6a/0c/6a0c44b2607439e9178e1b3bd155de76b0afcbe23f860d510c664a674507a2ad/original.jpg",
+        "sha256": "6a0c44b2607439e9178e1b3bd155de76b0afcbe23f860d510c664a674507a2ad",
+        "mime": "image/jpeg",
+        "bytes": 2805717,
+        "width": 1984,
+        "height": 2976,
+        "variants": [
+          {
+            "kind": "preview",
+            "path": "files/6a/0c/6a0c44b2607439e9178e1b3bd155de76b0afcbe23f860d510c664a674507a2ad/preview-400.1168255e170a.jpg",
+            "sha256": "1168255e170adb6fd16259f074c8febe8dcd6bf0fd2358698d6d28c13b0931bf",
+            "mime": "image/jpeg",
+            "bytes": 61290,
+            "width": 267,
+            "height": 400,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          },
+          {
+            "kind": "web",
+            "path": "files/6a/0c/6a0c44b2607439e9178e1b3bd155de76b0afcbe23f860d510c664a674507a2ad/web-2000.11768dce56c0.jpg",
+            "sha256": "11768dce56c03f9496f01ce4bf4e74bc019b8464b6a49ebf83dfef7e8e0a33af",
+            "mime": "image/jpeg",
+            "bytes": 781849,
+            "width": 1333,
+            "height": 2000,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "IMG_1974.JPG",
+      "added": "2026-12-06T14:12:13.751Z",
+      "exif": {
+        "taken": "2026-11-28",
+        "at": "2026-11-28T19:21:37",
+        "camera": "Canon EOS 750D",
+        "serial": "103032007716"
+      },
+      "entry": {
+        "role": "main",
+        "original_name": "IMG_1974.JPG",
+        "path": "files/fa/da/fada557af3dfb3878a2d8dedd4515d3e8245225f5e2997843a31267606a6fbd8/original.jpg",
+        "sha256": "fada557af3dfb3878a2d8dedd4515d3e8245225f5e2997843a31267606a6fbd8",
+        "mime": "image/jpeg",
+        "bytes": 2374651,
+        "width": 2976,
+        "height": 1984,
+        "variants": [
+          {
+            "kind": "preview",
+            "path": "files/fa/da/fada557af3dfb3878a2d8dedd4515d3e8245225f5e2997843a31267606a6fbd8/preview-400.e490da26bcf1.jpg",
+            "sha256": "e490da26bcf1daa6f24dc25a56093a89f47dc24ed592a3af966829603de9e21b",
+            "mime": "image/jpeg",
+            "bytes": 49219,
+            "width": 400,
+            "height": 267,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          },
+          {
+            "kind": "web",
+            "path": "files/fa/da/fada557af3dfb3878a2d8dedd4515d3e8245225f5e2997843a31267606a6fbd8/web-2000.7e45001e467e.jpg",
+            "sha256": "7e45001e467e3f98e9b0278607963e87bc0e4126f7e9dc6708b2d1c103347ab7",
+            "mime": "image/jpeg",
+            "bytes": 574057,
+            "width": 2000,
+            "height": 1333,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "IMG_1978.JPG",
+      "added": "2026-12-06T14:12:13.751Z",
+      "exif": {
+        "taken": "2026-11-28",
+        "at": "2026-11-28T19:22:28",
+        "camera": "Canon EOS 750D",
+        "serial": "103032007716"
+      },
+      "entry": {
+        "role": "main",
+        "original_name": "IMG_1978.JPG",
+        "path": "files/07/0d/070da8be14de182017b2499d8a011b3117909598a9de75f524a3788e4507cb46/original.jpg",
+        "sha256": "070da8be14de182017b2499d8a011b3117909598a9de75f524a3788e4507cb46",
+        "mime": "image/jpeg",
+        "bytes": 2302785,
+        "width": 2976,
+        "height": 1984,
+        "variants": [
+          {
+            "kind": "preview",
+            "path": "files/07/0d/070da8be14de182017b2499d8a011b3117909598a9de75f524a3788e4507cb46/preview-400.b03009d6a38f.jpg",
+            "sha256": "b03009d6a38f3dec429bb048015fb621e7431cf3370929b45f282a10ce9fefa1",
+            "mime": "image/jpeg",
+            "bytes": 47734,
+            "width": 400,
+            "height": 267,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          },
+          {
+            "kind": "web",
+            "path": "files/07/0d/070da8be14de182017b2499d8a011b3117909598a9de75f524a3788e4507cb46/web-2000.707fe5ed76c6.jpg",
+            "sha256": "707fe5ed76c63f5310a539fe8db62069983ecfff891e478ddc753638a10027cf",
+            "mime": "image/jpeg",
+            "bytes": 523452,
+            "width": 2000,
+            "height": 1333,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "IMG_1981.JPG",
+      "added": "2026-12-06T14:12:13.751Z",
+      "exif": {
+        "taken": "2026-11-28",
+        "at": "2026-11-28T19:23:27",
+        "camera": "Canon EOS 750D",
+        "serial": "103032007716"
+      },
+      "entry": {
+        "role": "main",
+        "original_name": "IMG_1981.JPG",
+        "path": "files/18/24/1824fe67b2779168bf4c69e4bb1762ba77a90c27061a25df72f501d3f7eb4f93/original.jpg",
+        "sha256": "1824fe67b2779168bf4c69e4bb1762ba77a90c27061a25df72f501d3f7eb4f93",
+        "mime": "image/jpeg",
+        "bytes": 2401230,
+        "width": 2976,
+        "height": 1984,
+        "variants": [
+          {
+            "kind": "preview",
+            "path": "files/18/24/1824fe67b2779168bf4c69e4bb1762ba77a90c27061a25df72f501d3f7eb4f93/preview-400.2fa32da6b37c.jpg",
+            "sha256": "2fa32da6b37cb1f00ae04b233e543d6753f2516441ea73e77355a9639333a5ac",
+            "mime": "image/jpeg",
+            "bytes": 50156,
+            "width": 400,
+            "height": 267,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          },
+          {
+            "kind": "web",
+            "path": "files/18/24/1824fe67b2779168bf4c69e4bb1762ba77a90c27061a25df72f501d3f7eb4f93/web-2000.a886655adecd.jpg",
+            "sha256": "a886655adecd8fc70065652e036b7d1b8ec766fe9e7829c2eb2f145db5af7767",
+            "mime": "image/jpeg",
+            "bytes": 561120,
+            "width": 2000,
+            "height": 1333,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "IMG_1980.JPG",
+      "added": "2026-12-06T14:12:13.751Z",
+      "exif": {
+        "taken": "2026-11-28",
+        "at": "2026-11-28T19:22:57",
+        "camera": "Canon EOS 750D",
+        "serial": "103032007716"
+      },
+      "entry": {
+        "role": "main",
+        "original_name": "IMG_1980.JPG",
+        "path": "files/81/ff/81ffcefa9f62003cd895bc0f08ee6da301b8c8df6f76e48ed2e1ef3e4b6ae397/original.jpg",
+        "sha256": "81ffcefa9f62003cd895bc0f08ee6da301b8c8df6f76e48ed2e1ef3e4b6ae397",
+        "mime": "image/jpeg",
+        "bytes": 3197981,
+        "width": 2976,
+        "height": 1984,
+        "variants": [
+          {
+            "kind": "preview",
+            "path": "files/81/ff/81ffcefa9f62003cd895bc0f08ee6da301b8c8df6f76e48ed2e1ef3e4b6ae397/preview-400.f1420390450c.jpg",
+            "sha256": "f1420390450c11d8ab85e13f871ab1bc983d079b11a2e73fc3a71f377f35be4e",
+            "mime": "image/jpeg",
+            "bytes": 57150,
+            "width": 400,
+            "height": 267,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          },
+          {
+            "kind": "web",
+            "path": "files/81/ff/81ffcefa9f62003cd895bc0f08ee6da301b8c8df6f76e48ed2e1ef3e4b6ae397/web-2000.5c4eb333e1f3.jpg",
+            "sha256": "5c4eb333e1f32c87e09a9ac0d2bc129a1440e895549be2d85591eefdcc3f7b8c",
+            "mime": "image/jpeg",
+            "bytes": 785016,
+            "width": 2000,
+            "height": 1333,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          }
+        ]
+      }
     }
   ]
 }
