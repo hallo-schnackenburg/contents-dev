@@ -1,6 +1,6 @@
 id: 01m95t118de3jh7ds6s0zm9mf6
 type: object
-title: "Luftaufnahme 05.01.2026, 14:01:08"
+title: Schnackenburg im Schnee, Flusslauf mit Häusern im Vordergrund
 kind: image
 parent: 01m95t0qgvss84yv37ph34z03w
 subtype: photo
@@ -37,3 +37,17 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Luftaufnahme von Schnackenburg im Winter. Im Vordergrund liegen
+  schneebedeckte Häuser des Ortes, dahinter führt ein breiter Fluss zwischen
+  verschneiten Uferwiesen und Baumgruppen in die Ferne. Das Bild gehört zu einer
+  Reihe von Luftaufnahmen, die Schnackenburg im Schnee zeigen.
+caption: "Schnackenburg im Schnee: Blick von oben über die Häuser auf den Fluss
+  und die verschneiten Uferwiesen."
+alt: Luftaufnahme einer Winterlandschaft. Vorn rechts stehen verschneite Häuser,
+  dahinter zieht sich ein breiter Fluss mit Bäumen am Ufer zwischen weißen
+  Wiesen bis zum Horizont, darüber ein bewölkter Himmel.
+tags:
+  - Schnackenburg
+  - Natur
+  - Winter
+  - _huebsch
