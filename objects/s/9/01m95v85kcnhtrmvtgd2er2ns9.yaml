@@ -1,0 +1,36 @@
+id: 01m95v85kcnhtrmvtgd2er2ns9
+type: object
+title: "Foto 28.11.2026, 18:35:23"
+kind: image
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1959.JPG
+    path: files/f7/d4/f7d451634f050944c8818c6f86427a8b18b2e46fdb1e202f2ecb39792d8cd72c/original.jpg
+    sha256: f7d451634f050944c8818c6f86427a8b18b2e46fdb1e202f2ecb39792d8cd72c
+    mime: image/jpeg
+    bytes: 2079029
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/f7/d4/f7d451634f050944c8818c6f86427a8b18b2e46fdb1e202f2ecb39792d8cd72c/preview-400.3c03958b98a4.jpg
+        sha256: 3c03958b98a475aa0042a498d9d4ef9c5a20a92440a09a95f8a088c9f6c7b8df
+        mime: image/jpeg
+        bytes: 47899
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/f7/d4/f7d451634f050944c8818c6f86427a8b18b2e46fdb1e202f2ecb39792d8cd72c/web-2000.cbe18e14989e.jpg
+        sha256: cbe18e14989ecb00701c2ad7b6b1f086706b107dec19f9e7d1d01174a54550bc
+        mime: image/jpeg
+        bytes: 474399
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"

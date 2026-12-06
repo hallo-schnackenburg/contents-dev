@@ -1,0 +1,36 @@
+id: 01m95v85n1v2712cy53wy3kz79
+type: object
+title: "Foto 28.11.2026, 18:37:28"
+kind: image
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1961.JPG
+    path: files/66/71/6671dea4a93c6cd5b4d9043333a0102ed3a70c398bf1808efd827704a2585580/original.jpg
+    sha256: 6671dea4a93c6cd5b4d9043333a0102ed3a70c398bf1808efd827704a2585580
+    mime: image/jpeg
+    bytes: 2052796
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/66/71/6671dea4a93c6cd5b4d9043333a0102ed3a70c398bf1808efd827704a2585580/preview-400.140a2c8c7987.jpg
+        sha256: 140a2c8c798723fcc21e2a0141141b226edb851cf3acbfd73879714e05e337da
+        mime: image/jpeg
+        bytes: 47334
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/66/71/6671dea4a93c6cd5b4d9043333a0102ed3a70c398bf1808efd827704a2585580/web-2000.6b89299fb3f3.jpg
+        sha256: 6b89299fb3f31294152dc278540746028895065bfe860062e06acd7780ed3411
+        mime: image/jpeg
+        bytes: 510066
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"

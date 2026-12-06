@@ -1,0 +1,36 @@
+id: 01m95v84n9t17wpn8d9ah72zvb
+type: object
+title: "Foto 28.11.2026, 18:11:10"
+kind: image
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1922.JPG
+    path: files/b1/fa/b1fa76d2419b52f95655328545501e6c74a389497452855c4b93c01ef4b141bd/original.jpg
+    sha256: b1fa76d2419b52f95655328545501e6c74a389497452855c4b93c01ef4b141bd
+    mime: image/jpeg
+    bytes: 2212721
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/b1/fa/b1fa76d2419b52f95655328545501e6c74a389497452855c4b93c01ef4b141bd/preview-400.eaad948046c0.jpg
+        sha256: eaad948046c0b73540c6601fcd8d44973f0d54693825e8e66b08edc5d9e26745
+        mime: image/jpeg
+        bytes: 55506
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/b1/fa/b1fa76d2419b52f95655328545501e6c74a389497452855c4b93c01ef4b141bd/web-2000.cf846560e7fc.jpg
+        sha256: cf846560e7fc59af92a5580d33d3fbf05a366bb88125c5a0001a043f3b9051a8
+        mime: image/jpeg
+        bytes: 577703
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"

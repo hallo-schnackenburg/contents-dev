@@ -1,0 +1,36 @@
+id: 01m95v85ywrmnt8s85j37xw028
+type: object
+title: "Foto 28.11.2026, 19:20:53"
+kind: image
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1973.JPG
+    path: files/8b/16/8b16790cf4893bd2994a4869e96ca06fddac4640511c32e5d9d17236aa14d36e/original.jpg
+    sha256: 8b16790cf4893bd2994a4869e96ca06fddac4640511c32e5d9d17236aa14d36e
+    mime: image/jpeg
+    bytes: 2090480
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/8b/16/8b16790cf4893bd2994a4869e96ca06fddac4640511c32e5d9d17236aa14d36e/preview-400.e381376f2d69.jpg
+        sha256: e381376f2d69d7aaab781ad5d070a4c691bc1f3ffe67ca308b1291989bdb717c
+        mime: image/jpeg
+        bytes: 37989
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/8b/16/8b16790cf4893bd2994a4869e96ca06fddac4640511c32e5d9d17236aa14d36e/web-2000.8b6ef5464b59.jpg
+        sha256: 8b6ef5464b59ac8b2666d37ac248f42f24b19a62329506eda7bb88318a5ea9e2
+        mime: image/jpeg
+        bytes: 465801
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"

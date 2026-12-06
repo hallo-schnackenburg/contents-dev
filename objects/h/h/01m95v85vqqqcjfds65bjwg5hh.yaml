@@ -1,0 +1,36 @@
+id: 01m95v85vqqqcjfds65bjwg5hh
+type: object
+title: "Foto 28.11.2026, 18:50:36"
+kind: image
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1969.JPG
+    path: files/e2/88/e2882d7f4fec5686c6f30bcbe00ea8c951e38fdac604d1396db4ed8c33a43576/original.jpg
+    sha256: e2882d7f4fec5686c6f30bcbe00ea8c951e38fdac604d1396db4ed8c33a43576
+    mime: image/jpeg
+    bytes: 1995056
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/e2/88/e2882d7f4fec5686c6f30bcbe00ea8c951e38fdac604d1396db4ed8c33a43576/preview-400.821f659bd958.jpg
+        sha256: 821f659bd95823d185951f4736a4bad5e5d7afbfcc5ee4101817c51504b3cf11
+        mime: image/jpeg
+        bytes: 43510
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/e2/88/e2882d7f4fec5686c6f30bcbe00ea8c951e38fdac604d1396db4ed8c33a43576/web-2000.f713bc3d8f5b.jpg
+        sha256: f713bc3d8f5bc3e13cdab6c95f75e912b43eff99dc1af55478e372b75d67668a
+        mime: image/jpeg
+        bytes: 440389
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"

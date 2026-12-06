@@ -1,0 +1,36 @@
+id: 01m95v84vn8rgajmyfgdw92py9
+type: object
+title: "Foto 28.11.2026, 18:13:55"
+kind: image
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1930.JPG
+    path: files/f6/15/f615b7a7dca0a32f4e58022bd61ef92aa93387395a4a02153d290ba6d8466fe8/original.jpg
+    sha256: f615b7a7dca0a32f4e58022bd61ef92aa93387395a4a02153d290ba6d8466fe8
+    mime: image/jpeg
+    bytes: 1692983
+    width: 1984
+    height: 2976
+    variants:
+      - kind: preview
+        path: files/f6/15/f615b7a7dca0a32f4e58022bd61ef92aa93387395a4a02153d290ba6d8466fe8/preview-400.e3c5d24d3f26.jpg
+        sha256: e3c5d24d3f26b3968368e418f6ace218c4640f70b73049bd85d59ffca18cf364
+        mime: image/jpeg
+        bytes: 39459
+        width: 267
+        height: 400
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/f6/15/f615b7a7dca0a32f4e58022bd61ef92aa93387395a4a02153d290ba6d8466fe8/web-2000.931fab90a0a1.jpg
+        sha256: 931fab90a0a14db3860ae2fe9aba80d52d63c24e26edf855542655d6057e657c
+        mime: image/jpeg
+        bytes: 396003
+        width: 1333
+        height: 2000
+        generator:
+          name: browser-canvas
+          version: "1"
