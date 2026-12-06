@@ -1,0 +1,37 @@
+id: 01m96cv0xcsrfwyx8kh7ht1xed
+type: object
+title: "Foto 28.11.2026, 17:38:19"
+kind: image
+parent: 01m96cv0nf4hbezq585phmh86f
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1906.JPG
+    path: files/a6/ea/a6eaefdbe956e62964fc2894680ad9a7f27e40dbf649f08984c79352518e358f/original.jpg
+    sha256: a6eaefdbe956e62964fc2894680ad9a7f27e40dbf649f08984c79352518e358f
+    mime: image/jpeg
+    bytes: 2009988
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/a6/ea/a6eaefdbe956e62964fc2894680ad9a7f27e40dbf649f08984c79352518e358f/preview-400.43b142c65993.jpg
+        sha256: 43b142c6599315085bfda5c2c42d93844a547adbd65656307c684aaa8f0f39fa
+        mime: image/jpeg
+        bytes: 48601
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/a6/ea/a6eaefdbe956e62964fc2894680ad9a7f27e40dbf649f08984c79352518e358f/web-2000.dab6d9e4b166.jpg
+        sha256: dab6d9e4b1661885d8e88a891fcb7ac9c95fa29a657c26b0e17c2c665c224d69
+        mime: image/jpeg
+        bytes: 509601
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
