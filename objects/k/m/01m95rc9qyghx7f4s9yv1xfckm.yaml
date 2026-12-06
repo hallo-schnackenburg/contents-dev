@@ -1,6 +1,6 @@
 id: 01m95rc9qyghx7f4s9yv1xfckm
 type: object
-title: "Luftaufnahme 05.01.2026, 14:22:32"
+title: Elbe mit Schnee, Blick auf Ufer und Buhnen im Winter
 kind: image
 parent: 01m95rc8ebjageenkq687qjksf
 subtype: photo
@@ -35,3 +35,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme der verschneiten Elbe mit Buhnen und Häusern am Ufer im Winter.
+alt: Luftaufnahme einer zugefrorenen, verschneiten Elbe mit dunklem Wasser in
+  der Mitte. Am rechten Ufer stehen schneebedeckte Häuser, und am Ufer ragen
+  Buhnen ins Wasser.
+tags:
+  - Elbe
+  - Winter
+  - Schnackenburg
+  - _huebsch
