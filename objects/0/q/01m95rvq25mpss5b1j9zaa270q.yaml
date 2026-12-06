@@ -1,6 +1,6 @@
 id: 01m95rvq25mpss5b1j9zaa270q
 type: object
-title: "Luftaufnahme 05.01.2026, 14:21:36"
+title: Winterlandschaft bei Schnackenburg, Luftaufnahme über verschneite Felder
 kind: image
 parent: 01m95rvnmp2wsvc7j80xg9rkwz
 subtype: photo
@@ -35,3 +35,17 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme vom 5. Januar 2026 zeigt eine verschneite
+  Felderlandschaft, die von der tiefstehenden Wintersonne beschienen wird. Zu
+  sehen sind Felder, Gehöfte und Baumgruppen; das Elbufer ist nicht zu erkennen.
+  Die Häuser gehören zu Schnackenburg.
+caption: Luftaufnahme einer verschneiten Felderlandschaft im Winter bei Schnackenburg.
+alt: Luftaufnahme einer weiten, verschneiten Ebene mit Feldern, einzelnen
+  Gehöften und Baumreihen unter tiefstehender Wintersonne.
+tags:
+  - Winter
+  - Luftaufnahme
+  - Schnackenburg
+  - Kapern
+  - Natur
+  - _huebsch
