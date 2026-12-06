@@ -1,6 +1,6 @@
 id: 01m95rc9fqjwbwmfdke2cpqw4h
 type: object
-title: "Luftaufnahme 05.01.2026, 13:34:25"
+title: Elbe mit Schnee, Blick auf Ufer und Stege im Winter
 kind: image
 parent: 01m95rc8ebjageenkq687qjksf
 subtype: photo
@@ -35,3 +35,11 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Winterliche Elblandschaft mit schneebedecktem Ufer und offenem Wasser.
+alt: Schneebedecktes Ufer, im Hintergrund ein ruhiger Wasserlauf mit kahlen
+  Bäumen unter blauem Himmel mit Wolken.
+tags:
+  - Elbe
+  - Natur
+  - Schnackenburg
+  - _huebsch
