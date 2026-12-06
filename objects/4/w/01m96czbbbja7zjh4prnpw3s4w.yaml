@@ -1,0 +1,37 @@
+id: 01m96czbbbja7zjh4prnpw3s4w
+type: object
+title: "Foto 28.11.2026, 18:10:58"
+kind: image
+parent: 01m96czaxxssdtxxv7gm89ybdw
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1921.JPG
+    path: files/49/72/4972d7861c3c700663c1f486904dc58e93cd1364749402556eddb6042681855b/original.jpg
+    sha256: 4972d7861c3c700663c1f486904dc58e93cd1364749402556eddb6042681855b
+    mime: image/jpeg
+    bytes: 1945114
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/49/72/4972d7861c3c700663c1f486904dc58e93cd1364749402556eddb6042681855b/preview-400.4b5035593d4b.jpg
+        sha256: 4b5035593d4b70d39fedc59cc64e14989c03dc112c5766a9fb524a044da1ecd0
+        mime: image/jpeg
+        bytes: 51323
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/49/72/4972d7861c3c700663c1f486904dc58e93cd1364749402556eddb6042681855b/web-2000.3df9933aa90e.jpg
+        sha256: 3df9933aa90e1d2d48a56fc991ec6cdc22ad16d6c2aa70b4b9fd26032e5263e7
+        mime: image/jpeg
+        bytes: 482058
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
