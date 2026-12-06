@@ -1,0 +1,37 @@
+id: 01m95vqkhfe1v2q6q9z0275km3
+type: object
+title: "Foto 28.11.2026, 18:19:40"
+kind: image
+parent: 01m95vqjfvkz0k0msckjrj20em
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1941.JPG
+    path: files/bb/eb/bbebfe65fd6d004244a41c2ca7f84ae149d9c65ae3c166686704c6db83e0f0ff/original.jpg
+    sha256: bbebfe65fd6d004244a41c2ca7f84ae149d9c65ae3c166686704c6db83e0f0ff
+    mime: image/jpeg
+    bytes: 2278249
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/bb/eb/bbebfe65fd6d004244a41c2ca7f84ae149d9c65ae3c166686704c6db83e0f0ff/preview-400.69bf2e15ff7e.jpg
+        sha256: 69bf2e15ff7ec1f4c463827f5fe539e84af7b2943f07740493481e657b8327be
+        mime: image/jpeg
+        bytes: 59052
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/bb/eb/bbebfe65fd6d004244a41c2ca7f84ae149d9c65ae3c166686704c6db83e0f0ff/web-2000.a8691ef1f55d.jpg
+        sha256: a8691ef1f55d2e27708a794c7f793f29a9eeac50927d3ee8b212b4f2d9961d6c
+        mime: image/jpeg
+        bytes: 591034
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
