@@ -1,0 +1,39 @@
+id: 01m963zw9h6dhb0p8c15qnxr1r
+type: object
+title: "Foto 28.11.2026, 18:31:15"
+kind: image
+parent: 01m963zv0jf723en7ctx70vns4
+subtype: photo
+date: 2026-11-28
+origin:
+  place: 01m8yrf2vaamnzbwgg7qd9dxkd
+files:
+  - role: main
+    original_name: IMG_1956.JPG
+    path: files/7c/25/7c25bbce9b5640762a1aaf21b8b6a9ac7422dd208f1a1e4d28eae7e7d1041878/original.jpg
+    sha256: 7c25bbce9b5640762a1aaf21b8b6a9ac7422dd208f1a1e4d28eae7e7d1041878
+    mime: image/jpeg
+    bytes: 2032016
+    width: 1984
+    height: 2976
+    variants:
+      - kind: preview
+        path: files/7c/25/7c25bbce9b5640762a1aaf21b8b6a9ac7422dd208f1a1e4d28eae7e7d1041878/preview-400.bae395a62492.jpg
+        sha256: bae395a62492f68036aad7cab0d235a9ea14cc73e58fa1c9979a86e5a9c1ae68
+        mime: image/jpeg
+        bytes: 47064
+        width: 267
+        height: 400
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/7c/25/7c25bbce9b5640762a1aaf21b8b6a9ac7422dd208f1a1e4d28eae7e7d1041878/web-2000.b442206f3eb2.jpg
+        sha256: b442206f3eb21708546461ae10a923bd2f1ddf3069ac7ba8095f387a9781a3e4
+        mime: image/jpeg
+        bytes: 477864
+        width: 1333
+        height: 2000
+        generator:
+          name: browser-canvas
+          version: "1"
