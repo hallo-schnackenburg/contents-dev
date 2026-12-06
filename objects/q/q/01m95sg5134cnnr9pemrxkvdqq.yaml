@@ -1,6 +1,6 @@
 id: 01m95sg5134cnnr9pemrxkvdqq
 type: object
-title: "Luftaufnahme 05.01.2026, 14:21:36"
+title: Schnackenburg im Schnee, Blick Richtung Sonne über die Felder
 kind: image
 parent: 01m95sg2h6dgrs0tqjqfc2290p
 subtype: photo
@@ -37,3 +37,16 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Luftaufnahme mit einer Drohne im Januar 2026. Zu sehen ist eine
+  weite, verschneite Landschaft mit Feldern, Baumgruppen und einzelnen Häusern
+  von Schnackenburg. Links am Himmel steht die tief stehende Sonne.
+caption: "Schnackenburg im Schnee: Drohnenblick über die verschneiten Felder
+  gegen die Sonne."
+alt: Luftaufnahme einer weiten verschneiten Landschaft mit Feldern und
+  Baumgruppen, links scheint die Sonne am blauen Himmel, unten rechts stehen
+  einige Häuser.
+tags:
+  - Schnackenburg
+  - Natur
+  - Leben im Grünen
+  - _huebsch
