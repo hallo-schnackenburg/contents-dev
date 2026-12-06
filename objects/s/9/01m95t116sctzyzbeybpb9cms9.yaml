@@ -1,6 +1,6 @@
 id: 01m95t116sctzyzbeybpb9cms9
 type: object
-title: "Luftaufnahme 05.01.2026, 13:34:25"
+title: Schnackenburg im Schnee, verschneite Uferwiesen am Wasser
 kind: image
 parent: 01m95t0qgvss84yv37ph34z03w
 subtype: photo
@@ -37,3 +37,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Drohnenaufnahme zeigt eine weite, verschneite Wiesenfläche bei
+  Schnackenburg. Dahinter liegt eine ruhige Wasserfläche, an deren Ufer Bäume
+  und Gebüsch stehen. Das Bild gehört zu einer Serie von Winteraufnahmen aus der
+  Luft vom 5. Januar 2026.
+caption: Verschneite Wiesen am Wasser bei Schnackenburg an einem Wintertag.
+alt: Eine weite, schneebedeckte Fläche mit Spuren im Schnee. Dahinter liegt eine
+  ruhige Wasserfläche mit Bäumen am Ufer, darüber blauer Himmel mit Wolken.
+tags:
+  - Schnackenburg
+  - Natur
+  - Leben im Grünen
+  - _huebsch
