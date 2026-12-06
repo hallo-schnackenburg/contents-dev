@@ -1,6 +1,6 @@
 id: 01m95rc9ms9se1yp10y8dxyvjm
 type: object
-title: "Luftaufnahme 05.01.2026, 14:03:39"
+title: Elbe mit Schnee, Blick auf das verschneite Schnackenburg im Winter
 kind: image
 parent: 01m95rc8ebjageenkq687qjksf
 subtype: photo
@@ -35,3 +35,14 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme der verschneiten Schnackenburger Neustadt an der Elbe im
+  Winter 2026.
+alt: Luftaufnahme einer verschneiten Winterlandschaft mit Schnackenburg,
+  Häusern, Bäumen und weiten schneebedeckten Feldern.
+tags:
+  - Winter
+  - Elbe
+  - Schnackenburg
+  - Natur
+  - Ortsteile
+  - _huebsch
