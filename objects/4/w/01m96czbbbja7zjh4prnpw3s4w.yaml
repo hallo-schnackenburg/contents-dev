@@ -1,6 +1,6 @@
 id: 01m96czbbbja7zjh4prnpw3s4w
 type: object
-title: Kinderchor wartet auf dem Pflaster vor dem Zaun
+title: Kinderchor wartet zwischen den Ständen
 kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
 subtype: photo
@@ -35,18 +35,14 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Das Bild zeigt eine Gruppe Kinder, den Gartower Kinderchor von
-  Alina Schaumburg, auf dem Pflaster zwischen zwei grünen Ständen. Es entstand
-  beim Lichterkettenfest am 28.11.2026 in Schnackenburg. Die Kinder warten dort
-  offenbar vor ihrem Auftritt.
 caption: Der Gartower Kinderchor von Alina Schaumburg wartet beim
   Lichterkettenfest am 28.11.2026 in Schnackenburg auf seinen Auftritt.
-alt: Fünf Kinder stehen nebeneinander auf einem Pflasterweg vor einem
-  Metallzaun. Links und rechts am Bildrand sind grüne Stände zu sehen.
+alt: Fünf Kinder in Winterjacken stehen nebeneinander auf einem Pflasterweg vor
+  einem Metallzaun. Links und rechts sind grüne Stände zu sehen.
 tags:
+  - Lichterkettenfest
   - Chor
-  - Kultur und Veranstaltungen
-  - Veranstaltungen
-  - Schnackenburg
   - Gartow
+  - Schnackenburg
+  - Veranstaltungen
   - _huebsch

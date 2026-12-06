@@ -1,6 +1,6 @@
 id: 01m96czc2bv55c6m4r7qtbqpw3
 type: object
-title: Kind mit dunkelblauer Tasse
+title: Kind mit Tasse, daneben hockende Person
 kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
 subtype: photo
@@ -35,18 +35,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Das Foto entstand beim Lichterkettenfest am 28.11.2026 in
-  Schnackenburg. Es zeigt ein Kind mit einer dunkelblauen Tasse und eine Person,
-  die daneben hockt, auf dem gepflasterten Platz. Im Hintergrund stehen ein
+caption: Beim Lichterkettenfest am 28.11.2026 in Schnackenburg hält ein Kind
+  eine dunkelblaue Tasse in der Hand.
+alt: Ein Kind mit rosa Mütze hält eine dunkelblaue Tasse. Daneben hockt eine
+  Person mit grüner Mütze auf dem Pflaster, im Hintergrund stehen ein
   Verkaufsstand und weitere Besucher.
-caption: "Lichterkettenfest 2026 in Schnackenburg am 28.11.2026: Ein Kind mit
-  einer dunkelblauen Tasse neben einer hockenden Person."
-alt: Ein Kind hält eine dunkelblaue Tasse in der Hand, neben ihm hockt eine
-  Person auf dem Pflaster. Im Hintergrund sind ein Stand mit Tisch und weitere
-  Besucher zu sehen.
 tags:
+  - Lichterkettenfest
   - Schnackenburg
   - Veranstaltungen
-  - Kultur und Veranstaltungen
-  - Lichterkettenfest
   - _huebsch

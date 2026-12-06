@@ -35,17 +35,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Eine Person spielt Querflöte, daneben steht eine zweite Person
-  hinter einem Notenständer. Im Hintergrund sind ein Zaun und ein
-  efeubewachsenes Haus mit weißen Fenstern zu sehen. Das Bild entstand beim
-  Lichterkettenfest in Schnackenburg am 28.11.2026.
-caption: Musikalischer Auftritt mit Querflöte beim Lichterkettenfest in
-  Schnackenburg am 28.11.2026.
-alt: Eine Person mit Mütze und Schal spielt Querflöte. Daneben steht eine Person
-  hinter einem schwarzen Notenständer, im Hintergrund ein Zaun und ein Haus mit
-  Efeu.
+caption: Musik beim Lichterkettenfest in Schnackenburg am 28.11.2026.
+alt: Eine Person spielt Querflöte, daneben steht eine zweite Person hinter einem
+  Notenständer. Dahinter sind ein Zaun und ein efeubewachsenes Haus mit weißen
+  Fenstern zu sehen.
 tags:
+  - Lichterkettenfest
   - Schnackenburg
-  - Kultur und Veranstaltungen
   - Veranstaltungen
+  - Kultur und Veranstaltungen
   - _huebsch

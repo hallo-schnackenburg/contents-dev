@@ -1,6 +1,6 @@
 id: 01m96czbekq23yy70tbr7rt853
 type: object
-title: Besucher zwischen Zelten auf der Straße
+title: Menschenmenge zwischen Zelten und Ständen
 kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
 subtype: photo
@@ -35,16 +35,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Das Foto zeigt eine Menschenmenge bei Dämmerung auf einer Straße
-  zwischen Zelten und Ständen. Im Hintergrund sind ein rotes Haus und kahle
-  Bäume zu sehen. Es entstand beim Lichterkettenfest am 28.11.2026 in
+caption: Besucherinnen und Besucher beim Lichterkettenfest am 28.11.2026 in
   Schnackenburg.
-caption: Besucher auf dem Lichterkettenfest am 28.11.2026 in Schnackenburg.
-alt: Viele Menschen stehen in der Abenddämmerung auf einer Straße zwischen einem
-  grünen Zelt links und einem weißen Zelt rechts. Im Hintergrund steht ein rotes
-  Haus, davor eine Straßenlaterne und kahle Bäume.
+alt: Viele Menschen stehen in der Dämmerung auf einer Straße zwischen einem
+  grünen Zelt, einem weißen Zelt und Ständen. Im Hintergrund stehen ein rotes
+  Haus und kahle Bäume, im Vordergrund sind Kinder zu sehen.
 tags:
+  - Lichterkettenfest
   - Schnackenburg
-  - Kultur und Veranstaltungen
   - Veranstaltungen
   - _huebsch
