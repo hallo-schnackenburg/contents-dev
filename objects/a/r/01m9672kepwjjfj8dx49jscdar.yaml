@@ -1,0 +1,37 @@
+id: 01m9672kepwjjfj8dx49jscdar
+type: object
+title: "Foto 28.11.2026, 17:36:50"
+kind: image
+parent: 01m9672kdqcmrcb4356emzeegn
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1899.JPG
+    path: files/e6/fe/e6fe703f50c64398b67171bfb300c021731483e51e3b79391170eec5ca25ba51/original.jpg
+    sha256: e6fe703f50c64398b67171bfb300c021731483e51e3b79391170eec5ca25ba51
+    mime: image/jpeg
+    bytes: 2126309
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/e6/fe/e6fe703f50c64398b67171bfb300c021731483e51e3b79391170eec5ca25ba51/preview-400.a307f9fd651e.jpg
+        sha256: a307f9fd651e7a65264c89e3af0f5c876df2612ed053ccbb360f079fb78b74cf
+        mime: image/jpeg
+        bytes: 49979
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/e6/fe/e6fe703f50c64398b67171bfb300c021731483e51e3b79391170eec5ca25ba51/web-2000.7fa2e7720412.jpg
+        sha256: 7fa2e77204120e39efb828c44fa615e71cff36605fee88d3d5e8ef1e20c8d919
+        mime: image/jpeg
+        bytes: 510463
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
