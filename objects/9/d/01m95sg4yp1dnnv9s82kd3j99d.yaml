@@ -1,6 +1,6 @@
 id: 01m95sg4yp1dnnv9s82kd3j99d
 type: object
-title: "Luftaufnahme 05.01.2026, 14:02:36"
+title: Schnackenburg im Schnee, Ortskern mit Nikolaikirche und Hafen
 kind: image
 parent: 01m95sg2h6dgrs0tqjqfc2290p
 subtype: photo
@@ -39,3 +39,17 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Drohnenaufnahme vom Januar 2026 zeigt den historischen Ortskern
+  von Schnackenburg unter Schnee. Im Zentrum steht die Nikolaikirche, im
+  Hintergrund liegt der zugefrorene Hafen. Links ist die Elbe zu sehen.
+caption: Der verschneite historische Ortskern von Schnackenburg mit der
+  Nikolaikirche, im Hintergrund der zugefrorene Hafen.
+alt: Luftaufnahme eines verschneiten Ortes mit dicht stehenden Häusern, umgeben
+  von einer Straße. Links verläuft die Elbe, dahinter liegt eine zugefrorene
+  Fläche.
+tags:
+  - Schnackenburg
+  - Elbe
+  - Kirche
+  - Historie
+  - _huebsch
