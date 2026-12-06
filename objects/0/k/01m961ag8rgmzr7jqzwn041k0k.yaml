@@ -1,0 +1,51 @@
+id: 01m961ag8rgmzr7jqzwn041k0k
+type: object
+title: Gäste am Stehtisch vor dem Bierstand
+kind: image
+parent: 01m961aejwq7bvwyqkkw6v884w
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1978.JPG
+    path: files/07/0d/070da8be14de182017b2499d8a011b3117909598a9de75f524a3788e4507cb46/original.jpg
+    sha256: 070da8be14de182017b2499d8a011b3117909598a9de75f524a3788e4507cb46
+    mime: image/jpeg
+    bytes: 2302785
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/07/0d/070da8be14de182017b2499d8a011b3117909598a9de75f524a3788e4507cb46/preview-400.b03009d6a38f.jpg
+        sha256: b03009d6a38f3dec429bb048015fb621e7431cf3370929b45f282a10ce9fefa1
+        mime: image/jpeg
+        bytes: 47734
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/07/0d/070da8be14de182017b2499d8a011b3117909598a9de75f524a3788e4507cb46/web-2000.707fe5ed76c6.jpg
+        sha256: 707fe5ed76c63f5310a539fe8db62069983ecfff891e478ddc753638a10027cf
+        mime: image/jpeg
+        bytes: 523452
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Das Bild zeigt Besucher des Lichterkettenfestes am 28.11.2026 in
+  Schnackenburg. Sie stehen in der Dämmerung auf dem Festplatz um einen
+  Holztisch. Im Hintergrund ist der orange beleuchtete Bierstand zu sehen, an
+  dem auch Glühweintassen verkauft werden.
+caption: Besucher stehen beim Lichterkettenfest 2026 in Schnackenburg in der
+  Dämmerung am Stehtisch vor dem orangefarbenen Bierstand.
+alt: Mehrere Personen stehen am Abend auf einem Platz um einen Holztisch. Im
+  Hintergrund leuchtet ein orange beleuchteter Stand mit Lichterketten.
+tags:
+  - Schnackenburg
+  - Lichterkettenfest
+  - Veranstaltungen
+  - Kultur und Veranstaltungen
+  - _huebsch
