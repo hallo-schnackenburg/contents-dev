@@ -1,6 +1,6 @@
 id: 01m95rc9hh75qy7cx6s4pwxakx
 type: object
-title: "Luftaufnahme 05.01.2026, 14:01:08"
+title: Elbe mit Schnee, Blick auf Ufer und Stege im Winter
 kind: image
 parent: 01m95rc8ebjageenkq687qjksf
 subtype: photo
@@ -35,3 +35,14 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme der verschneiten Elbe mit Buhnen und Häusern von
+  Schnackenburg im Winter.
+alt: Luftaufnahme der verschneiten Elbe, die sich durch eine winterliche
+  Landschaft schlängelt. Am linken Ufer ragen Stege ins Wasser, rechts im
+  Vordergrund stehen schneebedeckte Häuser.
+tags:
+  - Elbe
+  - Schnackenburg
+  - Natur
+  - Winter
+  - _huebsch
