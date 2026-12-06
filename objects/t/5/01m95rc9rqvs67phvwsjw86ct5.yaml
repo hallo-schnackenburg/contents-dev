@@ -1,6 +1,6 @@
 id: 01m95rc9rqvs67phvwsjw86ct5
 type: object
-title: "Luftaufnahme 05.01.2026, 14:22:46"
+title: Elbe mit Schnee, Blick auf Schnackenburg und Buhnen im Winter
 kind: image
 parent: 01m95rc8ebjageenkq687qjksf
 subtype: photo
@@ -35,3 +35,14 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme des verschneiten Schnackenburger Ortskerns an der Elbe mit
+  Buhnen am Ufer im Winter.
+alt: Luftaufnahme des verschneiten Schnackenburg mit dicht stehenden Häusern am
+  Ufer. Links führt der Fluss Elbe zwischen schneebedeckten Flächen entlang, im
+  Vordergrund ragen Buhnen ins Wasser.
+tags:
+  - Schnackenburg
+  - Elbe
+  - Winter
+  - Natur
+  - _huebsch
