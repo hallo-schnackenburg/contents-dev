@@ -1,6 +1,6 @@
 id: 01m95rvq47ngsethegjrnkqn8h
 type: object
-title: "Luftaufnahme 05.01.2026, 14:22:32"
+title: Schnackenburg im Winter, Luftaufnahme des Ortes mit Buhnen am Elbufer
 kind: image
 parent: 01m95rvnmp2wsvc7j80xg9rkwz
 subtype: photo
@@ -35,3 +35,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme vom verschneiten Elbufer mit Buhnen und den Häusern am
+  Ufer von Schnackenburg.
+alt: "Luftaufnahme einer verschneiten Winterlandschaft: Ein breiter, dunkler
+  Fluss zieht sich durch die Landschaft, am Ufer ragen schneebedeckte Buhnen ins
+  Wasser. Rechts stehen Häuser mit schneebedeckten Dächern."
+tags:
+  - Winter
+  - Luftaufnahme
+  - Elbe
+  - Schnackenburg
+  - Natur
+  - _huebsch
