@@ -1,6 +1,6 @@
 id: 01m95t11e7551kawq3fp8m537c
 type: object
-title: "Luftaufnahme 05.01.2026, 14:22:46"
+title: Schnackenburg im Schnee, Ortskern mit Kirche am Fluss
 kind: image
 parent: 01m95t0qgvss84yv37ph34z03w
 subtype: photo
@@ -37,3 +37,18 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt Schnackenburg im Winter mit schneebedeckten
+  Dächern und Straßen. In der Mitte des Ortes steht die Kirche, links verläuft
+  der Fluss, im Hintergrund reichen verschneite Felder bis zum Horizont. Das
+  Bild gehört zu einer Reihe von Luftaufnahmen vom 5. Januar 2026.
+caption: Das verschneite Schnackenburg mit seiner Kirche, dahinter der Fluss und
+  weite weiße Felder.
+alt: Luftaufnahme eines verschneiten Ortes mit dicht stehenden Häusern um eine
+  Kirche mit Turm. Links fließt ein Fluss, dahinter erstrecken sich weite
+  schneebedeckte Felder unter grauem Himmel.
+tags:
+  - Schnackenburg
+  - Winter
+  - Kirche
+  - Elbe
+  - _huebsch
