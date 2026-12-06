@@ -1,6 +1,6 @@
 id: 01m95t11etqwc591ehswdsaxwc
 type: object
-title: "Luftaufnahme 05.01.2026, 14:23:05"
+title: Schnackenburg im Schnee, Scheunenviertel von oben
 kind: image
 parent: 01m95t0qgvss84yv37ph34z03w
 subtype: photo
@@ -37,3 +37,16 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt senkrecht von oben mehrere verschneite
+  Gebäude mit Gärten, Bäumen und Sträuchern im sogenannten Scheunenviertel von
+  Schnackenburg. Die Sonne steht tief und wirft lange Schatten über den Schnee.
+  Das Foto gehört zu einer Reihe von Luftaufnahmen, die Schnackenburg im Schnee
+  zeigen.
+caption: Verschneite Dächer im Scheunenviertel von Schnackenburg, von oben gesehen.
+alt: Senkrechte Luftaufnahme mehrerer schneebedeckter Gebäude mit Gärten, Bäumen
+  und Sträuchern. Die tief stehende Sonne wirft lange Schatten über den Schnee.
+tags:
+  - Schnackenburg
+  - Winter
+  - Scheunenviertel
+  - _huebsch
