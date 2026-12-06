@@ -1,6 +1,6 @@
 id: 01m95sg53cbc43jnakj6m42p2x
 type: object
-title: "Luftaufnahme 05.01.2026, 14:22:32"
+title: Elbe im Schnee, Luftaufnahme mit Buhnen und Häusern von Schnackenburg
 kind: image
 parent: 01m95sg2h6dgrs0tqjqfc2290p
 subtype: photo
@@ -37,3 +37,16 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Drohnenaufnahme zeigt die Elbe im Winter mit Schnee auf
+  Deichen, Ufern und Feldern. Am Ufer ragen Buhnen in den Fluss. Rechts unten
+  liegen Häuser, die zu Schnackenburg gehören. Das Bild entstand im Januar 2026.
+caption: Die verschneite Elbe mit Buhnen am Ufer und Häusern von Schnackenburg,
+  Drohnenaufnahme im Januar 2026.
+alt: "Luftaufnahme einer verschneiten Flusslandschaft: Die dunkle Elbe zieht
+  sich zwischen schneebedeckten Ufern und Feldern, rechts unten liegen Häuser
+  mit weißen Dächern."
+tags:
+  - Schnackenburg
+  - Elbe
+  - Natur
+  - _huebsch
