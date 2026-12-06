@@ -1,6 +1,6 @@
 id: 01m95sg542xevgbjpvmmwz89xe
 type: object
-title: "Luftaufnahme 05.01.2026, 14:22:46"
+title: Schnackenburg im Schnee, Ortskern mit Elbe und Feldern
 kind: image
 parent: 01m95sg2h6dgrs0tqjqfc2290p
 subtype: photo
@@ -38,3 +38,18 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Drohnenaufnahme zeigt die Häuser von Schnackenburg im Schnee
+  mit der Kirche in der Mitte. Links verläuft die Elbe, im Hintergrund liegt der
+  zugefrorene Hafen, rechts erstrecken sich verschneite Felder. Das Bild
+  entstand im Januar 2026 und gehört zu einer Serie von Luftaufnahmen.
+caption: "Schnackenburg im Januar 2026: verschneite Häuser, die Elbe und der
+  zugefrorene Hafen im Hintergrund."
+alt: Luftaufnahme eines verschneiten Ortes mit dicht stehenden Häusern und einem
+  Kirchturm. Links liegt die Elbe, dahinter der zugefrorene Hafen und weite,
+  schneebedeckte Felder unter grauem Himmel.
+tags:
+  - Schnackenburg
+  - Elbe
+  - Natur
+  - Kirche
+  - _huebsch
