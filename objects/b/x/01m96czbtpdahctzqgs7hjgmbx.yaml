@@ -1,6 +1,6 @@
 id: 01m96czbtpdahctzqgs7hjgmbx
 type: object
-title: Kinderchor-Auftritt zwischen den Ständen
+title: Kinderchor vor dem Haus mit Stern
 kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
 subtype: photo
@@ -35,15 +35,19 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-caption: Der Gartower Kinderchor von Alina Schaumburg singt beim
-  Lichterkettenfest am 28.11.2026 in Schnackenburg.
-alt: Eine Gruppe Kinder steht auf dem Kopfsteinpflaster zwischen zwei grünen
-  Ständen. Im Hintergrund ist ein efeubewachsenes Haus mit einem großen Stern zu
-  sehen, links kniet eine Person mit Kamera.
+caption: Der Gartower Kinderchor von Alina Schaumburg tritt beim
+  Lichterkettenfest am 28.11.2026 in Schnackenburg auf.
+alt: Eine Gruppe Kinder steht auf gepflastertem Platz zwischen zwei grünen
+  Ständen und singt. Im Hintergrund steht ein Haus mit grüner Fassade und einem
+  großen weißen Stern, vorn hockt eine Person und fotografiert.
 tags:
   - Lichterkettenfest
   - Chor
   - Schnackenburg
-  - Gartow
   - Veranstaltungen
+  - Gartow
   - _huebsch
+description: Der Gartower Kinderchor von Alina Schaumburg singt zwischen zwei
+  grünen Ständen auf dem Pflaster. Im Hintergrund ist ein Haus mit rotem Dach
+  und einem großen weißen Stern zu sehen. Die Aufnahme entstand beim
+  Lichterkettenfest am 28.11.2026 in Schnackenburg.

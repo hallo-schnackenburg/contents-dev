@@ -1,6 +1,6 @@
 id: 01m96czc35087c14a64xvajz4m
 type: object
-title: Person hockt neben Kind mit blauer Tasse
+title: Person und Kind mit blauer Tasse
 kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
 subtype: photo
@@ -35,12 +35,17 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-caption: Auf dem Lichterkettenfest in Schnackenburg am 28.11.2026 hält ein Kind
-  eine dunkelblaue Tasse in der Hand.
-alt: Eine Person hockt auf dem gepflasterten Platz neben einem Kind, das eine
-  dunkelblaue Tasse hält. Im Hintergrund stehen Tische und Besucher.
+caption: "Beim Lichterkettenfest am 28.11.2026 in Schnackenburg: Eine Person
+  hockt neben einem Kind, das eine blaue Tasse hält."
+alt: Eine Person hockt auf Pflastersteinen neben einem Kind, das eine blaue
+  Tasse in den Händen hält. Im Hintergrund stehen Tische und ein weißer
+  Stehtisch.
 tags:
-  - Lichterkettenfest
   - Schnackenburg
+  - Lichterkettenfest
   - Veranstaltungen
+  - Kultur und Veranstaltungen
   - _huebsch
+description: Das Foto entstand beim Lichterkettenfest in Schnackenburg am
+  28.11.2026. Es zeigt eine Person, die neben einem Kind hockt, das eine blaue
+  Tasse hält. Im Hintergrund sind Tische und ein Stehtisch des Festes zu sehen.

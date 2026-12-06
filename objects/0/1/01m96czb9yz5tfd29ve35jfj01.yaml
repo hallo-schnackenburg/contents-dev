@@ -1,6 +1,6 @@
 id: 01m96czb9yz5tfd29ve35jfj01
 type: object
-title: Kinder des Kinderchors auf dem Pflaster
+title: Kinderchor wartet auf dem Pflaster
 kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
 subtype: photo
@@ -35,10 +35,10 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-caption: Der Gartower Kinderchor von Alina Schaumburg trat beim
-  Lichterkettenfest am 28.11.2026 in Schnackenburg auf.
-alt: Sieben Kinder in Winterjacken und Mützen stehen nebeneinander auf einem
-  gepflasterten Platz, im Hintergrund ein Zaun und ein Gebäude mit Fenstern.
+caption: Der Gartower Kinderchor von Alina Schaumburg beim Auftritt auf dem
+  Lichterkettenfest in Schnackenburg am 28.11.2026.
+alt: Eine Gruppe Kinder in Winterjacken und Mützen steht nebeneinander auf einem
+  gepflasterten Platz, dahinter ein Zaun und ein Gebäude mit Fenstern.
 tags:
   - Lichterkettenfest
   - Chor
@@ -46,3 +46,7 @@ tags:
   - Gartow
   - Veranstaltungen
   - _huebsch
+description: Das Foto zeigt Kinder des Gartower Kinderchors von Alina
+  Schaumburg, die in Winterkleidung auf einem Pflasterplatz stehen. Aufgenommen
+  wurde es beim Lichterkettenfest am 28.11.2026 in Schnackenburg, bei dem der
+  Chor auftrat.
