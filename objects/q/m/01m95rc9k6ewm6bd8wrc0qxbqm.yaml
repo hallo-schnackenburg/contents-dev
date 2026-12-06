@@ -1,6 +1,6 @@
 id: 01m95rc9k6ewm6bd8wrc0qxbqm
 type: object
-title: "Luftaufnahme 05.01.2026, 14:02:36"
+title: Elbe mit Schnee, Blick auf das verschneite Schnackenburg im Winter
 kind: image
 parent: 01m95rc8ebjageenkq687qjksf
 subtype: photo
@@ -35,3 +35,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+caption: Luftaufnahme des verschneiten Schnackenburger Ortskerns an der Elbe,
+  mit Buhnen im Uferbereich.
+alt: Luftaufnahme eines verschneiten Dorfes mit dicht stehenden Häusern am Ufer
+  eines Flusses. Links ist die Elbe zu sehen, davor Schneeflächen und Buhnen,
+  die ins Wasser ragen.
+tags:
+  - Elbe
+  - Schnackenburg
+  - Natur
+  - Ortsteile
+  - Historie
+  - _huebsch
