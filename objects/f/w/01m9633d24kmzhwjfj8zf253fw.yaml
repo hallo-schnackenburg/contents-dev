@@ -1,0 +1,37 @@
+id: 01m9633d24kmzhwjfj8zf253fw
+type: object
+title: "Foto 28.11.2026, 18:43:02"
+kind: image
+parent: 01m9633bp60v2hm9g14mygv5w8
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1963.JPG
+    path: files/d8/70/d870a5a6dab94295d0164fd01706ddf6e81b30993ebb5884765973d787e38738/original.jpg
+    sha256: d870a5a6dab94295d0164fd01706ddf6e81b30993ebb5884765973d787e38738
+    mime: image/jpeg
+    bytes: 1943232
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/d8/70/d870a5a6dab94295d0164fd01706ddf6e81b30993ebb5884765973d787e38738/preview-400.77509be93515.jpg
+        sha256: 77509be93515a5805454b9747a8a2f7e108ecf4f29faf4fdd3f8ec466e1a808e
+        mime: image/jpeg
+        bytes: 44717
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/d8/70/d870a5a6dab94295d0164fd01706ddf6e81b30993ebb5884765973d787e38738/web-2000.0e4650a564ba.jpg
+        sha256: 0e4650a564ba62fe8c83879fbcaae0c0ddfc9754cab13b258779b37fdcc60041
+        mime: image/jpeg
+        bytes: 429653
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
