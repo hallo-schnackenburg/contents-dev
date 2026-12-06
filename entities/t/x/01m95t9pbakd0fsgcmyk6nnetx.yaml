@@ -3,3 +3,10 @@ type: place
 name: "Niedersachsen"
 kind: locality
 subtype: state
+description: Bundesland im Nordwesten Deutschlands mit der Landeshauptstadt
+  Hannover. Zu Niedersachsen gehört der Landkreis Lüchow-Dannenberg mit
+  Schnackenburg.
+other_names:
+  - name: Nds.
+tags:
+  - Bundesland
