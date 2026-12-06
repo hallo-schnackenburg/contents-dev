@@ -1,6 +1,6 @@
 id: 01m95sg4vhpyvt50nde85d1m4c
 type: object
-title: "Luftaufnahme 05.01.2026, 13:34:25"
+title: Verschneite Flusslandschaft, Blick über die verschneite Uferlandschaft
 kind: image
 parent: 01m95sg2h6dgrs0tqjqfc2290p
 subtype: photo
@@ -37,3 +37,14 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Das Foto zeigt eine verschneite Landschaft mit einer weiten
+  Schneefläche im Vordergrund und offenem Wasser dahinter. Am fernen Ufer stehen
+  einzelne Bäume. Es gehört zu einer Reihe von Luftaufnahmen, die im Januar 2026
+  mit einer Drohne gemacht wurden.
+caption: Schneebedeckte Uferlandschaft am Wasser im Januar 2026.
+alt: Weite Schneefläche mit Spuren im Vordergrund, dahinter eine Wasserfläche
+  mit Bäumen am fernen Ufer unter blauem Himmel mit Wolken.
+tags:
+  - Natur
+  - Leben im Grünen
+  - _huebsch
