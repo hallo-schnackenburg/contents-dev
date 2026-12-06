@@ -1,0 +1,39 @@
+id: 01m964p1jaejdcsz9xq4kb4aww
+type: object
+title: "Foto 28.11.2026, 17:37:33"
+kind: image
+parent: 01m964p1fbr5f6jwe9x0ggdpxd
+subtype: photo
+date: 2026-11-28
+origin:
+  place: 01m8yrf2vaamnzbwgg7qd9dxkd
+files:
+  - role: main
+    original_name: IMG_1901.JPG
+    path: files/20/24/20249f6ba9924c0e668a2cc244f006f90a28ae96797d297aae8fe45de0d0e989/original.jpg
+    sha256: 20249f6ba9924c0e668a2cc244f006f90a28ae96797d297aae8fe45de0d0e989
+    mime: image/jpeg
+    bytes: 2398760
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/20/24/20249f6ba9924c0e668a2cc244f006f90a28ae96797d297aae8fe45de0d0e989/preview-400.1ef2f3e0235f.jpg
+        sha256: 1ef2f3e0235ffcd7dd6e681d9c48baeba38b0e06a1cfa11acf15a7c6db548f3c
+        mime: image/jpeg
+        bytes: 57522
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/20/24/20249f6ba9924c0e668a2cc244f006f90a28ae96797d297aae8fe45de0d0e989/web-2000.508379e35ed0.jpg
+        sha256: 508379e35ed0ad87d6229045e441ffea1bc30b5def2ba6e6ee55ae3ab0f18e50
+        mime: image/jpeg
+        bytes: 653758
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
