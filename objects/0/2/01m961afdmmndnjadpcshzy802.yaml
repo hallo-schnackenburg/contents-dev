@@ -1,0 +1,37 @@
+id: 01m961afdmmndnjadpcshzy802
+type: object
+title: "Foto 28.11.2026, 18:19:19"
+kind: image
+parent: 01m961aejwq7bvwyqkkw6v884w
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1939.JPG
+    path: files/78/71/7871ee73eec2af1201c4a548114002347b6fce2cdd08988cb3721215db5b8f32/original.jpg
+    sha256: 7871ee73eec2af1201c4a548114002347b6fce2cdd08988cb3721215db5b8f32
+    mime: image/jpeg
+    bytes: 2048333
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/78/71/7871ee73eec2af1201c4a548114002347b6fce2cdd08988cb3721215db5b8f32/preview-400.f8608342b795.jpg
+        sha256: f8608342b7952fadefe6e0b4067f4e29faa1443f8fc854c91950f03fefe093b4
+        mime: image/jpeg
+        bytes: 55272
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/78/71/7871ee73eec2af1201c4a548114002347b6fce2cdd08988cb3721215db5b8f32/web-2000.79023d070f09.jpg
+        sha256: 79023d070f096c563d140cc85e1587b303c3a50c12eeda650040109097c5711b
+        mime: image/jpeg
+        bytes: 542127
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"

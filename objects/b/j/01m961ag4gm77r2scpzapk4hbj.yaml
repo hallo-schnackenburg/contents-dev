@@ -1,0 +1,37 @@
+id: 01m961ag4gm77r2scpzapk4hbj
+type: object
+title: "Foto 28.11.2026, 19:20:42"
+kind: image
+parent: 01m961aejwq7bvwyqkkw6v884w
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1972.JPG
+    path: files/63/14/63149b0bd213b646d696285fa15d7cd59d420bd1431618aa6048a92d6b8053db/original.jpg
+    sha256: 63149b0bd213b646d696285fa15d7cd59d420bd1431618aa6048a92d6b8053db
+    mime: image/jpeg
+    bytes: 2060613
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/63/14/63149b0bd213b646d696285fa15d7cd59d420bd1431618aa6048a92d6b8053db/preview-400.b07826f0e35c.jpg
+        sha256: b07826f0e35cca32ba91c2817ed191329e4237c5275b8cc4cb11afea939a27fd
+        mime: image/jpeg
+        bytes: 37177
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/63/14/63149b0bd213b646d696285fa15d7cd59d420bd1431618aa6048a92d6b8053db/web-2000.09ac76a26fe9.jpg
+        sha256: 09ac76a26fe9dc546e246dcd46c35edd1cedf3cb7b93eec8c8a81fe31e0322c8
+        mime: image/jpeg
+        bytes: 432339
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
