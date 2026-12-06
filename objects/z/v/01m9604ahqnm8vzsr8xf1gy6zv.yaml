@@ -1,0 +1,37 @@
+id: 01m9604ahqnm8vzsr8xf1gy6zv
+type: object
+title: "Foto 28.11.2026, 18:20:08"
+kind: image
+parent: 01m96049h7h50daq4mg1t03a1t
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1942.JPG
+    path: files/e3/22/e3223e329bb93bb908c8bdb32d6b05c5f25aa3c99e719f1b4c9041ea3a78ffa2/original.jpg
+    sha256: e3223e329bb93bb908c8bdb32d6b05c5f25aa3c99e719f1b4c9041ea3a78ffa2
+    mime: image/jpeg
+    bytes: 2575911
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/e3/22/e3223e329bb93bb908c8bdb32d6b05c5f25aa3c99e719f1b4c9041ea3a78ffa2/preview-400.c21f68bcf1ea.jpg
+        sha256: c21f68bcf1ead993d7c34ff314c46051f29ac32b467972d48a23aaac920233ea
+        mime: image/jpeg
+        bytes: 58086
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/e3/22/e3223e329bb93bb908c8bdb32d6b05c5f25aa3c99e719f1b4c9041ea3a78ffa2/web-2000.8dcdc7b9571a.jpg
+        sha256: 8dcdc7b9571ac0e5f9b67ca81f391302b007d1c3db52c03abef8b85183a93e61
+        mime: image/jpeg
+        bytes: 707834
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
