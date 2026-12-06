@@ -1,0 +1,48 @@
+id: 01m961ag1gxjdz44p4r8m627wm
+type: object
+title: Beleuchteter Stern vor grüner Plane
+kind: image
+parent: 01m961aejwq7bvwyqkkw6v884w
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1968.JPG
+    path: files/b8/ba/b8bab695883af5dee852edf53bad98bd471fcfe8bd6af0f806139c5a452b84e6/original.jpg
+    sha256: b8bab695883af5dee852edf53bad98bd471fcfe8bd6af0f806139c5a452b84e6
+    mime: image/jpeg
+    bytes: 2430331
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/b8/ba/b8bab695883af5dee852edf53bad98bd471fcfe8bd6af0f806139c5a452b84e6/preview-400.ad230896b83e.jpg
+        sha256: ad230896b83e2a645f766be75107209c06aca82e3e854e82ca64cd3979ad782d
+        mime: image/jpeg
+        bytes: 42359
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/b8/ba/b8bab695883af5dee852edf53bad98bd471fcfe8bd6af0f806139c5a452b84e6/web-2000.3cf86ba745f0.jpg
+        sha256: 3cf86ba745f069357ad0efe0361a245b45b2e5c057efc8e953d0b3724046df4a
+        mime: image/jpeg
+        bytes: 536226
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
+description: Das Bild zeigt einen Stern aus Drahtgestell mit kleinen Lichtern.
+  Er steht vor einer grünen Plane. Das Foto entstand beim Lichterkettenfest 2026
+  in Schnackenburg am 28.11.2026.
+caption: "Lichterkettenfest in Schnackenburg am 28.11.2026: ein leuchtender
+  Stern als Dekoration."
+alt: Ein Stern aus Draht mit kleinen Lichtern vor einer grünen Plane.
+tags:
+  - Schnackenburg
+  - Lichterkettenfest
+  - Veranstaltungen
+  - _huebsch
