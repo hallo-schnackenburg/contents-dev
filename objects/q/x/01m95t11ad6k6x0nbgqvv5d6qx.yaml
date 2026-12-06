@@ -1,6 +1,6 @@
 id: 01m95t11ad6k6x0nbgqvv5d6qx
 type: object
-title: "Luftaufnahme 05.01.2026, 14:03:22"
+title: Schnackenburg im Schnee, Buhnenreihe am Fluss neben Waldstück
 kind: image
 parent: 01m95t0qgvss84yv37ph34z03w
 subtype: photo
@@ -37,3 +37,18 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt Schnackenburg im Schnee. Links liegen
+  verschneite Häuser des Ortes und ein Waldstück. Rechts fließt ein breiter
+  Fluss, an dessen Ufer eine Reihe Buhnen ins Wasser ragt. Die Aufnahme gehört
+  zu einer Serie von Winterbildern, die am 5. Januar 2026 entstanden sind.
+caption: Verschneite Häuser von Schnackenburg, ein Waldstück und eine Reihe
+  Buhnen am breiten Fluss.
+alt: "Luftaufnahme einer verschneiten Landschaft: links Häuser und ein
+  Waldstück, rechts ein breiter Fluss. Am Ufer ragt eine Reihe Buhnen ins
+  Wasser, dahinter liegen weite schneebedeckte Flächen unter einem bewölkten
+  Himmel."
+tags:
+  - Schnackenburg
+  - Winter
+  - Natur
+  - _huebsch
