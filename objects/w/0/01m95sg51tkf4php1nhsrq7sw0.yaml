@@ -1,6 +1,6 @@
 id: 01m95sg51tkf4php1nhsrq7sw0
 type: object
-title: "Luftaufnahme 05.01.2026, 14:22:07"
+title: Schnackenburg im Schnee, Luftaufnahme auf Häuser und verschneite Felder
 kind: image
 parent: 01m95sg2h6dgrs0tqjqfc2290p
 subtype: photo
@@ -37,3 +37,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Drohnenaufnahme zeigt Häuser von Schnackenburg aus der Luft. Um
+  den Ort liegen verschneite Felder, am Horizont sind Waldstreifen zu sehen. Das
+  Bild entstand im Januar 2026 bei klarem Winterwetter.
+caption: "Schnackenburg im Winter: Blick aus der Luft auf Häuser und verschneite
+  Felder, Januar 2026."
+alt: Luftaufnahme eines Ortes im Schnee. Zwischen den Häusern stehen Bäume,
+  rundherum liegen weite, schneebedeckte Felder unter einem klaren Himmel.
+tags:
+  - Schnackenburg
+  - Natur
+  - Leben im Grünen
+  - _huebsch
