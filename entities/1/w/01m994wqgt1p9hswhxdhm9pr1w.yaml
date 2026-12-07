@@ -2,7 +2,6 @@ id: 01m994wqgt1p9hswhxdhm9pr1w
 type: place
 name: "Landkreis Lüchow-Dannenberg"
 kind: locality
-parent: 01m994wqgna5qe49n5azyhnnnq
 subtype: county
 tags:
   - Landkreis
