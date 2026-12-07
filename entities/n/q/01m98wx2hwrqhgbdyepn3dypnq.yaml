@@ -1,0 +1,12 @@
+id: 01m98wx2hwrqhgbdyepn3dypnq
+type: place
+kind: building
+subtype: dwelling
+parent: 01m8yrf2vaamnzbwgg7qd9dxkd
+name: Ehemaliges Vogts-Haus
+location:
+  lat: 53.036595
+  lon: 11.567129
+tags:
+  - _futurehistory
+  - _import
