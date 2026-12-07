@@ -1,7 +1,7 @@
 id: 01m8rsdg3cbhpac275r8sqk4bg
 type: object
 kind: image
-title: Auenlandschaft 10
+title: Elbufer mit Deich im Raureif
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -10,6 +10,20 @@ files:
     sha256: 6d9835aa0f6d1e27fe7d19ec47c17b65f6bdac12e00e33e6c76ab5acc106980c
     mime: image/jpeg
     bytes: 431526
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Auenlandschaft-10.jpg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/Auenlandschaft-10.jpg
 tags:
   - _import
+  - Elbe
+  - Natur
+  - Leben im Grünen
+  - Schnackenburg
+  - _huebsch
+description: Das Foto zeigt eine Auenlandschaft an der Elbe an einem klaren
+  Wintertag. Im Vordergrund liegen ein Deich und eine Wiese mit Raureif, links
+  das Wasser des Flusses, rechts am Horizont Häuser mit einem Kirchturm.
+subtype: photo
+caption: Winterlicher Blick über Deich und Elbe auf den Ort mit Kirchturm.
+alt: Blick über eine Wiese am Deich auf die Elbe. Das Gras ist leicht von
+  Raureif bedeckt, am Horizont stehen Häuser und ein Kirchturm unter blauem
+  Himmel.

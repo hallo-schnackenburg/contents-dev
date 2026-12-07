@@ -1,9 +1,11 @@
 id: 01m8rsdcmwjhn353ef9mc4s4r6
 type: object
 kind: image
-title: Angeln 003 Priess
-alt: Schnackenburger Hafen
-caption: Schnackenburger Hafen
+title: Hafenbecken in der Abenddämmerung
+alt: Ruhiges Hafenbecken im Abendlicht unter rosa-blauem Himmel. Links liegen
+  Boote an einem Steg vor den Häusern mit Kirchturm, rechts ein weiterer
+  Anleger.
+caption: Schnackenburger Hafen in der Abenddämmerung mit Blick auf Ort und Anleger.
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -12,6 +14,16 @@ files:
     sha256: d440fbcff9b3824daa2b5307620ca37e8e80584f11b2552b59ec2384994dc1a3
     mime: image/jpeg
     bytes: 604357
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Angeln_003_Priess.jpg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/Angeln_003_Priess.jpg
 tags:
   - _import
+  - Schnackenburg
+  - Elbe
+  - Angeln
+  - Natur
+  - _huebsch
+description: Das Foto zeigt den Hafen von Schnackenburg bei Dämmerung. Das
+  Wasser ist glatt und spiegelt den Himmel, am linken Ufer liegen Boote und der
+  Ort mit Kirchturm. Es illustriert den Artikel über Angeln in Schnackenburg.
+subtype: photo
