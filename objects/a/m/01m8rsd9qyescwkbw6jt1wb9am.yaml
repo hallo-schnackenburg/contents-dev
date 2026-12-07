@@ -1,9 +1,11 @@
 id: 01m8rsd9qyescwkbw6jt1wb9am
 type: object
 kind: image
-title: 20240520 105141
-alt: Grenzlandmuseum Schnackenburg
-caption: Grenzlandmuseum Schnackenburg
+title: Grenzlandmuseum mit Fachwerkfassade
+alt: Backstein-Fachwerkhaus mit dem Schild „Grenzlandmuseum Schnackenburg“,
+  davor ein abgestelltes Fahrrad und ein Findling mit Inschrift. Rechts liegt
+  ein Boot am Ufer.
+caption: Das Grenzlandmuseum Schnackenburg im Fachwerkhaus nahe der Elbe.
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -15,3 +17,15 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/20240520_105141.jpg
 tags:
   - _import
+  - Schnackenburg
+  - Grenzland
+  - Geschichte
+  - Elbe
+  - _huebsch
+description: Das Fachwerkhaus aus Backstein trägt das Schild „Grenzlandmuseum
+  Schnackenburg“. Davor stehen ein Fahrrad und ein Stein mit der Aufschrift
+  „Fischerei- und Informationszentrum“, rechts liegt ein Boot am Elbufer. Das
+  Bild wurde am 20.05.2024 aufgenommen und zeigt den Ort, an dem es um die Zeit
+  der innerdeutschen Grenze geht.
+date: 2024-05-20
+subtype: photo

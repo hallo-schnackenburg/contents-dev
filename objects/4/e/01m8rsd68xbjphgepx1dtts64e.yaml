@@ -1,7 +1,7 @@
 id: 01m8rsd68xbjphgepx1dtts64e
 type: object
 kind: image
-title: 274796145 353479350116420 7451981583693335673 N 1
+title: Stempel der Familie Brünicke mit Kuh
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -10,6 +10,20 @@ files:
     sha256: 7905cf3bb3bd87db8014dccce53936788bf180180c975d5c7af7dc0574fe90bb
     mime: image/jpeg
     bytes: 48677
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/274796145_353479350116420_7451981583693335673_n-1.jpg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/274796145_353479350116420_7451981583693335673_n-1.jpg
 tags:
   - _import
+  - Läden
+  - Schnackenburg
+  - _huebsch
+description: Das Bild zeigt ein rundes Logo in Form eines roten Stempels auf
+  Packpapier. In der Mitte steht eine Kuh, darum der Schriftzug „Familie
+  Brünicke“ sowie Telefonnummer und E-Mail-Adresse. Es illustriert Beiträge über
+  regionale Produkte und Läden in und um Schnackenburg.
+subtype: drawing
+caption: Logo der Familie Brünicke, einem Anbieter regionaler Produkte aus der
+  Region Schnackenburg.
+alt: Runder roter Stempel auf braunem Papier mit der Aufschrift „Familie
+  Brünicke“, der Silhouette einer Kuh, einer Telefonnummer und einer
+  E-Mail-Adresse.

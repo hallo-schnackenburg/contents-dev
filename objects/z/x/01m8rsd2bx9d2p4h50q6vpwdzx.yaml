@@ -1,9 +1,12 @@
 id: 01m8rsd2bx9d2p4h50q6vpwdzx
 type: object
 kind: image
-title: Adventsblasen 001 Priess 1
-alt: Adventsblasen vor der St.-Nicolai-Kirche
-caption: Adventsblasen vor der St.-Nicolai-Kirche
+title: Kirchplatz bei Nacht mit Zelt und Lichterkette
+alt: Abendlicher Kirchplatz mit dem Backsteinturm einer Kirche. Unter einem hell
+  erleuchteten Zelt und vor dem Turm stehen Personen, darüber hängt eine bunte
+  Lichterkette.
+caption: "Adventsblasen vor der St.-Nicolai-Kirche in Schnackenburg: Auf dem
+  Kirchplatz versammeln sich Personen bei einem beleuchteten Zelt."
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -12,6 +15,19 @@ files:
     sha256: b4887198236e79ec72c0b3fe47932064f244e0b0b1781fd0e7dd3c7b62f8ce50
     mime: image/jpeg
     bytes: 278229
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Adventsblasen_001_Priess-1.jpg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/Adventsblasen_001_Priess-1.jpg
 tags:
   - _import
+  - Posaunenchor
+  - Kirche
+  - Veranstaltungen
+  - Schnackenburg
+  - Tradition
+  - _huebsch
+description: Das Foto zeigt den Kirchplatz bei Nacht mit dem Backsteinturm der
+  St.-Nicolai-Kirche. Ein beleuchtetes Zelt und eine bunte Lichterkette stehen
+  auf dem nassen Pflaster, davor sind mehrere Personen versammelt. Es gehört zum
+  traditionellen Adventsblasen des Posaunenchors Schnackenburg kurz vor
+  Weihnachten.
+subtype: photo

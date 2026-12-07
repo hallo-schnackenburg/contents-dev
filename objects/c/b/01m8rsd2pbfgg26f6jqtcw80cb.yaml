@@ -1,9 +1,10 @@
 id: 01m8rsd2pbfgg26f6jqtcw80cb
 type: object
 kind: image
-title: Adventsblasen 002 Priess
-alt: Schmalzstullen
-caption: Schmalzstullen
+title: Schmalzstullen auf Holztablett
+alt: Viele Brotscheiben mit weißem Schmalz bestrichen liegen in Reihen auf einem
+  braunen Holztablett.
+caption: Schmalzstullen beim Adventsblasen des Posaunenchors Schnackenburg.
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -12,6 +13,17 @@ files:
     sha256: 325f756c3eb61aa37b0f6ff9beacc0e01bef5ffceb30d0f9a38f1d3cfd2d57b6
     mime: image/jpeg
     bytes: 475461
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Adventsblasen_002_Priess.jpg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/Adventsblasen_002_Priess.jpg
 tags:
   - _import
+  - Posaunenchor
+  - Veranstaltungen
+  - Schnackenburg
+  - Tradition
+  - _huebsch
+description: Zu sehen sind mehrere Scheiben Brot, dick mit Schmalz bestrichen,
+  die ordentlich auf einem Tablett angeordnet sind. Schmalzstullen gehören laut
+  den Texten neben Glühwein und Kakao zum Adventsblasen des Posaunenchors
+  Schnackenburg auf dem Kirchplatz.
+subtype: photo

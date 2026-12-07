@@ -1,9 +1,10 @@
 id: 01m8rsdnvf2pm6st42ba66ga7b
 type: object
 kind: image
-title: 20230925 070557
-alt: Landschaft um Holtorf
-caption: Landschaft um Holtorf
+title: Weide mit Kühen im Morgenlicht
+alt: Zwei helle Kühe grasen auf einer Wiese. Dahinter stehen Büsche und Bäume,
+  darunter ein kahler Baum, unter einem blassen Morgenhimmel.
+caption: Kühe auf der Weide in der Landschaft um Holtorf, September 2023.
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -15,3 +16,14 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/20230925_070557.jpg
 tags:
   - _import
+  - Holtorf
+  - Natur
+  - Leben im Grünen
+  - Ortsteile
+  - _huebsch
+description: Auf einer Weide mit Hecken und Bäumen grasen zwei helle Kühe. Der
+  Himmel ist in der Dämmerung blass rosa und blau gefärbt. Das Foto vom 25.
+  September 2023 zeigt die Landschaft um Holtorf, einen Ortsteil von
+  Schnackenburg.
+date: 2023-09-25
+subtype: photo
