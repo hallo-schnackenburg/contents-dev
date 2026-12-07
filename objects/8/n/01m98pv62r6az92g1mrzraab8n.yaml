@@ -1,6 +1,6 @@
 id: 01m98pv62r6az92g1mrzraab8n
 type: object
-title: "Foto"
+title: Prospekt Universalofen
 kind: image
 parent: 01m98psabkr089nxgffzfmq6zx
 files:
@@ -33,3 +33,21 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: "Der Prospekt wirbt für den „Universalofen“, einen kombinierten
+  altdeutschen und Dampfofen, der Firma Max Ketterer in Leipzig, die
+  Backofen-Maschinen-Einrichtungen anbot. Auf der linken Seite sind mehrere
+  kleine Abbildungen von Öfen zu sehen, darüber steht „Meine Spezialität:
+  Altdeutsche Öfen“. Der abgebildete Ofentyp steht heute noch in der
+  Niedernstraße 10 in Schnackenburg."
+subtype: print
+caption: Prospekt der Firma Max Ketterer, Leipzig, zum Universalofen; ein
+  solcher Ofen steht noch heute in der Niedernstraße 10 in Schnackenburg.
+alt: Zweiseitiger Werbeprospekt mit der Überschrift „Universalofen –
+  kombinierter altdeutscher und Dampfofen für alle Zwecke“ und Abbildungen von
+  Backöfen. Unten steht „Max Ketterer / Leipzig W 31“.
+tags:
+  - Historie
+  - Geschichte
+  - Schnackenburg
+  - Läden
+  - _huebsch
