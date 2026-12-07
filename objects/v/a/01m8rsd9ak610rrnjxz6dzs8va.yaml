@@ -1,9 +1,10 @@
 id: 01m8rsd9ak610rrnjxz6dzs8va
 type: object
 kind: image
-title: "B7104f074513dc3c9a7a34fade54ebc3f7ab46e9"
-alt: "Schiffe im Schutzhafen 1973 (Quelle: Monika  Schubert / Wendland-Archiv)"
-caption: "Schiffe im Schutzhafen 1973 (Quelle: Monika  Schubert / Wendland-Archiv)"
+title: Schiffe im Schutzhafen
+alt: Mehrere Schiffe liegen nebeneinander im Hafen, dahinter eine Brücke und
+  Häuser mit rotem Dach und einem Kirchturm. Im Vordergrund wächst Gras am Ufer.
+caption: "Schiffe im Schutzhafen 1973 (Quelle: Monika Schubert / Wendland-Archiv)"
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -12,6 +13,18 @@ files:
     sha256: ad71e0d1431e423aa8ef0834057f9d16df6ea5cec31e860f333ec307c5d0ccf0
     mime: image/jpeg
     bytes: 470299
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/b7104f074513dc3c9a7a34fade54ebc3f7ab46e9.jpeg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/b7104f074513dc3c9a7a34fade54ebc3f7ab46e9.jpeg
 tags:
   - _import
+  - Schnackenburg
+  - Schiffer
+  - Elbe
+  - Geschichte
+  - _huebsch
+description: Dicht nebeneinander liegende Schiffe im Hafen, im Vordergrund Gras
+  am Ufer. Dahinter sind eine Brücke und die Häuser des Ortes mit einem
+  Kirchturm zu sehen. Das Foto stammt von 1973 aus dem Wendland-Archiv und
+  illustriert den Artikel über den Zoll in Schnackenburg.
+date: "1973"
+subtype: photo
