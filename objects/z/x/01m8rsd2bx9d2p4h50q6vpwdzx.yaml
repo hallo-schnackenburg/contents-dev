@@ -1,12 +1,10 @@
 id: 01m8rsd2bx9d2p4h50q6vpwdzx
 type: object
 kind: image
-title: Kirchplatz bei Nacht mit Zelt und Lichterkette
-alt: Abendlicher Kirchplatz mit dem Backsteinturm einer Kirche. Unter einem hell
-  erleuchteten Zelt und vor dem Turm stehen Personen, darüber hängt eine bunte
-  Lichterkette.
-caption: "Adventsblasen vor der St.-Nicolai-Kirche in Schnackenburg: Auf dem
-  Kirchplatz versammeln sich Personen bei einem beleuchteten Zelt."
+title: Posaunenchor im beleuchteten Zelt am Kirchturm
+alt: Kirchplatz bei Nacht mit dem Backsteinturm der Kirche. Unter einem
+  beleuchteten Zelt mit bunter Lichterkette sind Personen versammelt.
+caption: Adventsblasen des Posaunenchors Schnackenburg vor der St.-Nicolai-Kirche.
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -20,14 +18,8 @@ notes: Importiert von
 tags:
   - _import
   - Posaunenchor
-  - Kirche
-  - Veranstaltungen
   - Schnackenburg
+  - Kirche
   - Tradition
+  - Veranstaltungen
   - _huebsch
-description: Das Foto zeigt den Kirchplatz bei Nacht mit dem Backsteinturm der
-  St.-Nicolai-Kirche. Ein beleuchtetes Zelt und eine bunte Lichterkette stehen
-  auf dem nassen Pflaster, davor sind mehrere Personen versammelt. Es gehört zum
-  traditionellen Adventsblasen des Posaunenchors Schnackenburg kurz vor
-  Weihnachten.
-subtype: photo
