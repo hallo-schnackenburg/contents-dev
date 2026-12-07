@@ -1,7 +1,7 @@
 id: 01m8rsevqd46fpcz9jj8ac63x5
 type: object
 kind: image
-title: "2"
+title: Liedtext „Lied an Schnackenburg“
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -13,3 +13,19 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/2.jpg
 tags:
   - _import
+  - Schnackenburg
+  - Chor
+  - Kultur und Veranstaltungen
+  - Historie
+  - _huebsch
+description: "Das Bild zeigt einen gedruckten Liedtext mit dem Titel „Lied an
+  Schnackenburg“. Er wird von zwei Zeichnungen eingerahmt: links die Kirche,
+  rechts der Fahnenmast am Hafen. Als Urheber sind Martin Heuke und Ewald Köhn
+  (Text) sowie Ewald Köhn (Musik) genannt. Die Vorlage wurde für den Artikel
+  über den Gemischten Chor Schnackenburg verwendet."
+subtype: print
+caption: „Lied an Schnackenburg“ mit Text von Martin Heuke und Ewald Köhn und
+  Musik von Ewald Köhn.
+alt: Gedruckter Liedtext mit der Überschrift „Lied an Schnackenburg“. Links ist
+  eine Zeichnung einer Kirche, rechts ein Fahnenmast mit Wimpeln. Dazwischen
+  stehen die Strophen, die mit „Zwischen Aland und Elbe“ beginnen.

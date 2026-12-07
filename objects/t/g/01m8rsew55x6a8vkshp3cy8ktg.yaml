@@ -1,9 +1,11 @@
 id: 01m8rsew55x6a8vkshp3cy8ktg
 type: object
 kind: image
-title: "1"
-alt: Auftritt in den 1980er Jahren
-caption: Auftritt in den 1980er Jahren
+title: Chor beim Auftritt vor Backsteinhaus
+alt: "Schwarz-Weiß-Foto: Eine Gruppe Sängerinnen und Sänger steht in Reihen vor
+  einem Backsteinhaus mit weißem Fenster, vorn ein Dirigent von hinten. Links
+  sitzen Personen in Uniformmützen."
+caption: Auftritt des Gemischten Chors Schnackenburg in den 1980er Jahren.
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -15,3 +17,15 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/1.jpg
 tags:
   - _import
+  - Chor
+  - Vereine
+  - Schnackenburg
+  - Historie
+  - _huebsch
+description: Das Schwarz-Weiß-Foto zeigt einen Chor beim Auftritt im Freien vor
+  einer Backsteinwand mit Fachwerk. Die Sängerinnen und Sänger halten
+  Notenblätter, vor ihnen steht ein Dirigent mit dem Rücken zur Kamera. Das Bild
+  gehört zum Beitrag über den Gemischten Chor Schnackenburg und stammt aus den
+  1980er Jahren.
+date: 198X
+subtype: photo

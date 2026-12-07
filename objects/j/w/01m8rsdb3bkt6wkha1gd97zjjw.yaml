@@ -1,7 +1,7 @@
 id: 01m8rsdb3bkt6wkha1gd97zjjw
 type: object
 kind: image
-title: "1489466"
+title: Liederblatt „Lied an Schnackenburg“ und Schützenlied
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -13,3 +13,20 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/1489466.jpg
 tags:
   - _import
+  - Schnackenburg
+  - schützenfest
+  - Schützengilde
+  - Tradition
+  - Kultur
+  - _huebsch
+description: "Das Blatt zeigt zwei Liedtexte mit Zeichnungen. Oben steht das
+  „Lied an Schnackenburg“ (Text: Martin Heuke und Ewald Köhn, Musik: Ewald
+  Köhn), unten das „Schnackenburger Schützenlied“ (Text: Lydia Jaßke und Ewald
+  Köhn, Musik: Ewald Köhn). Es gehört zum Beitrag über das Schützenfest in
+  Schnackenburg."
+subtype: print
+caption: Liederblatt mit dem „Lied an Schnackenburg“ und dem „Schnackenburger
+  Schützenlied“.
+alt: "Bedrucktes Blatt mit zwei Liedtexten: oben „Lied an Schnackenburg“ mit
+  Zeichnungen einer Kirche und eines Fahnenmasts, unten „Schnackenburger
+  Schützenlied“."
