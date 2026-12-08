@@ -3,3 +3,12 @@ type: event
 name: Stadtfrühstück
 recurring: true
 schedule: Letzter Samstag im August
+organizers:
+  - 01m9ayvbex4pfnpnvrcbyhmjej
+tags:
+  - Stadtfrühstück
+description: Wiederkehrende Veranstaltung der Stadt Schnackenburg an der Elbe,
+  jeweils am letzten Samstag im August.
+rule:
+  rrule: FREQ=YEARLY;BYMONTH=8;BYDAY=-1SA
+  start: 2026-12-08
