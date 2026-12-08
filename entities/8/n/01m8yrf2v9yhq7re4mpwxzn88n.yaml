@@ -17,3 +17,4 @@ tags:
 rule:
   rrule: FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=3
   start: 2026-12-08
+parent: 01m9b2qc69t38vv68b1w2ptrny
