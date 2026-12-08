@@ -7,9 +7,13 @@ places:
   - 01m8yrf2vaamnzbwgg7qd9dxkd
 organizers:
   - 01m8yrf2v9tfeajm2k97nnznr6
+  - 01m9ayvbex4pfnpnvrcbyhmjej
 description: Jährlich am 3. Oktober (Tag der Deutschen Einheit) veranstaltetes
-  Feuer in Schnackenburg.
+  Feuer, wechselweise in Schnackenburg und in Lanz an der Elbe.
 tags:
   - Brauchtum
   - Feuer
   - Tag der Deutschen Einheit
+rule:
+  rrule: FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=3
+  start: 2026-12-08
