@@ -8,3 +8,11 @@ places:
 within:
   day: 1
   start: 19:00
+schedule: am 31.12. ab 19:00
+tags:
+  - Silvesterfeier
+  - Silvester
+description: Silvesterfeier in der Mehrzweckhalle in Schnackenburg.
+rule:
+  rrule: FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=31
+  start: 2026-12-08
