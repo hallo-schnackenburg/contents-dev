@@ -3,3 +3,10 @@ type: event
 parent: 01m9b2qc69t38vv68b1w2ptrny
 part_of: 01m9b0h4t41pxn59axzy9d2w3g
 name: Fahnenausmarsch
+places:
+  - 01m8yrf2vattp60gexpry9ayvq
+description: Programmpunkt des Schützenfests in Schnackenburg an der Elbe, auf
+  dem Marktplatz.
+within:
+  day: 2
+  start: 15:00
