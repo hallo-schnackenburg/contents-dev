@@ -14,4 +14,4 @@ organizers:
 recurring: true
 rule:
   rrule: FREQ=YEARLY;BYEASTER=-1
-  start: 2026-12-08
+  start: 2016-03-26
