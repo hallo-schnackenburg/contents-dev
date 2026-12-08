@@ -1,3 +1,5 @@
 id: 01m9b0x7q8e2th72dm8ntsfamc
 type: event
 name: Stadtfrühstück
+recurring: true
+schedule: Letzter Samstag im August
