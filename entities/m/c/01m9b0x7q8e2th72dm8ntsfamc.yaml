@@ -8,7 +8,7 @@ organizers:
 tags:
   - Stadtfrühstück
 description: Wiederkehrende Veranstaltung der Stadt Schnackenburg an der Elbe,
-  jeweils am letzten Samstag im August.
+  jeweils am letzten Samstag im August um 11 Uhr.
 rule:
   rrule: FREQ=YEARLY;BYMONTH=8;BYDAY=-1SA
   start: 2025-06-30T11:00
