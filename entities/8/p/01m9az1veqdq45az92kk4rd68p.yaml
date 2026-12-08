@@ -12,3 +12,6 @@ places:
 organizers:
   - 01m9ayvbex4pfnpnvrcbyhmjej
 recurring: true
+rule:
+  rrule: FREQ=YEARLY;BYEASTER=-1
+  start: 2026-12-08
