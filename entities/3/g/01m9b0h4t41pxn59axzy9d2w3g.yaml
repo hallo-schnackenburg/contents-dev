@@ -2,3 +2,8 @@ id: 01m9b0h4t41pxn59axzy9d2w3g
 type: event
 name: Schützenfest
 recurring: true
+rule:
+  rrule: FREQ=YEARLY;BYMONTH=7;BYDAY=FR;BYSETPOS=3
+  start: 2026-07-17
+  days: 3
+schedule: jährlich am dritten vollen Wochenende im Juli, von Freitag bis Sonntag
