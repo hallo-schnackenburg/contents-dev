@@ -1,9 +1,7 @@
 id: 01m9d8jy2133fnk8939072ys6t
-type: place
+type: place:locality:county
 name: "Landkreis Lüchow-Dannenberg"
-kind: locality
 parent: 01m9d8jy1xkrxywwc38pynv525
-subtype: county
 tags:
   - Landkreis
   - Wendland

@@ -1,9 +1,7 @@
 id: 01m9d8jy254387erfed42acrqr
-type: place
+type: place:locality:joint_municipality
 name: "Samtgemeinde Gartow"
-kind: locality
 parent: 01m9d8jy2133fnk8939072ys6t
-subtype: joint_municipality
 location:
   lat: 53.02733
   lon: 11.51028
