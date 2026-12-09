@@ -1,6 +1,5 @@
 id: 01m8rsevadkfxxhp0x56qcya8g
-type: object
-kind: image
+type: object:image:photo
 title: Begrüßungstor aus Grün mit Banner
 alt: "Mit Laub geschmückter Torbogen über einer Pflasterstraße. Auf dem Banner
   steht: „Sänger, wir reichen Euch die Hand und grüßen Euch am Elbestrand!“
@@ -30,4 +29,3 @@ description: Über eine gepflasterte Straße spannt sich ein mit Laub geschmück
   Schnackenburg 1950 und stammt aus dem Wendland-Archiv. Es illustriert den
   Beitrag über den Gemischten Chor Schnackenburg.
 date: "1950"
-subtype: photo

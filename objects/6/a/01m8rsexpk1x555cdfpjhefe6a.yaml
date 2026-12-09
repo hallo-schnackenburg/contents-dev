@@ -1,6 +1,5 @@
 id: 01m8rsexpk1x555cdfpjhefe6a
-type: object
-kind: image
+type: object:image:photo
 title: Vier Personen vor Backsteinwand
 alt: Vier Personen stehen nebeneinander vor einer roten Backsteinwand. Hinter
   ihnen hängt ein Gemälde mit einem Kirchturm und Fachwerkhäusern.
@@ -25,4 +24,3 @@ description: Vier Personen stehen nebeneinander vor einer Backsteinwand, an der
   2025 gehört zum Beitrag über den Gemischten Chor Schnackenburg und zeigt
   dessen Vorstand.
 date: 2025-03-06
-subtype: photo

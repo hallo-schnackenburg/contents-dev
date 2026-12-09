@@ -1,6 +1,5 @@
 id: 01m8rsdcmwjhn353ef9mc4s4r6
-type: object
-kind: image
+type: object:image:photo
 title: Abendrot über dem Hafenbecken
 alt: Ruhiges Hafenbecken im Abendlicht unter rosa-blauem Himmel. Links liegen
   Boote an einem Steg vor den Häusern mit Kirchturm, rechts ein weiterer
@@ -26,4 +25,3 @@ tags:
 description: Das Foto zeigt den Hafen von Schnackenburg bei Dämmerung. Das
   Wasser ist glatt und spiegelt den Himmel, am linken Ufer liegen Boote und der
   Ort mit Kirchturm. Es illustriert den Artikel über Angeln in Schnackenburg.
-subtype: photo

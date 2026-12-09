@@ -1,6 +1,5 @@
 id: 01m8rsd9qyescwkbw6jt1wb9am
-type: object
-kind: image
+type: object:image:photo
 title: Grenzlandmuseum mit Grenzpatrouillenboot im Hintergrund
 alt: Backstein-Fachwerkhaus mit dem Schild „Grenzlandmuseum Schnackenburg“,
   davor ein abgestelltes Fahrrad und ein Findling mit Inschrift. Rechts liegt
@@ -30,4 +29,3 @@ description: Das Fachwerkhaus aus Backstein trägt das Schild „Grenzlandmuseum
   aufgenommen und zeigt den Ort, an dem es um die Zeit der innerdeutschen Grenze
   geht.
 date: 2024-05-20
-subtype: photo

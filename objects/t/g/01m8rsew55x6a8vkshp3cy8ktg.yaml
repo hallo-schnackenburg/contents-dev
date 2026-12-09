@@ -1,6 +1,5 @@
 id: 01m8rsew55x6a8vkshp3cy8ktg
-type: object
-kind: image
+type: object:image:photo
 title: Chor singt vor Backsteinhaus, 1980er Jahre
 alt: "Schwarz-Weiß-Foto: Eine Gruppe Sängerinnen und Sänger steht in Reihen vor
   einem Backsteinhaus mit weißem Fenster, vorn ein Dirigent von hinten. Links
@@ -28,4 +27,3 @@ description: Das Schwarz-Weiß-Foto zeigt einen Chor beim Auftritt im Freien vor
   gehört zum Beitrag über den Gemischten Chor Schnackenburg und stammt aus den
   1980er Jahren.
 date: 198X
-subtype: photo

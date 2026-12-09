@@ -1,6 +1,5 @@
 id: 01m8rsdcscjxwhshxw2gb45v2w
-type: object
-kind: image
+type: object:image:photo
 title: Abendrot über dem Hafenbecken
 alt: Roter Abendhimmel spiegelt sich im ruhigen Wasser des Hafens. Am
   gegenüberliegenden Ufer sind Bäume, Häuser und ein Kirchturm als Silhouette zu
@@ -28,4 +27,3 @@ description: Das Foto zeigt einen Sonnenuntergang mit orangerotem Himmel über
   die Silhouetten des Ortes mit Kirchturm ab. Es gehört zum Beitrag über die
   Schnackenburger Aussichtstürme und wurde vom Aussichtsturm am Hafen
   aufgenommen.
-subtype: photo

@@ -1,6 +1,5 @@
 id: 01m8rsd9ak610rrnjxz6dzs8va
-type: object
-kind: image
+type: object:image:photo
 title: Schiffe im Schutzhafen 1973
 alt: Mehrere Schiffe liegen nebeneinander im Hafen, dahinter eine Brücke und
   Häuser mit rotem Dach und einem Kirchturm. Im Vordergrund wächst Gras am Ufer.
@@ -27,4 +26,3 @@ description: Dicht nebeneinander liegende Schiffe im Hafen, im Vordergrund Gras
   Kirchturm zu sehen. Das Foto stammt von 1973 aus dem Wendland-Archiv und
   illustriert den Artikel über den Zoll in Schnackenburg.
 date: "1973"
-subtype: photo

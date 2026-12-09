@@ -1,6 +1,5 @@
 id: 01m8rsd2pbfgg26f6jqtcw80cb
-type: object
-kind: image
+type: object:image:photo
 title: "Adventsblasen: Schmalzstullen auf Holztablett"
 alt: Viele Brotscheiben mit weißem Schmalz bestrichen liegen in Reihen auf einem
   braunen Holztablett.
@@ -26,4 +25,3 @@ description: Zu sehen sind mehrere Scheiben Brot, dick mit Schmalz bestrichen,
   die ordentlich auf einem Tablett angeordnet sind. Schmalzstullen gehören laut
   den Texten neben Glühwein und Kakao zum Adventsblasen des Posaunenchors
   Schnackenburg auf dem Kirchplatz.
-subtype: photo

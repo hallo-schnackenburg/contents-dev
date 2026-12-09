@@ -1,6 +1,5 @@
 id: 01m8rsewhvkanykz06k666kyq6
-type: object
-kind: image
+type: object:image:photo
 title: Chor singt im Freien
 alt: Eine Gruppe von Personen steht mit Notenblättern vor Mikrofonen auf einer
   Wiese. Im Hintergrund sind ein rotes Zelt und eine grüne Halle zu sehen, im
@@ -30,4 +29,3 @@ description: Eine Gruppe von Sängerinnen und Sängern steht mit Notenblättern 
   Jubiläumsfeier zum 100-jährigen Bestehen des DRK-Ortsvereins Schnackenburg und
   ist im Beitrag über den Gemischten Chor Schnackenburg zu sehen.
 date: 2024-08-10
-subtype: photo

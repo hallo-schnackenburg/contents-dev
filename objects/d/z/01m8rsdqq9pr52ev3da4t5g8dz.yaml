@@ -1,6 +1,5 @@
 id: 01m8rsdqq9pr52ev3da4t5g8dz
-type: object
-kind: image
+type: object:image:photo
 title: Kirchenschiff mit blauer Balkendecke
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -23,7 +22,6 @@ description: Blick von der Empore in das Kirchenschiff der St.-Nicolai-Kirche in
   Kronleuchter, der schwebende Taufengel, Kanzel und Altar. Im Altarraum stehen
   einige Personen.
 date: 2025-03-29
-subtype: photo
 caption: Blick durch das Kirchenschiff der St.-Nicolai-Kirche in Schnackenburg
   zum Altar, aufgenommen am 29. März 2025.
 alt: "Innenraum einer Kirche von oben gesehen: Reihen blauer Bänke, eine blau

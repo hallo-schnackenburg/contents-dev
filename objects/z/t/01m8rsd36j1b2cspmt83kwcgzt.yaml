@@ -1,6 +1,5 @@
 id: 01m8rsd36j1b2cspmt83kwcgzt
-type: object
-kind: image
+type: object:image:drawing
 title: Symbol mit Kreisen und Zeiger
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -19,7 +18,6 @@ description: Das Bild zeigt ein einfaches orangefarbenes Liniensymbol mit
   ineinanderliegenden Kreisen, kleinen Knotenpunkten und einem Zeiger in der
   Mitte. Es wurde von der alten Internetseite schnackenburg.de importiert und
   erscheint im Bereich Bürgerservice bei den hilfreichen Links.
-subtype: drawing
 caption: Orangefarbenes Symbol von der Seite Bürgerservice der Stadt Schnackenburg.
 alt: "Orangefarbenes Liniensymbol auf weißem Grund: mehrere ineinanderliegende
   Kreise mit kleinen Punkten und einem Zeiger in der Mitte."

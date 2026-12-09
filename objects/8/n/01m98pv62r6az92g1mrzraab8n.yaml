@@ -1,7 +1,6 @@
 id: 01m98pv62r6az92g1mrzraab8n
-type: object
+type: object:image:print
 title: Prospekt Universalofen
-kind: image
 parent: 01m98psabkr089nxgffzfmq6zx
 files:
   - role: main
@@ -39,7 +38,6 @@ description: "Der Prospekt wirbt für den „Universalofen“, einen kombinierte
   kleine Abbildungen von Öfen zu sehen, darüber steht „Meine Spezialität:
   Altdeutsche Öfen“. Der abgebildete Ofentyp steht heute noch in der
   Niedernstraße 10 in Schnackenburg."
-subtype: print
 caption: Prospekt der Firma Max Ketterer, Leipzig, zum Universalofen; ein
   solcher Ofen steht noch heute in der Niedernstraße 10 in Schnackenburg.
 alt: Zweiseitiger Werbeprospekt mit der Überschrift „Universalofen –

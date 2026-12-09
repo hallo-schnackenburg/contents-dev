@@ -1,6 +1,5 @@
 id: 01m8rsdenv71rgxpqy1e8y3yjj
-type: object
-kind: image
+type: object:image:photo
 title: Paddler im Kajak auf schmalem Wasserlauf
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -23,7 +22,6 @@ description: Blick vom Kajak auf ein weißes Kajak mit einer paddelnden Person,
   Kajaks ins Bild. Das Foto stammt vom 24. August 2025 und gehört zu den Bildern
   über das Kanufahren bei Schnackenburg.
 date: 2025-08-24
-subtype: photo
 caption: "Kanutour im August 2025: Ein Kajak fährt unter überhängenden Bäumen
   entlang des Ufers."
 alt: Ein weißes Kajak mit einer paddelnden Person fährt auf dunklem Wasser

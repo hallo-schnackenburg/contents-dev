@@ -1,6 +1,5 @@
 id: 01m8rsdwn8gj7m3wae75qewp43
-type: object
-kind: image
+type: object:image:photo
 title: Logo von mützenkaufen.de
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -23,7 +22,6 @@ description: Das Bild zeigt ein ovales Schild mit dem Schriftzug
   Verzierungen; der Rand ist rot kariert. Es gehört zum Laden Hut & Mütze, der
   Kopfbedeckungen auch online anbietet.
 date: 2025-09-06
-subtype: photo
 caption: Das Logo des Online-Shops mützenkaufen.de von Hut & Mütze.
 alt: Ovales Schild mit rot kariertem Rand und dem Schriftzug „mützenkaufen.de“.
   In der Mitte ein Wappen mit Vögeln, daneben Sterne und Verzierungen.

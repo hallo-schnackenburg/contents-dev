@@ -1,6 +1,5 @@
 id: 01m8rsdcg6hzdm2mq2p7z8cza2
-type: object
-kind: image
+type: object:image:plan
 title: Karte des Angelreviers um Schnackenburg an der Elbe
 alt: Karte der Elbe bei Schnackenburg mit Flusskilometern, Einstellplätzen,
   einer Zuwegung und der Grenze des Biosphärenreservats; unten eine Legende.
@@ -30,4 +29,3 @@ description: Die Karte zeigt die Elbe mit den Flusskilometern 473 bis 479 bei
   Angeln im Schutzgebiet und stammt von der Biosphärenreservatsverwaltung
   Niedersächsische Elbtalaue.
 date: "2023"
-subtype: plan

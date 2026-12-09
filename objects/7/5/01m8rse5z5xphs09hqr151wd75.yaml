@@ -1,6 +1,5 @@
 id: 01m8rse5z5xphs09hqr151wd75
-type: object
-kind: image
+type: object:image:photo
 title: Chor singt in der Dämmerung
 alt: Ein Chor mit Notenmappen singt abends auf einem Platz, davor ein Gitarrist.
   Dahinter leuchtet ein großer Stern an einem Haus mit erleuchteten Fenstern.
@@ -28,4 +27,3 @@ description: Eine Gruppe von Sängerinnen und Sängern steht mit Notenmappen und
   erleuchteten Fenstern, rechts steht ein Marktstand. Das Foto gehört zum
   Lichterkettenfest in Schnackenburg, mit dem die Adventszeit beginnt.
 date: 2025-11-29
-subtype: photo

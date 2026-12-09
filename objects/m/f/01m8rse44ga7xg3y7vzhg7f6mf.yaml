@@ -1,6 +1,5 @@
 id: 01m8rse44ga7xg3y7vzhg7f6mf
-type: object
-kind: image
+type: object:image:print
 title: Plakat Adventskaffee mit Filmvorführung
 alt: "Weihnachtlich gestaltetes Plakat mit der Überschrift „Adventskaffee
   trinken“, Tannenzweigen, Laterne, Kerze, Kuchen und Torte. Text: mit
@@ -29,4 +28,3 @@ description: Das Plakat lädt zum Adventskaffee mit Filmvorführung „ELBE Tag
   Schnackenburg“ ins Gemeinschaftshaus Kapern ein. Termin ist der 6. Dezember um
   15 Uhr, in weihnachtlicher Atmosphäre mit Kuchen und Torten, auf Spenden
   Basis. Veranstalter ist das Gemeinschaftshaus Kapern.
-subtype: print

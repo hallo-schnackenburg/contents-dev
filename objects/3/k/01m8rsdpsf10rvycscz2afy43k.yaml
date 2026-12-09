@@ -1,6 +1,5 @@
 id: 01m8rsdpsf10rvycscz2afy43k
-type: object
-kind: image
+type: object:image:print
 title: "Postkarte: Gruß aus Capern (Dorfstraße, Schulhaus, Kirche, Gastwirtschaft)"
 alt: "Alte Postkarte mit vier Einzelbildern: Dorfstraße mit Bäumen,
   reetgedecktes Schulhaus, Kirche mit Turm hinter einer Mauer und die
@@ -29,4 +28,3 @@ description: "Die historische Ansichtskarte trägt die Aufschrift „Gruss aus
   Dorfstraße, das Schulhaus, die Kirche und die Gastwirtschaft von Aug. Göde.
   Die Karte stammt aus dem Wendland-Archiv und zeigt den Ort Kapern, einen
   Ortsteil von Schnackenburg."
-subtype: print

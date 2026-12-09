@@ -1,6 +1,5 @@
 id: 01m8rsepa362g0new7vvmeh9bd
-type: object
-kind: image
+type: object:image:photo
 title: Gäste im DRK-Festzelt
 alt: Viele Personen sitzen an Tischen und Bänken unter einem weißen Festzelt. Am
   Zelt hängt ein Banner mit der Aufschrift "Deutsches Rotes Kreuz" und einem
@@ -28,4 +27,3 @@ description: Unter einem weißen Festzelt mit dem Banner "Deutsches Rotes Kreuz"
   ist ein weiteres Zelt zu sehen. Das Foto entstand bei der Feier zum
   100-jährigen Bestehen des DRK-Ortsvereins Schnackenburg am 10.08.2024.
 date: 2024-08-10
-subtype: photo

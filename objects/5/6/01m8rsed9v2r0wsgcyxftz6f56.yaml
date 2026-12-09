@@ -1,6 +1,5 @@
 id: 01m8rsed9v2r0wsgcyxftz6f56
-type: object
-kind: image
+type: object:image:photo
 title: "Stadtfest 2023: Publikum auf dem Marktplatz vor der Bühne"
 alt: Viele Menschen sitzen und stehen im Schatten großer Bäume auf einem Platz
   und schauen zu einer überdachten Bühne. Im Hintergrund stehen Backsteinhäuser.
@@ -28,4 +27,3 @@ description: Auf dem Marktplatz sitzen und stehen viele Besucher unter
   Jahre Stadtrechte in Schnackenburg. Im Hintergrund sind Backsteinhäuser zu
   sehen.
 date: 2023-08-12
-subtype: photo

@@ -1,6 +1,5 @@
 id: 01m8rsdnvf2pm6st42ba66ga7b
-type: object
-kind: image
+type: object:image:photo
 title: Weide mit Kühen im Morgenlicht
 alt: Zwei helle Kühe grasen auf einer Wiese. Dahinter stehen Büsche und Bäume,
   darunter ein kahler Baum, unter einem blassen Morgenhimmel.
@@ -26,4 +25,3 @@ description: Auf einer Weide mit Hecken und Bäumen grasen zwei helle Kühe. Der
   September 2023 zeigt die Landschaft um Holtorf, einen Ortsteil von
   Schnackenburg.
 date: 2023-09-25
-subtype: photo

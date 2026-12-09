@@ -1,6 +1,5 @@
 id: 01m8rsegqjs35x0jrppybear2y
-type: object
-kind: image
+type: object:image:photo
 title: Elbe im Abendlicht mit Gräsern
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -24,7 +23,6 @@ description: Das Foto zeigt einen ruhigen Flusslauf bei Sonnenuntergang. Vorn
   sind Gräser und Blütenstände scharf zu sehen, am gegenüberliegenden Ufer ein
   Steg oder Anlegeplatz und Baumgruppen. Es illustriert den Beitrag über den
   Anglerverein Schnackenburg und Umgebung e.V.
-subtype: photo
 caption: "Abendstimmung am Wasser: Blick über Gräser auf die Elbe bei
   Sonnenuntergang (Bild aus dem Beitrag zum Anglerverein Schnackenburg)."
 alt: Im Vordergrund wachsen trockene Gräser und Blütenstände, dahinter liegt

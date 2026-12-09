@@ -1,6 +1,5 @@
 id: 01m8rsdsp084z12mx0nw78ydrr
-type: object
-kind: image
+type: object:image:photo
 title: Alte Schule Schnackenburg
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
@@ -21,7 +20,6 @@ description: Das Bild zeigt ein großes Backsteingebäude mit Treppengiebel, rot
   Ziegeldach und vielen Fenstern, an denen Blumenkästen hängen. Es handelt sich
   um die Alte Schule in Schnackenburg, in der heute die Pension Alte Schule
   untergebracht ist.
-subtype: photo
 caption: Die Alte Schule in Schnackenburg, heute Pension, ist ein historisches
   Backsteingebäude.
 alt: Großes rotes Backsteingebäude mit Satteldach, weißen Sprossenfenstern und
