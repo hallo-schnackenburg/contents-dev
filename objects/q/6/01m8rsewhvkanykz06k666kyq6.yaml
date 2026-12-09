@@ -1,6 +1,5 @@
 id: 01m8rsewhvkanykz06k666kyq6
-type: object
-kind: image
+type: object:image:photo
 title: 2024 08 10 7
 alt: Auftritt bei der Jubiläumsfeier zum 100-jährigen Bestehen des
   DRK-Ortsvereins Schnackenburg ©DRK-Ortsverein Schnackenburg
@@ -17,4 +16,3 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/2024-08-10-7.jpg
 tags:
   - _import
-subtype: photo
