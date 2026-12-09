@@ -223,6 +223,62 @@
           }
         ]
       }
+    },
+    {
+      "name": "IMG_0797.jpeg",
+      "added": "2026-12-09T18:56:30.531Z",
+      "exif": {
+        "taken": "2026-12-05",
+        "at": "2026-12-05T16:11:54",
+        "camera": "Apple iPhone 13 Pro Max",
+        "gps": "53.03965, 11.56480"
+      },
+      "entry": {
+        "role": "main",
+        "original_name": "IMG_0797.jpeg",
+        "path": "files/6e/cc/6ecc64a1e4fb6118ba283c97c9e438a1fbabd4d62104fb053027d114660a3d66/original.jpeg",
+        "sha256": "6ecc64a1e4fb6118ba283c97c9e438a1fbabd4d62104fb053027d114660a3d66",
+        "mime": "image/jpeg",
+        "bytes": 2058771,
+        "captured_at": "2026-12-05T16:11:54+01:00",
+        "exif": {
+          "gps": {
+            "lat": 53.03965,
+            "lon": 11.5648
+          },
+          "camera": "Apple iPhone 13 Pro Max"
+        },
+        "width": 4032,
+        "height": 3024,
+        "variants": [
+          {
+            "kind": "preview",
+            "path": "files/6e/cc/6ecc64a1e4fb6118ba283c97c9e438a1fbabd4d62104fb053027d114660a3d66/preview-400.fd2ac013baaa.jpg",
+            "sha256": "fd2ac013baaa2156bf8660abe3c56d3a8d9bc8ad3ce013aadea070756030c860",
+            "mime": "image/jpeg",
+            "bytes": 55188,
+            "width": 400,
+            "height": 300,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          },
+          {
+            "kind": "web",
+            "path": "files/6e/cc/6ecc64a1e4fb6118ba283c97c9e438a1fbabd4d62104fb053027d114660a3d66/web-2000.b874de40425f.jpg",
+            "sha256": "b874de40425fcad5cc6118a3300ddc5595098010bd729e22bde54ea92e0bd4e9",
+            "mime": "image/jpeg",
+            "bytes": 678101,
+            "width": 2000,
+            "height": 1500,
+            "generator": {
+              "name": "browser-canvas",
+              "version": "1"
+            }
+          }
+        ]
+      }
     }
   ]
 }
