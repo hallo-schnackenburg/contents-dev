@@ -1,0 +1,52 @@
+id: 01m96czb3evmaf8f40eywkc0cx
+type: object
+title: Dunkelblaue Glühweintassen mit Schnackenburg-Motiv
+kind: image
+parent: 01m96czaxxssdtxxv7gm89ybdw
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1905.JPG
+    path: files/af/ef/afef511b74ff0fdd9631b63ab1fc5a23d0698a6d3ddd386062e5e59065f38502/original.jpg
+    sha256: afef511b74ff0fdd9631b63ab1fc5a23d0698a6d3ddd386062e5e59065f38502
+    mime: image/jpeg
+    bytes: 2077645
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/af/ef/afef511b74ff0fdd9631b63ab1fc5a23d0698a6d3ddd386062e5e59065f38502/preview-400.74ce2efe7ef5.jpg
+        sha256: 74ce2efe7ef5bcac26aff1098df599ff98c4d2e7afd9c696b64bb68e7c6ae14d
+        mime: image/jpeg
+        bytes: 49645
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/af/ef/afef511b74ff0fdd9631b63ab1fc5a23d0698a6d3ddd386062e5e59065f38502/web-2000.795a44642333.jpg
+        sha256: 795a446423336a80922b1e753a488ba2b38dc4c7b087255b434ea9c535d3da9b
+        mime: image/jpeg
+        bytes: 481045
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Glühweintassen mit Ortsmotiv beim Lichterkettenfest am 28.11.2026 in
+  Schnackenburg.
+alt: Mehrere dunkelblaue Tassen auf einem Tisch mit grüner Decke. Auf den Tassen
+  steht „Schnackenburg – Stadt an der Elbe“ über einer winterlichen Ortsansicht
+  mit rotem Kirchturm, Tannenbaum und Schlitten.
+tags:
+  - Schnackenburg
+  - Lichterkettenfest
+  - Veranstaltungen
+  - Kultur und Veranstaltungen
+  - _huebsch
+description: Auf einem Tisch stehen mehrere dunkelblaue Tassen mit der
+  Aufschrift „Schnackenburg – Stadt an der Elbe“ und einem winterlichen
+  Ortsmotiv. Das Foto entstand beim Lichterkettenfest am 28.11.2026 in
+  Schnackenburg, wo am Bierstand auch Glühweintassen verkauft wurden.

@@ -1,0 +1,49 @@
+id: 01m96czch75szvsrkta2yvhk79
+type: object
+title: Besucher in der Dämmerung vor dem Stand
+kind: image
+parent: 01m96czaxxssdtxxv7gm89ybdw
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1979.JPG
+    path: files/3b/94/3b94fbfb66dc43b55be98852f6ac5e86466623365ae5cdf35923fc0c482ecbe4/original.jpg
+    sha256: 3b94fbfb66dc43b55be98852f6ac5e86466623365ae5cdf35923fc0c482ecbe4
+    mime: image/jpeg
+    bytes: 2014003
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/3b/94/3b94fbfb66dc43b55be98852f6ac5e86466623365ae5cdf35923fc0c482ecbe4/preview-400.db5e5ce261b2.jpg
+        sha256: db5e5ce261b26946f8b8da4083fe20b2d981fbeb448ead7904e6629a148c24e3
+        mime: image/jpeg
+        bytes: 39482
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/3b/94/3b94fbfb66dc43b55be98852f6ac5e86466623365ae5cdf35923fc0c482ecbe4/web-2000.de5affbc9cc6.jpg
+        sha256: de5affbc9cc6aeeb34d2d0b74416251dd17d096f51ab62f9819a490ca8fbcb27
+        mime: image/jpeg
+        bytes: 443141
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Besucher beim Lichterkettenfest am 28.11.2026 in Schnackenburg.
+alt: Mehrere Personen stehen in der Dämmerung auf einem Platz vor einem Stand
+  mit Lichterketten und bunten Wimpeln. Im Hintergrund sind ein kahler Baum und
+  ein Backsteinhaus zu sehen.
+tags:
+  - Schnackenburg
+  - Lichterkettenfest
+  - Veranstaltungen
+  - _huebsch
+description: Das Bild zeigt eine Gruppe von Personen in der Dämmerung auf dem
+  Lichterkettenfest in Schnackenburg. Im Hintergrund stehen ein Stand mit
+  Lichterketten und Wimpeln sowie ein Haus. Das Fest fand am 28.11.2026 statt.

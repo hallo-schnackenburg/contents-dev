@@ -1,0 +1,53 @@
+id: 01m96czbr01njb37q61mcke088
+type: object
+title: Auftritt des Kinderchors (4)
+kind: image
+parent: 01m96czaxxssdtxxv7gm89ybdw
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1940.JPG
+    path: files/6e/a9/6ea9dd62754423867743bd6261890e961ff671a770219df8ebe6b96bbd973aa7/original.jpg
+    sha256: 6ea9dd62754423867743bd6261890e961ff671a770219df8ebe6b96bbd973aa7
+    mime: image/jpeg
+    bytes: 2390261
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/6e/a9/6ea9dd62754423867743bd6261890e961ff671a770219df8ebe6b96bbd973aa7/preview-400.3b7b9c6c6428.jpg
+        sha256: 3b7b9c6c6428ad6bc12b2fc7e73e9a60c7532533c38dc7ce6874452e928bef78
+        mime: image/jpeg
+        bytes: 59000
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/6e/a9/6ea9dd62754423867743bd6261890e961ff671a770219df8ebe6b96bbd973aa7/web-2000.889c02f055db.jpg
+        sha256: 889c02f055db34c894cf02716fd281d75fc01fb2c06386ee4d2fdfbe2b84f491
+        mime: image/jpeg
+        bytes: 650900
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Der Gartower Kinderchor von Alina Schaumburg beim Auftritt auf dem
+  Lichterkettenfest in Schnackenburg am 28.11.2026.
+alt: Eine Gruppe Kinder in Winterjacken, einige mit Weihnachtsmützen, steht auf
+  Pflaster zwischen zwei grünen Ständen. Dahinter sind ein Zaun und ein Haus mit
+  Efeu zu sehen.
+tags:
+  - Lichterkettenfest
+  - Chor
+  - Gartow
+  - Schnackenburg
+  - Veranstaltungen
+  - _huebsch
+description: Der Gartower Kinderchor von Alina Schaumburg singt beim
+  Lichterkettenfest in Schnackenburg am 28.11.2026. Die Kinder stehen in
+  Winterkleidung zwischen zwei grünen Ständen, einige tragen Weihnachtsmützen.
+  Im Hintergrund ist ein Haus mit Efeu zu sehen.

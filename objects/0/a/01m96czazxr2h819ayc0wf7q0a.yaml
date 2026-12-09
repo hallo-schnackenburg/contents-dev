@@ -1,0 +1,50 @@
+id: 01m96czazxr2h819ayc0wf7q0a
+type: object
+title: Glühweinstand mit zwei großen Gefäßen
+kind: image
+parent: 01m96czaxxssdtxxv7gm89ybdw
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1900.JPG
+    path: files/89/ad/89adfc7f29a488c4ed4f63842ff228d4e1f0f7a7a3606d1fe14a087c6627d5ff/original.jpg
+    sha256: 89adfc7f29a488c4ed4f63842ff228d4e1f0f7a7a3606d1fe14a087c6627d5ff
+    mime: image/jpeg
+    bytes: 2526977
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/89/ad/89adfc7f29a488c4ed4f63842ff228d4e1f0f7a7a3606d1fe14a087c6627d5ff/preview-400.bcaca85b40bc.jpg
+        sha256: bcaca85b40bc18190d050c87d4c1f0e73ea2ce983ff9ae0c529f135b99c0beb5
+        mime: image/jpeg
+        bytes: 54739
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/89/ad/89adfc7f29a488c4ed4f63842ff228d4e1f0f7a7a3606d1fe14a087c6627d5ff/web-2000.cd123650427c.jpg
+        sha256: cd123650427cf7bc557baefa25f066789f46fd1af87196e5ac90145a6bf562b5
+        mime: image/jpeg
+        bytes: 642856
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Am Glühweinstand beim Lichterkettenfest in Schnackenburg am 28.11.2026.
+alt: Eine Person mit Mütze steht in einer Holzbude mit dunkler Plane und
+  Tannenzweigen. Auf dem Tresen stehen zwei große weiße Gefäße, zwei weiße Boxen
+  und eine grüne Flasche.
+tags:
+  - Schnackenburg
+  - Lichterkettenfest
+  - Veranstaltungen
+  - _huebsch
+description: Das Bild zeigt den Glühweinstand beim Lichterkettenfest in
+  Schnackenburg am 28.11.2026. Der Stand ist eine Holzbude mit dunkler Plane,
+  Tannenzweigen und Lichterkette. Auf dem Tresen stehen die zwei großen Gefäße
+  für den Glühwein.

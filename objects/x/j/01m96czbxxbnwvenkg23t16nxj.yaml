@@ -1,0 +1,50 @@
+id: 01m96czbxxbnwvenkg23t16nxj
+type: object
+title: Besucher auf dem Lichterfest
+kind: image
+parent: 01m96czaxxssdtxxv7gm89ybdw
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1949.JPG
+    path: files/e5/21/e52175ce5704bc063014e8867471a4628876ee8fa1580a5f56b31e2362296067/original.jpg
+    sha256: e52175ce5704bc063014e8867471a4628876ee8fa1580a5f56b31e2362296067
+    mime: image/jpeg
+    bytes: 2228487
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/e5/21/e52175ce5704bc063014e8867471a4628876ee8fa1580a5f56b31e2362296067/preview-400.4cd80c691ba4.jpg
+        sha256: 4cd80c691ba4934576571bfbeaff163f53f8a960e4d9be20edab21f131c6b548
+        mime: image/jpeg
+        bytes: 54819
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/e5/21/e52175ce5704bc063014e8867471a4628876ee8fa1580a5f56b31e2362296067/web-2000.8415d201925a.jpg
+        sha256: 8415d201925a08526fed5986405518cf2a3429963579e505e27f2c9cb8b1cc11
+        mime: image/jpeg
+        bytes: 588694
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Besucher stehen beim Lichterkettenfest am 28.11.2026 in Schnackenburg
+  vor dem weißen Festzelt.
+alt: Eine Gruppe Personen in Winterjacken steht auf einem Platz vor einem weißen
+  Festzelt. Im Hintergrund ist ein Backsteinhaus mit rotem Dach zu sehen.
+tags:
+  - Lichterkettenfest
+  - Schnackenburg
+  - Veranstaltungen
+  - _huebsch
+description: Das Foto zeigt Besucher des Lichterkettenfestes, die im Freien vor
+  dem großen weißen Festzelt stehen. Im Hintergrund steht ein Fachwerk- und
+  Backsteinhaus. Im Festzelt fand am 28.11.2026 in Schnackenburg das
+  Kinderprogramm statt.

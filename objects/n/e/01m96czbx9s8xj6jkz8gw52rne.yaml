@@ -1,0 +1,53 @@
+id: 01m96czbx9s8xj6jkz8gw52rne
+type: object
+title: Singende Kinder vor Gitterzaun
+kind: image
+parent: 01m96czaxxssdtxxv7gm89ybdw
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1948.JPG
+    path: files/e8/b8/e8b8960592c4817cef207d4d73ddb08864279447cb4b4b045d814b398790d5ae/original.jpg
+    sha256: e8b8960592c4817cef207d4d73ddb08864279447cb4b4b045d814b398790d5ae
+    mime: image/jpeg
+    bytes: 2213805
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/e8/b8/e8b8960592c4817cef207d4d73ddb08864279447cb4b4b045d814b398790d5ae/preview-400.69da2fe2160a.jpg
+        sha256: 69da2fe2160aa648ac348a46695f1311a384e60c0d9bca1ca803d1b84004f72c
+        mime: image/jpeg
+        bytes: 54698
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/e8/b8/e8b8960592c4817cef207d4d73ddb08864279447cb4b4b045d814b398790d5ae/web-2000.8235f46a3e0a.jpg
+        sha256: 8235f46a3e0a33ff6a9e785723faefb7338c6109946ea6db295b2a0bda36c1f7
+        mime: image/jpeg
+        bytes: 541735
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Der Gartower Kinderchor von Alina Schaumburg singt beim
+  Lichterkettenfest in Schnackenburg am 28.11.2026.
+alt: Vier Kinder stehen vor einem Gitterzaun und einem Haus mit weißen Fenstern.
+  Zwei von ihnen halten Notenblätter in den Händen, eines trägt eine
+  Weihnachtsmütze.
+tags:
+  - Lichterkettenfest
+  - Chor
+  - Schnackenburg
+  - Gartow
+  - Veranstaltungen
+  - _huebsch
+description: Das Foto zeigt Kinder des Gartower Kinderchors von Alina Schaumburg
+  bei ihrem Auftritt. Es entstand beim Lichterkettenfest in Schnackenburg am
+  28.11.2026. Im Hintergrund sind ein Gitterzaun und ein Gebäude mit weißen
+  Sprossenfenstern zu sehen.

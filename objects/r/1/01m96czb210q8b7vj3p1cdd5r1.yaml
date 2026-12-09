@@ -1,0 +1,50 @@
+id: 01m96czb210q8b7vj3p1cdd5r1
+type: object
+title: Stand mit Grill im grünen Zelt
+kind: image
+parent: 01m96czaxxssdtxxv7gm89ybdw
+subtype: photo
+date: 2026-11-28
+files:
+  - role: main
+    original_name: IMG_1903.JPG
+    path: files/3e/ae/3eae0159b5c781dcdf5aff5149e03abad5c96ee21c8c16ee100c70e835fa2cba/original.jpg
+    sha256: 3eae0159b5c781dcdf5aff5149e03abad5c96ee21c8c16ee100c70e835fa2cba
+    mime: image/jpeg
+    bytes: 1716889
+    width: 2976
+    height: 1984
+    variants:
+      - kind: preview
+        path: files/3e/ae/3eae0159b5c781dcdf5aff5149e03abad5c96ee21c8c16ee100c70e835fa2cba/preview-400.d308819c7299.jpg
+        sha256: d308819c72993a98054ad374eb6989d5ee5e17a3536738dac9eae9370538184e
+        mime: image/jpeg
+        bytes: 39897
+        width: 400
+        height: 267
+        generator:
+          name: browser-canvas
+          version: "1"
+      - kind: web
+        path: files/3e/ae/3eae0159b5c781dcdf5aff5149e03abad5c96ee21c8c16ee100c70e835fa2cba/web-2000.d16302c042c3.jpg
+        sha256: d16302c042c3ddf8c38e5613e37772d034361f0999bb254d6984eb044ae8ff1f
+        mime: image/jpeg
+        bytes: 387584
+        width: 2000
+        height: 1333
+        generator:
+          name: browser-canvas
+          version: "1"
+caption: Am Grillstand beim Lichterkettenfest in Schnackenburg am 28.11.2026.
+alt: Zwei Personen stehen in einem grünen Zeltstand an einem Grill. Im
+  Vordergrund steht ein Tisch mit rosa Decke, einer Schüssel, Flaschen und einer
+  Küchenrolle.
+tags:
+  - Schnackenburg
+  - Lichterkettenfest
+  - Veranstaltungen
+  - _huebsch
+description: Das Bild zeigt einen Stand unter einem grünen Zelt. Zwei Personen
+  arbeiten dort an einem Grill, vorn steht ein Tisch mit Schüssel, Flaschen und
+  Küchenrolle. Aufgenommen wurde es beim Lichterkettenfest in Schnackenburg am
+  28.11.2026.
