@@ -1,9 +1,13 @@
 id: 01m8rse44ga7xg3y7vzhg7f6mf
 type: object
 kind: image
-title: "Adventskaffee 01"
-alt: "Veranstalter: Gemeinschaftshaus Kapern"
-caption: "Veranstalter: Gemeinschaftshaus Kapern"
+title: Plakat Adventskaffee mit Filmvorführung
+alt: "Weihnachtlich gestaltetes Plakat mit der Überschrift „Adventskaffee
+  trinken“, Tannenzweigen, Laterne, Kerze, Kuchen und Torte. Text: mit
+  Filmvorführung „ELBE Tag Schnackenburg“ im Gemeinschaftshaus Kapern am 6.
+  Dezember um 15 Uhr, auf Spenden Basis."
+caption: Plakat zum Adventskaffee mit Filmvorführung „ELBE Tag Schnackenburg“ im
+  Gemeinschaftshaus Kapern am 6. Dezember um 15 Uhr.
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -12,6 +16,17 @@ files:
     sha256: 35796a3e820b4a7ae28f3405f822fbaf8f7cd3bc1d197cd047be9072bf3309a2
     mime: image/jpeg
     bytes: 235892
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/05/Adventskaffee_01.jpg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/2026/05/Adventskaffee_01.jpg
 tags:
   - _import
+  - Kapern
+  - Veranstaltungen
+  - Kultur und Veranstaltungen
+  - Elbe
+  - _huebsch
+description: Das Plakat lädt zum Adventskaffee mit Filmvorführung „ELBE Tag
+  Schnackenburg“ ins Gemeinschaftshaus Kapern ein. Termin ist der 6. Dezember um
+  15 Uhr, in weihnachtlicher Atmosphäre mit Kuchen und Torten, auf Spenden
+  Basis. Veranstalter ist das Gemeinschaftshaus Kapern.
+subtype: print

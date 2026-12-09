@@ -1,7 +1,7 @@
 id: 01m8rsegqjs35x0jrppybear2y
 type: object
 kind: image
-title: Anglerverein 001 Slomka
+title: Elbe im Abendlicht mit Gräsern
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -10,6 +10,23 @@ files:
     sha256: 01a6b04e2ab3c1b0721d3ac5d989c46fc00b4113a60f5d35f0ebdf9bab491420
     mime: image/jpeg
     bytes: 432562
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Anglerverein_001_Slomka.jpg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/Anglerverein_001_Slomka.jpg
 tags:
   - _import
+  - Elbe
+  - Angeln
+  - Natur
+  - Schnackenburg
+  - Vereine
+  - _huebsch
+description: Das Foto zeigt einen ruhigen Flusslauf bei Sonnenuntergang. Vorn
+  sind Gräser und Blütenstände scharf zu sehen, am gegenüberliegenden Ufer ein
+  Steg oder Anlegeplatz und Baumgruppen. Es illustriert den Beitrag über den
+  Anglerverein Schnackenburg und Umgebung e.V.
+subtype: photo
+caption: "Abendstimmung am Wasser: Blick über Gräser auf die Elbe bei
+  Sonnenuntergang (Bild aus dem Beitrag zum Anglerverein Schnackenburg)."
+alt: Im Vordergrund wachsen trockene Gräser und Blütenstände, dahinter liegt
+  ruhiges Wasser. Links am Ufer steht die tiefe Sonne, der Himmel ist orange bis
+  blau.

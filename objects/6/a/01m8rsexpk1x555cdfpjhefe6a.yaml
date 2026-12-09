@@ -1,9 +1,10 @@
 id: 01m8rsexpk1x555cdfpjhefe6a
 type: object
 kind: image
-title: 20250306 194949
-alt: Der Vorstand
-caption: Der Vorstand
+title: Vier Personen vor Backsteinwand
+alt: Vier Personen stehen nebeneinander vor einer roten Backsteinwand. Hinter
+  ihnen hängt ein Gemälde mit einem Kirchturm und Fachwerkhäusern.
+caption: Der Vorstand des Gemischten Chors Schnackenburg, März 2025.
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -15,3 +16,13 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/20250306_194949.jpg
 tags:
   - _import
+  - Chor
+  - Vereine
+  - Schnackenburg
+  - _huebsch
+description: Vier Personen stehen nebeneinander vor einer Backsteinwand, an der
+  ein Gemälde mit einer Kirche und Fachwerkhäusern hängt. Das Foto vom 6. März
+  2025 gehört zum Beitrag über den Gemischten Chor Schnackenburg und zeigt
+  dessen Vorstand.
+date: 2025-03-06
+subtype: photo

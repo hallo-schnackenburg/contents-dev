@@ -1,9 +1,12 @@
 id: 01m8rse5jg0cs02870798b59pv
 type: object
 kind: image
-title: 20251129 170457 1
-alt: Weihnachtsmarkt-Atmosphäre auf dem Marktplatz 2025
-caption: Weihnachtsmarkt-Atmosphäre auf dem Marktplatz 2025
+title: Marktstände mit Besuchern bei Nacht
+alt: Beleuchtete Marktstände mit Lichterketten und Tannengrün bei Nacht,
+  dazwischen viele Besucher, die beieinanderstehen. Eine Straßenlaterne leuchtet
+  über dem Platz.
+caption: Abendliche Stimmung auf dem Adventsmarkt beim Lichterkettenfest 2025 in
+  Schnackenburg.
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -12,6 +15,12 @@ files:
     sha256: 73574d8ddcba5ed40f457a890b238aa2ad70cff438d009ca15f32f21cb4ea2f6
     mime: image/jpeg
     bytes: 1021852
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/11/20251129_170457-1.jpg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/2025/11/20251129_170457-1.jpg
 tags:
   - _import
+  - Schnackenburg
+  - Veranstaltungen
+  - Tradition
+  - Kultur und Veranstaltungen
+  - _huebsch

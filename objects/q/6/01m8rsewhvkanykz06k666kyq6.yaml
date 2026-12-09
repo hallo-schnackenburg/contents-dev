@@ -1,9 +1,12 @@
 id: 01m8rsewhvkanykz06k666kyq6
 type: object
 kind: image
-title: 2024 08 10 7
-alt: Auftritt bei der Jubiläumsfeier zum 100-jährigen Bestehen des DRK-Ortsvereins Schnackenburg ©DRK-Ortsverein Schnackenburg
-caption: Auftritt bei der Jubiläumsfeier zum 100-jährigen Bestehen des DRK-Ortsvereins Schnackenburg ©DRK-Ortsverein Schnackenburg
+title: Chor singt im Freien
+alt: Eine Gruppe von Personen steht mit Notenblättern vor Mikrofonen auf einer
+  Wiese. Im Hintergrund sind ein rotes Zelt und eine grüne Halle zu sehen, im
+  Vordergrund blühen Sonnenblumen.
+caption: Auftritt bei der Jubiläumsfeier zum 100-jährigen Bestehen des
+  DRK-Ortsvereins Schnackenburg am 10. August 2024 ©DRK-Ortsverein Schnackenburg
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -15,3 +18,16 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/2024-08-10-7.jpg
 tags:
   - _import
+  - Chor
+  - DRK
+  - Vereine
+  - Kultur und Veranstaltungen
+  - Schnackenburg
+  - _huebsch
+description: Eine Gruppe von Sängerinnen und Sängern steht mit Notenblättern vor
+  Mikrofonen auf einer Wiese. Dahinter stehen ein rotes Zelt und eine grüne
+  Halle, im Vordergrund liegen Sonnenblumen. Das Foto entstand beim Auftritt zur
+  Jubiläumsfeier zum 100-jährigen Bestehen des DRK-Ortsvereins Schnackenburg und
+  ist im Beitrag über den Gemischten Chor Schnackenburg zu sehen.
+date: 2024-08-10
+subtype: photo

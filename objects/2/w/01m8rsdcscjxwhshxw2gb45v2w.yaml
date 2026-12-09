@@ -1,9 +1,11 @@
 id: 01m8rsdcscjxwhshxw2gb45v2w
 type: object
 kind: image
-title: Aussichtstuerme 000
-alt: Blick vom Aussichtsturm am Hafen
-caption: Blick vom Aussichtsturm am Hafen
+title: Abendrot über dem Hafenbecken
+alt: Roter Abendhimmel spiegelt sich im ruhigen Wasser des Hafens. Am
+  gegenüberliegenden Ufer sind Bäume, Häuser und ein Kirchturm als Silhouette zu
+  sehen, rechts verläuft ein Deich.
+caption: Blick vom Aussichtsturm am Hafen bei Sonnenuntergang
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -12,6 +14,18 @@ files:
     sha256: f4f038acd726e7969861911aa1b5f964c4c4d8a29fac966ad7e573bfcf686247
     mime: image/jpeg
     bytes: 595845
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Aussichtstuerme_000.jpg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/Aussichtstuerme_000.jpg
 tags:
   - _import
+  - Schnackenburg
+  - Elbe
+  - Natur
+  - Leben im Grünen
+  - _huebsch
+description: Das Foto zeigt einen Sonnenuntergang mit orangerotem Himmel über
+  dem Hafen. Der Himmel spiegelt sich im Wasser, am anderen Ufer zeichnen sich
+  die Silhouetten des Ortes mit Kirchturm ab. Es gehört zum Beitrag über die
+  Schnackenburger Aussichtstürme und wurde vom Aussichtsturm am Hafen
+  aufgenommen.
+subtype: photo

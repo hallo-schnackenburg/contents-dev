@@ -1,9 +1,11 @@
 id: 01m8rsdcv9aqezmxrj2k3x0w3e
 type: object
 kind: image
-title: Aussichtsturm 1 Web
-alt: Aussichtsturm am Hafen
-caption: Aussichtsturm am Hafen
+title: Hölzerner Aussichtsturm auf dem Deich
+alt: Ein hoher hölzerner Aussichtsturm mit Treppen und einer Plattform steht auf
+  einem Deich. Daneben stehen eine kleine Informationstafel und Bäume, darüber
+  ein klarer Himmel im Abendlicht.
+caption: Der Aussichtsturm auf der Deichkrone am Hafen in Schnackenburg.
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -12,6 +14,18 @@ files:
     sha256: cd41e80b975764157ee6844b8cc2f0ba57794b8fd492492e1896404190888856
     mime: image/jpeg
     bytes: 108178
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Aussichtsturm-1-web.jpg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/Aussichtsturm-1-web.jpg
 tags:
   - _import
+  - Schnackenburg
+  - Elbe
+  - Natur
+  - Aussichtsturm
+  - _huebsch
+description: Der hölzerne Aussichtsturm steht auf der Deichkrone am Hafen von
+  Schnackenburg. Er ist etwa 14 Meter hoch und wurde 2010 im Rahmen eines
+  Projekts des Biosphärenreservats Niedersächsische Elbtalaue anstelle eines
+  älteren, acht Meter hohen Turms errichtet. Neben dem Turm steht eine kleine
+  Infotafel.
+subtype: photo

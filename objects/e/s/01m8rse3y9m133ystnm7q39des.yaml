@@ -1,7 +1,7 @@
 id: 01m8rse3y9m133ystnm7q39des
 type: object
 kind: image
-title: Adventsblasen 01
+title: Adventsblasen am Abend im Schneefall
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -10,6 +10,23 @@ files:
     sha256: 06d8a25151aecd8bfeb88a86749af458fb8652d81c0790102bd753f8d7147c5e
     mime: image/png
     bytes: 219639
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/05/Adventsblasen_01.png
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/2026/05/Adventsblasen_01.png
 tags:
   - _import
+  - Posaunenchor
+  - Veranstaltungen
+  - Schnackenburg
+  - Kirche
+  - Tradition
+  - _huebsch
+description: Abendliche Szene mit vielen Personen, die bei Schneefall vor einem
+  hell erleuchteten Festzelt zusammenstehen. Eine Lichterkette ist zwischen
+  Bäumen und Gebäuden gespannt. Das Bild gehört zum Adventsblasen des
+  Posaunenchors Schnackenburg auf dem Kirchplatz, das jedes Jahr kurz vor
+  Weihnachten stattfindet.
+subtype: photo
+caption: Adventsblasen des Posaunenchors Schnackenburg auf dem Kirchplatz an
+  einem verschneiten Abend.
+alt: Viele Personen stehen abends im Schneefall vor einem Festzelt neben einer
+  Backsteinmauer. Über ihnen hängt eine Lichterkette mit bunten Lampen.

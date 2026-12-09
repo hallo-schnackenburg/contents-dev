@@ -1,9 +1,12 @@
 id: 01m8rsdcg6hzdm2mq2p7z8cza2
 type: object
 kind: image
-title: "Angeln 002 1"
-alt: "Angelrevier Schnackenburg (Quelle: Biospärenreservatsverwaltung Niedersächsische Elbtalaue. Karte: Auszug aus den Geobasisdaten der Niedersächsischen Vermessungs- und Katasterverwaltung 2023)"
-caption: "Angelrevier Schnackenburg (Quelle: Biospärenreservatsverwaltung Niedersächsische Elbtalaue. Karte: Auszug aus den Geobasisdaten der Niedersächsischen Vermessungs- und Katasterverwaltung 2023)"
+title: Karte des Angelreviers um Schnackenburg an der Elbe
+alt: Karte der Elbe bei Schnackenburg mit Flusskilometern, Einstellplätzen,
+  einer Zuwegung und der Grenze des Biosphärenreservats; unten eine Legende.
+caption: "Angelrevier Schnackenburg (Quelle: Biosphärenreservatsverwaltung
+  Niedersächsische Elbtalaue. Karte: Auszug aus den Geobasisdaten der
+  Niedersächsischen Vermessungs- und Katasterverwaltung 2023)"
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -15,3 +18,16 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/Angeln_002-1.jpg
 tags:
   - _import
+  - Angeln
+  - Schnackenburg
+  - Elbe
+  - Natur
+  - _huebsch
+description: Die Karte zeigt die Elbe mit den Flusskilometern 473 bis 479 bei
+  Schnackenburg, dazu den Aland und die Außengrenze des Biosphärenreservats.
+  Eingetragen sind vorhandene Einstellplätze, zusätzliche naturschutzrechtlich
+  befreite Einstellplätze und eine Zuwegung. Sie gehört zum Beitrag über das
+  Angeln im Schutzgebiet und stammt von der Biosphärenreservatsverwaltung
+  Niedersächsische Elbtalaue.
+date: "2023"
+subtype: plan

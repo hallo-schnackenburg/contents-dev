@@ -1,7 +1,7 @@
 id: 01m8rsdcbhn4fztwjhcyzg4dpm
 type: object
 kind: image
-title: Auenlandschaft 47
+title: Schilf am Elbeufer
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -10,6 +10,20 @@ files:
     sha256: ec7ce4b21f48b7e8598fbf491af2d6c1412a4ee37ba061ff8d666f4766221bde
     mime: image/jpeg
     bytes: 494396
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Auenlandschaft-47.jpg
+notes: Importiert von
+  https://schnackenburg.de/wp-content/uploads/Auenlandschaft-47.jpg
 tags:
   - _import
+  - Natur
+  - Leben im Grünen
+  - Angeln
+  - Elbe
+  - _huebsch
+description: Das Foto zeigt den Blick durch Schilfhalme über ein Gewässer. Am
+  gegenüberliegenden Ufer stehen Bäume und Büsche. Das Bild stammt von der alten
+  Website und gehört zu den Landschaftsaufnahmen, die unter anderem den Text zum
+  Angeln in der Elbtalaue illustrieren.
+subtype: photo
+caption: Blick durch das Schilf auf ein Gewässer in der Elbtalaue bei Schnackenburg.
+alt: Hohe Schilfhalme im Vordergrund, dahinter eine leicht bewegte Wasserfläche
+  und am anderen Ufer Bäume unter blauem Himmel mit wenigen Wolken.

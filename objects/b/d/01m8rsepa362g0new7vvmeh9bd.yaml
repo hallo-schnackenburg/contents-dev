@@ -1,9 +1,12 @@
 id: 01m8rsepa362g0new7vvmeh9bd
 type: object
 kind: image
-title: 2024 08 10 1
-alt: Jubiläumsfeier zum 100-jährigen Bestehen des DRK-Ortsvereins 2024 ©DRK-Ortsverein Schnackenburg
-caption: Jubiläumsfeier zum 100-jährigen Bestehen des DRK-Ortsvereins 2024 ©DRK-Ortsverein Schnackenburg
+title: Gäste im DRK-Festzelt
+alt: Viele Personen sitzen an Tischen und Bänken unter einem weißen Festzelt. Am
+  Zelt hängt ein Banner mit der Aufschrift "Deutsches Rotes Kreuz" und einem
+  roten Kreuz.
+caption: Jubiläumsfeier zum 100-jährigen Bestehen des DRK-Ortsvereins
+  Schnackenburg am 10.08.2024 ©DRK-Ortsverein Schnackenburg
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -15,3 +18,14 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/2024-08-10-1.jpg
 tags:
   - _import
+  - DRK
+  - Vereine
+  - Schnackenburg
+  - Veranstaltungen
+  - _huebsch
+description: Unter einem weißen Festzelt mit dem Banner "Deutsches Rotes Kreuz"
+  sitzen viele Personen an Tischen und Bänken auf einer Wiese. Im Hintergrund
+  ist ein weiteres Zelt zu sehen. Das Foto entstand bei der Feier zum
+  100-jährigen Bestehen des DRK-Ortsvereins Schnackenburg am 10.08.2024.
+date: 2024-08-10
+subtype: photo
