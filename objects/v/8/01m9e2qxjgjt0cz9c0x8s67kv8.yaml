@@ -1,6 +1,6 @@
 id: 01m9e2qxjgjt0cz9c0x8s67kv8
 type: object:image:photo
-title: Gäste im Saal mit Blick zur Leinwand
+title: Vortrag Stephan Prieß
 parent: 01m9e2qxdsp2s87ev2146s4n1s
 date: 2026-12-05
 files:
@@ -39,8 +39,8 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-caption: Gäste der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026 in
-  Schnackenburg.
+caption: Vortrag Stephan Prieß und Gäste der gemeinsamen Adventsfeier der
+  Vereine am 5. Dezember 2026 in Schnackenburg.
 alt: Blick über die Köpfe der sitzenden Gäste in einen Saal mit orangefarbenen
   Vorhängen und Sternen als Dekoration. Vorne steht eine Person vor einer
   Leinwand.
@@ -49,3 +49,5 @@ tags:
   - Vereine
   - Veranstaltungen
   - _huebsch
+about:
+  - 01m9e2sar57rqg35h3507frbct
