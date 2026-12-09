@@ -1,6 +1,6 @@
 id: 01m9e2qxkz9a90dkr1n05j69p8
 type: object:image:photo
-title: Gitarrenspieler bei der Adventsfeier
+title: Gitarrenspieler beim Auftritt
 parent: 01m9e2qxdsp2s87ev2146s4n1s
 date: 2026-12-05
 files:
@@ -39,17 +39,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Das Foto zeigt eine Person, die in einem Raum stehend Gitarre
-  spielt. Im Vordergrund sitzen Gäste, an einem Tisch steht Dekoration.
-  Aufgenommen wurde es bei der gemeinsamen Adventsfeier der Vereine am 5.
+caption: Gitarrenspiel bei der gemeinsamen Adventsfeier der Vereine am 5.
   Dezember 2026 in Schnackenburg.
-caption: Musik bei der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026
-  in Schnackenburg.
-alt: Eine Person steht in einem Raum und spielt Gitarre, im Vordergrund sitzen
-  Gäste an Tischen.
+alt: Eine Person steht in einem Raum und spielt Gitarre. Im Vordergrund sitzen
+  Gäste, rechts steht ein Tisch mit Dekoration.
 tags:
   - Schnackenburg
   - Vereine
   - Veranstaltungen
-  - Kultur und Veranstaltungen
   - _huebsch

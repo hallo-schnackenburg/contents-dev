@@ -1,6 +1,6 @@
 id: 01m9e2qxhkxrzx6wabkze7tm5r
 type: object:image:photo
-title: Ausstellungstafeln mit historischen Fotos
+title: Ausstellungswände mit alten Fotos und Texten
 parent: 01m9e2qxdsp2s87ev2146s4n1s
 date: 2026-12-05
 files:
@@ -39,14 +39,10 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Im Raum stehen mehrere Stellwände, auf denen viele alte Fotos und
-  Texte angebracht sind. Die Ausstellung war bei der gemeinsamen Adventsfeier
-  der Vereine am 5.12.2026 in Schnackenburg zu sehen. Im Hintergrund steht eine
-  Gitarre.
-caption: Ausstellungstafeln mit alten Fotos und Texten bei der gemeinsamen
-  Adventsfeier der Vereine am 5.12.2026 in Schnackenburg.
-alt: Mehrere Stellwände in einem Raum, bedeckt mit alten Schwarzweißfotos und
-  Texten. Rechts hinten steht eine Gitarre am Fenster.
+caption: Bei der gemeinsamen Adventsfeier der Vereine am 5.12.2026 in
+  Schnackenburg zeigten Stellwände alte Fotos und Texte.
+alt: Mehrere Stellwände in einem Raum, bedeckt mit vielen alten Schwarzweißfotos
+  und Texten. Rechts hinten lehnt eine Gitarre an der Wand.
 tags:
   - Schnackenburg
   - Vereine

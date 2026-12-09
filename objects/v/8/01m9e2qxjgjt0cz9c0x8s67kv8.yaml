@@ -1,6 +1,6 @@
 id: 01m9e2qxjgjt0cz9c0x8s67kv8
 type: object:image:photo
-title: Gäste im Saal mit Redner
+title: Gäste im Saal mit Blick zur Leinwand
 parent: 01m9e2qxdsp2s87ev2146s4n1s
 date: 2026-12-05
 files:
@@ -39,14 +39,11 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Blick über die Köpfe der Gäste in einen Saal mit orangefarbenen
-  Vorhängen und Sterndekoration. Vorne steht eine Person vor einer Leinwand. Das
-  Foto gehört zu einer Serie von der gemeinsamen Adventsfeier der Vereine am 5.
-  Dezember 2026 in Schnackenburg.
-caption: Gemeinsame Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
-alt: Viele Personen sitzen an Tischen in einem Saal und schauen zu einer Person,
-  die vorne vor einer Leinwand steht. An der Decke und an der Wand hängen
-  Sterne.
+caption: Gäste der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026 in
+  Schnackenburg.
+alt: Blick über die Köpfe der sitzenden Gäste in einen Saal mit orangefarbenen
+  Vorhängen und Sternen als Dekoration. Vorne steht eine Person vor einer
+  Leinwand.
 tags:
   - Schnackenburg
   - Vereine

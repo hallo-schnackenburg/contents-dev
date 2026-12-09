@@ -39,16 +39,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Das Foto zeigt das Porträt einer lächelnden Person mit Brille vor
-  einer hellen Wand. Es entstand bei der gemeinsamen Adventsfeier der Vereine am
-  5. Dezember 2026 in Schnackenburg und gehört zu einer Serie von acht Fotos.
 caption: Porträt bei der gemeinsamen Adventsfeier der Vereine am 5. Dezember
   2026 in Schnackenburg.
-alt: Nahaufnahme einer lächelnden Person mit Brille und hellem, lockigem Haar
-  vor einer cremefarbenen Wand.
+alt: Lächelnde Person mit Brille und halblangem hellem Haar vor einer
+  cremefarbenen Wand.
 tags:
   - Schnackenburg
   - Vereine
   - Veranstaltungen
-  - Kultur und Veranstaltungen
   - _huebsch

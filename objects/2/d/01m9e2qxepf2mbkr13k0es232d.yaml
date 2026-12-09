@@ -1,6 +1,6 @@
 id: 01m9e2qxepf2mbkr13k0es232d
 type: object:image:photo
-title: Singende Gruppe mit Notenmappen
+title: Gemischter Chor singt mit Notenmappen
 parent: 01m9e2qxdsp2s87ev2146s4n1s
 date: 2026-12-05
 files:
@@ -39,17 +39,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Eine Gruppe singt mit Notenmappen in einem Raum mit Fotowänden. Das
-  Foto entstand bei der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026
-  in Schnackenburg.
-caption: "Gemeinsame Adventsfeier der Vereine am 5. Dezember 2026 in
-  Schnackenburg: Ein Chor singt im Raum."
-alt: Eine Gruppe von Personen steht im Halbkreis in einem hellen Raum und singt
-  mit Notenmappen in den Händen. Rechts steht eine Person ihnen gegenüber, an
-  der Wand hängen Tafeln mit Fotos.
+caption: Der Gemischte Chor singt bei der gemeinsamen Adventsfeier der Vereine
+  am 5. Dezember 2026 in Schnackenburg.
+alt: Eine Gruppe steht im Halbkreis und singt mit Notenmappen in den Händen.
+  Rechts steht eine Person vor der Gruppe, an der Wand hängen Fotowände.
 tags:
-  - Schnackenburg
-  - Vereine
   - Chor
+  - Vereine
   - Veranstaltungen
+  - Schnackenburg
   - _huebsch

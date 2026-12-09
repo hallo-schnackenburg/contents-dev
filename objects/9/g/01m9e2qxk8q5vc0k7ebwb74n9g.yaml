@@ -1,6 +1,6 @@
 id: 01m9e2qxk8q5vc0k7ebwb74n9g
 type: object:image:photo
-title: Vortrag im abgedunkelten Saal
+title: Gäste im abgedunkelten Saal vor der Leinwand
 parent: 01m9e2qxdsp2s87ev2146s4n1s
 date: 2026-12-05
 files:
@@ -39,15 +39,11 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Das Foto zeigt einen abgedunkelten Saal, in dem viele Gäste an
-  Tischen sitzen und auf eine Leinwand schauen. Es entstand bei der gemeinsamen
-  Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
 caption: Gemeinsame Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
-alt: Im abgedunkelten Saal sitzen viele Menschen an Tischen und schauen auf eine
-  beleuchtete Leinwand am Ende des Raumes. Auf den Tischen stehen Kerzen.
+alt: "Blick in einen abgedunkelten Saal: Viele Personen sitzen an Tischen und
+  schauen zu einer beleuchteten Leinwand an der Stirnseite."
 tags:
   - Schnackenburg
   - Vereine
   - Veranstaltungen
-  - Kultur und Veranstaltungen
   - _huebsch
