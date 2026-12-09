@@ -3,4 +3,6 @@ type: event
 parent: 01m9ddmd9qgnddwpaht92n1j2f
 name: JHV Hallo Schnackenburg
 dates:
-  - start: 2027-01-29T17:00
+  - start: 2027-01-29T18:00
+places:
+  - 01m9d8gv3bqgzgze3gct5n40be
