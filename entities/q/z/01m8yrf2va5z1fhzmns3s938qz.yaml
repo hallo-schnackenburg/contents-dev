@@ -8,3 +8,8 @@ location:
   lat: 53.01772
   lon: 11.53994
 postal_code: "29493"
+subtype: district
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Kapern_(Schnackenburg)
+parent: 01m8yrf2vaamnzbwgg7qd9dxkd
