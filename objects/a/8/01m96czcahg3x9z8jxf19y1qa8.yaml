@@ -1,9 +1,7 @@
 id: 01m96czcahg3x9z8jxf19y1qa8
-type: object
+type: object:image:photo
 title: Gäste am Stehtisch mit Tassen und Schalen
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

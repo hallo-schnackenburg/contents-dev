@@ -1,9 +1,7 @@
 id: 01m96czb2qea59y243wp9dcgb8
-type: object
+type: object:image:photo
 title: Orangefarbener Bierstand mit Gläsern
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

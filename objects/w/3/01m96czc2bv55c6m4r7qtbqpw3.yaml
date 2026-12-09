@@ -1,9 +1,7 @@
 id: 01m96czc2bv55c6m4r7qtbqpw3
-type: object
+type: object:image:photo
 title: Kind mit Tasse am Glühweinstand
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

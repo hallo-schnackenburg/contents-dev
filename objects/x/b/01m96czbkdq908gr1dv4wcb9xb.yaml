@@ -1,9 +1,7 @@
 id: 01m96czbkdq908gr1dv4wcb9xb
-type: object
+type: object:image:photo
 title: Stehtische vor grünen Zelten
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

@@ -1,9 +1,7 @@
 id: 01m96czchzthhsc98q6p17ya2q
-type: object
+type: object:image:photo
 title: Orangefarbener Bierstand am Abend
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

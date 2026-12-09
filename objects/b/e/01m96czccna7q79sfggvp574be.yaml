@@ -1,9 +1,7 @@
 id: 01m96czccna7q79sfggvp574be
-type: object
+type: object:image:photo
 title: Basteltisch im Festzelt
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

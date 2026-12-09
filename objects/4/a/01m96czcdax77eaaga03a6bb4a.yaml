@@ -1,9 +1,7 @@
 id: 01m96czcdax77eaaga03a6bb4a
-type: object
+type: object:image:photo
 title: Gerahmte Blumenbilder auf dem Tisch
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

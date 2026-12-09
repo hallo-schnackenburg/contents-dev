@@ -1,9 +1,7 @@
 id: 01m96czce0a4p5z22efh0vza56
-type: object
+type: object:image:photo
 title: Besucher vor dem Festzelt und Leuchtschriftzug
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

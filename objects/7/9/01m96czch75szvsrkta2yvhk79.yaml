@@ -1,9 +1,7 @@
 id: 01m96czch75szvsrkta2yvhk79
-type: object
+type: object:image:photo
 title: Besucher in der Dämmerung vor dem Stand
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

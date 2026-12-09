@@ -1,9 +1,7 @@
 id: 01m96czbp2y7mrek7dkq4agqn6
-type: object
+type: object:image:photo
 title: Kunsthandwerksstand mit Topflappen und Kerzen
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

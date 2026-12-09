@@ -1,9 +1,7 @@
 id: 01m96czb5m535d21v7wc4khfyr
-type: object
+type: object:image:photo
 title: Lichtpunktschießen im Festzelt
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

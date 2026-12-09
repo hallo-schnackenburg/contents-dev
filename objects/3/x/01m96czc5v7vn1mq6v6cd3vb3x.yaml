@@ -1,9 +1,7 @@
 id: 01m96czc5v7vn1mq6v6cd3vb3x
-type: object
+type: object:image:photo
 title: Kind mit Tasse auf dem Pflaster
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

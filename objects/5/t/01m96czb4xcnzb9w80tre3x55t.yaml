@@ -1,9 +1,7 @@
 id: 01m96czb4xcnzb9w80tre3x55t
-type: object
+type: object:image:photo
 title: Festplatz mit Banner „Frohe Weihnachten“
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

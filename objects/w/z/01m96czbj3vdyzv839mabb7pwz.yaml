@@ -1,9 +1,7 @@
 id: 01m96czbj3vdyzv839mabb7pwz
-type: object
+type: object:image:photo
 title: Marktstand mit Honiggläsern unter grünem Pavillon
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

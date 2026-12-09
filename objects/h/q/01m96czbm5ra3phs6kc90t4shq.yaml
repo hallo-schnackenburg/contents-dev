@@ -1,9 +1,7 @@
 id: 01m96czbm5ra3phs6kc90t4shq
-type: object
+type: object:image:photo
 title: Zuhörende zwischen Festzelt und grünem Stand
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

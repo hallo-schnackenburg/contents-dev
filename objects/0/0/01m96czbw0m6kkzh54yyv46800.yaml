@@ -1,9 +1,7 @@
 id: 01m96czbw0m6kkzh54yyv46800
-type: object
+type: object:image:photo
 title: Besucher auf dem Lichterfest
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

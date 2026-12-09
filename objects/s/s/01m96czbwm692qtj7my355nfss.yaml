@@ -1,9 +1,7 @@
 id: 01m96czbwm692qtj7my355nfss
-type: object
+type: object:image:photo
 title: Besucher auf dem Platz vor dem Festzelt
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main

@@ -1,9 +1,7 @@
 id: 01m96czb210q8b7vj3p1cdd5r1
-type: object
+type: object:image:photo
 title: Stand mit Grill im grünen Zelt
-kind: image
 parent: 01m96czaxxssdtxxv7gm89ybdw
-subtype: photo
 date: 2026-11-28
 files:
   - role: main
