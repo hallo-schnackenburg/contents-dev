@@ -1,6 +1,6 @@
 id: 01m9e2qxhkxrzx6wabkze7tm5r
 type: object:image:photo
-title: Ausstellungswände mit alten Fotos und Texten
+title: Ausstellungswände mit Fotos und Texten
 parent: 01m9e2qxdsp2s87ev2146s4n1s
 date: 2026-12-05
 files:
@@ -39,14 +39,18 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-caption: Bei der gemeinsamen Adventsfeier der Vereine am 5.12.2026 in
-  Schnackenburg zeigten Stellwände alte Fotos und Texte.
-alt: Mehrere Stellwände in einem Raum, bedeckt mit vielen alten Schwarzweißfotos
-  und Texten. Rechts hinten lehnt eine Gitarre an der Wand.
+caption: Ausstellung zur Schifferbrüderschaft bei der gemeinsamen Adventsfeier
+  der Vereine am 5.12.2026 in Schnackenburg.
+alt: Mehrere Stellwände im Raum, bedeckt mit alten Fotos und Texten. Rechts
+  hinten lehnt eine Gitarre an der Wand.
 tags:
-  - Schnackenburg
+  - Schifferbrüderschaft
+  - Geschichte
   - Vereine
   - Veranstaltungen
-  - Historie
-  - Geschichte
+  - Schnackenburg
   - _huebsch
+description: Im Raum stehen Stellwände mit historischen Fotos und Texten. Sie
+  gehören zur Ausstellung über die Schifferbrüderschaft und ihre historische
+  Bedeutung. Das Foto entstand bei der gemeinsamen Adventsfeier der Vereine am
+  5.12.2026 in Schnackenburg.
