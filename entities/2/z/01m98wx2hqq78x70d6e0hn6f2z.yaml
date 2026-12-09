@@ -1,6 +1,5 @@
 id: 01m98wx2hqq78x70d6e0hn6f2z
-type: place
-kind: street
+type: place:street
 parent: 01m8yrf2vaamnzbwgg7qd9dxkd
 name: Grabenstraße
 location:

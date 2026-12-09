@@ -1,7 +1,5 @@
 id: 01m98wx2hsvgcbenn1c52vdpzr
-type: place
-kind: building
-subtype: inn
+type: place:building:inn
 parent: 01m8yrf2vaamnzbwgg7qd9dxkd
 name: Gastwirtschaft Zur Krone
 location:

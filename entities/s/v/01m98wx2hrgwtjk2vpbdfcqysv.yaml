@@ -1,6 +1,5 @@
 id: 01m98wx2hrgwtjk2vpbdfcqysv
-type: place
-kind: crossing
+type: place:crossing
 parent: 01m8yrf2vaamnzbwgg7qd9dxkd
 name: Alandbrücke
 location:

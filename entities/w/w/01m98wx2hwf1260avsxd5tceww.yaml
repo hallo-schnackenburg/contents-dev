@@ -1,6 +1,5 @@
 id: 01m98wx2hwf1260avsxd5tceww
-type: place
-kind: street
+type: place:street
 parent: 01m8yrf2vaamnzbwgg7qd9dxkd
 name: Gewertsweg
 location:

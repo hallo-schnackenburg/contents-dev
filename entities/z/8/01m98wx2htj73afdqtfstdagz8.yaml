@@ -1,7 +1,5 @@
 id: 01m98wx2htj73afdqtfstdagz8
-type: place
-kind: building
-subtype: inn
+type: place:building:inn
 parent: 01m8yrf2vaamnzbwgg7qd9dxkd
 name: Doktorhaus/Café Witte
 location:

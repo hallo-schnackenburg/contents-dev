@@ -1,7 +1,5 @@
 id: 01m98wx2hsjs4j0v9kadcfmxst
-type: place
-kind: building
-subtype: church
+type: place:building:church
 parent: 01m8yrf2va5z1fhzmns3s938qz
 name: Dorfkirche Kapern
 location:

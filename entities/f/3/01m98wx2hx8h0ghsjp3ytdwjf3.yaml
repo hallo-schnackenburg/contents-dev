@@ -1,7 +1,5 @@
 id: 01m98wx2hx8h0ghsjp3ytdwjf3
-type: place
-kind: building
-subtype: other_building
+type: place:building:other_building
 parent: 01m8yrf2vaamnzbwgg7qd9dxkd
 name: Gütemessstelle
 location:

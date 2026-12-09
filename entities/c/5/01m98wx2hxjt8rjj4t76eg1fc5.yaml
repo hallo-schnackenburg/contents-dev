@@ -1,7 +1,5 @@
 id: 01m98wx2hxjt8rjj4t76eg1fc5
-type: place
-kind: building
-subtype: tower
+type: place:building:tower
 name: Gandower Grenzturm
 location:
   lat: 53.044215

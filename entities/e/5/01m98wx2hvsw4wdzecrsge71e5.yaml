@@ -1,7 +1,5 @@
 id: 01m98wx2hvsw4wdzecrsge71e5
-type: place
-kind: building
-subtype: shop
+type: place:building:shop
 parent: 01m8yrf2vaamnzbwgg7qd9dxkd
 name: Kohlenhandel Heuer
 location:

@@ -1,7 +1,5 @@
 id: 01m98wx2hsx5a51yt4k2ct4wbp
-type: place
-kind: building
-subtype: school
+type: place:building:school
 parent: 01m8yrf2vaamnzbwgg7qd9dxkd
 name: Alte Schule
 location:

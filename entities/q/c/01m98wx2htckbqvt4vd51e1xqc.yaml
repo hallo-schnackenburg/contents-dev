@@ -1,6 +1,5 @@
 id: 01m98wx2htckbqvt4vd51e1xqc
-type: place
-kind: street
+type: place:street
 parent: 01m8yrf2vandsmcjacjpqca53b
 name: Alter Postweg
 location:

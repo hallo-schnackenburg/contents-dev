@@ -1,7 +1,5 @@
 id: 01m98wx2hrs7ea6qt8qcvkj8rf
-type: place
-kind: building
-subtype: inn
+type: place:building:inn
 parent: 01m8yrf2va5z1fhzmns3s938qz
 name: Gasthaus Porath
 location:

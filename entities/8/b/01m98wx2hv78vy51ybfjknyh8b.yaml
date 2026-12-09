@@ -1,7 +1,5 @@
 id: 01m98wx2hv78vy51ybfjknyh8b
-type: place
-kind: building
-subtype: dwelling
+type: place:building:dwelling
 parent: 01m8yrf2vaamnzbwgg7qd9dxkd
 name: Ehemaliges Fischerhaus
 location:
