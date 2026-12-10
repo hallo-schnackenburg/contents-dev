@@ -3,7 +3,7 @@ type: object:image
 title: Die letzten Kriegstage
 date: "1945"
 caption: Die letzten Kriegstage, 1945
-license: "© Stephan Prieß, Foto: National Archives and Records Administration, USA (Alle Rechte vorbehalten)"
+credit: "© Stephan Prieß, Foto: National Archives and Records Administration, USA (Alle Rechte vorbehalten)"
 parent: 01m98wx2hq1n9vqjprg9jqj6rf
 files:
   - role: main

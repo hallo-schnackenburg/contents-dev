@@ -3,7 +3,7 @@ type: object:image
 title: Luftbild
 date: "1931"
 caption: Luftbild, 1931
-license: "© Deutsche Digitale Bibliothek, Foto: Hansa Luftbild (Alle Rechte vorbehalten)"
+credit: "© Deutsche Digitale Bibliothek, Foto: Hansa Luftbild (Alle Rechte vorbehalten)"
 original:
   uri: https://www.deutsche-digitale-bibliothek.de/item/X77MZE2FXXVL7FV7TLXMD7CRYCBP3LND
 parent: 01m98wx2hq1n9vqjprg9jqj6rf

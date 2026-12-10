@@ -3,7 +3,7 @@ type: object:image
 title: Kirchstraße 1
 date: "1930"
 caption: Kirchstraße 1, 1930
-license: "Foto: unbekannt (Alle Rechte vorbehalten)"
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
 parent: 01m98wx2hq1n9vqjprg9jqj6rf
 files:
   - role: main

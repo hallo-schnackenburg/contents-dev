@@ -3,7 +3,7 @@ type: object:image
 title: Alandstraße
 date: "2026"
 caption: Alandstraße, 2026
-license: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
 parent: 01m98wx2hq1n9vqjprg9jqj6rf
 files:
   - role: main

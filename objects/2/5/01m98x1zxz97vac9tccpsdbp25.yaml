@@ -3,7 +3,7 @@ type: object:image
 title: Schnackenburg
 date: "1845"
 caption: Schnackenburg, 1845
-license: "© Der Elbstrom in 156 Tafeln, Foto: Robert Bürger (Alle Rechte vorbehalten)"
+credit: "© Der Elbstrom in 156 Tafeln, Foto: Robert Bürger (Alle Rechte vorbehalten)"
 parent: 01m98wx2hq1n9vqjprg9jqj6rf
 files:
   - role: main

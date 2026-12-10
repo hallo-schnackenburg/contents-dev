@@ -3,7 +3,7 @@ type: object:image
 title: Bohrprofil
 date: "1970"
 caption: Bohrprofil, 1970
-license: © Landesamt für Bergbau, Energie und Geologie Niedersachsen (Alle Rechte vorbehalten)
+credit: © Landesamt für Bergbau, Energie und Geologie Niedersachsen (Alle Rechte vorbehalten)
 original:
   uri: https://nibis.lbeg.de/DetailSeitenKartenserver/DetailseitenBohrsaeulenGeodin/Bohrungsseite.aspx?BID=2935HY0032&Seite=1&ART=BDN
 parent: 01m98wx2hq1n9vqjprg9jqj6rf
